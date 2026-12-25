@@ -5,3 +5,7 @@ out/
 __pycache__/
 episodes/*/audio/
 .venv/
+!episodes/*/audio/selected/
+!episodes/*/audio/selected/*.json
+!episodes/*/audio/
+episodes/*/audio/selected/*.wav

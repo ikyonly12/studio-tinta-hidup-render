@@ -92,7 +92,7 @@ export function kompilasi(ep, reg, { folder } = {}) {
   const salah = (kode, jalur, pesan) => G.push({ kode, jalur, pesan }), ingat = [], per = SR / ep.fps, fr = (n) => Math.ceil((n * ep.fps) / SR), rasio = ep.size[0] / ep.size[1];
   const L = {}; for (const l of ep.lines ?? []) { const rel = l.take ?? `audio/selected/${l.id}.wav`, p = folder && path.join(folder, rel);
     if (p && fs.existsSync(p)) { const w = infoWav(p); L[l.id] = { ...l, sampel: Math.round((w.sampel * SR) / w.laju), take: { berkas: rel, sha256: crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'), laju: w.laju, sumber: 'wav', jejakMulut: fs.existsSync(p.replace(/\.wav$/i, '.json')) ? rel.replace(/\.wav$/i, '.json') : null } }; if (w.laju !== SR) ingat.push(`${l.id}: take ${w.laju} Hz, mixer akan mengubahnya ke ${SR}`); }
-    else if (l.durationSec > 0 && !l.take) { L[l.id] = { ...l, sampel: Math.round(l.durationSec * SR), take: { berkas: null, sumber: 'perkiraan' } }; ingat.push(`${l.id}: belum ada take, durasi ${l.durationSec} dtk hanya perkiraan`); }
+    else if (l.durationSec > 0 && !l.take) { L[l.id] = { ...l, sampel: Math.round(l.durationSec * SR), take: { berkas: null, sumber: 'perkiraan', jejakMulut: p && fs.existsSync(p.replace(/\.wav$/i, '.json')) ? rel.replace(/\.wav$/i, '.json') : null } }; ingat.push(`${l.id}: belum ada take, durasi ${l.durationSec} dtk hanya perkiraan`); }
     else salah('TAKE_HILANG', `lines ${l.id}`, `berkas ${rel} tidak ada dan durationSec belum diisi`); }
   if (G.length) throw new GalatEpisode(G);
   let kepala = 0; const S = [], cues = [], barisOut = [];
