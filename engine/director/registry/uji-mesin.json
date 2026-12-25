@@ -1,0 +1,133 @@
+{
+ "id": "uji-mesin",
+ "keterangan": "Acuan mesin: seorang anak mendekati meja dan mengangkat kubus. Bukan untuk episode.",
+ "untuk": "acuan",
+ "acuan": true,
+ "stage": "scenes/uji-mesin/stage.js",
+ "varian": "scenes/uji-mesin/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-penguji"
+ ],
+ "aset": [
+  "kuas-penguji",
+  "kubus",
+  "meja"
+ ],
+ "posisi": {
+  "kubus": [
+   0.16,
+   0.7,
+   0
+  ],
+  "meja": [
+   0.22,
+   0.6,
+   0
+  ]
+ },
+ "profil": {
+  "kuas-penguji": {
+   "sebutan": "penguji mesin",
+   "gender": "laki-laki",
+   "umur": "anak"
+  }
+ },
+ "kamera": {
+  "angkat-luas": {
+   "pos": [
+    0.2,
+    1.5,
+    6.2
+   ],
+   "target": [
+    -0.3,
+    1,
+    0
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "angkat-dekat": {
+   "pos": [
+    1.95,
+    1.22,
+    1.55
+   ],
+   "target": [
+    -0.2,
+    1,
+    0
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0.15,
+    "ukuran": "sedang"
+   }
+  }
+ },
+ "aksi": {
+  "angkat": {
+   "rig": "kuas-penguji",
+   "benda": "kubus",
+   "durasi": 4,
+   "titik": {
+    "pegang": 1.95,
+    "angkat": 2.15,
+    "puncak": 2.75
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.34,
+      "layar": -0.582
+     },
+     {
+      "t": 0.58,
+      "layar": -0.365
+     },
+     {
+      "t": 0.82,
+      "layar": -0.156
+     },
+     {
+      "t": 1.06,
+      "layar": 0.028
+     },
+     {
+      "t": 1.3,
+      "layar": 0.028
+     }
+    ]
+   }
+  }
+ },
+ "tampilan": {
+  "angkat-luas": {
+   "set": "ruang-uji",
+   "camera": "angkat-luas",
+   "aksi": "angkat",
+   "aset": [
+    "kuas-penguji",
+    "kubus",
+    "meja"
+   ]
+  },
+  "angkat-dekat": {
+   "set": "ruang-uji",
+   "camera": "angkat-dekat",
+   "aksi": "angkat",
+   "aset": [
+    "kuas-penguji",
+    "kubus",
+    "meja"
+   ]
+  }
+ }
+}

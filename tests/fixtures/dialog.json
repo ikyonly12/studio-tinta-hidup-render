@@ -1,0 +1,122 @@
+{
+ "episode": "fixture-dialog",
+ "label": "UJI, BUKAN CERITA FINAL",
+ "style": "style-03",
+ "revision": "r001",
+ "fps": 30,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 82,
+ "samples": 20,
+ "cast": [
+  {
+   "id": "penjaga",
+   "rig": "kuas-penguji",
+   "engine": "uji",
+   "preset": "netral"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "penjaga",
+   "text": "ma ba pa la na sa",
+   "durationSec": 2.2
+  },
+  {
+   "id": "l02",
+   "speaker": "penjaga",
+   "text": "bi pu mo",
+   "durationSec": 1.3
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "uji-mesin",
+   "set": "ruang-uji",
+   "camera": "angkat-dekat",
+   "motion": [
+    "angkat"
+   ],
+   "line": "l01",
+   "leadFrames": 12,
+   "tailFrames": 10,
+   "motivation": {
+    "because": "awal",
+    "action": "Ia berbicara sendiri karena mengira tidak ada orang",
+    "set": "Malam di dermaga yang sepi",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kuas-penguji",
+     "why": "Sudut uji nomor 0 melihat penguji berbicara",
+     "move": "Mendekat pelan pada kalimat nomor 0"
+    },
+    "elements": {
+     "kuas-penguji": "pelaku: berbicara di shot 0",
+     "kubus": "petunjuk: benda uji di shot 0",
+     "meja": "tempat: alas uji di shot 0"
+    }
+   },
+   "intent": "Penjaga berbicara sendiri lalu mendengar sesuatu.",
+   "allowCut": true
+  },
+  {
+   "id": "s020",
+   "scene": "uji-mesin",
+   "set": "ruang-uji",
+   "camera": "angkat-luas",
+   "motion": [
+    "angkat"
+   ],
+   "line": "l02",
+   "leadFrames": 30,
+   "tailFrames": 25,
+   "motivation": {
+    "because": "s010",
+    "action": "Ia membuka kotak sambil menyelesaikan kalimatnya",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-penguji",
+     "why": "Sudut uji nomor 1 melihat penguji berbicara"
+    },
+    "elements": {
+     "kuas-penguji": "pelaku: berbicara di shot 1",
+     "kubus": "petunjuk: benda uji di shot 1",
+     "meja": "tempat: alas uji di shot 1"
+    }
+   },
+   "intent": "Isi kotak terbang sebelum ia selesai bicara.",
+   "allowCut": true
+  },
+  {
+   "id": "s030",
+   "scene": "uji-mesin",
+   "set": "ruang-uji",
+   "camera": "angkat-dekat",
+   "motion": [
+    "angkat"
+   ],
+   "durationFrames": 60,
+   "motivation": {
+    "because": "s020",
+    "action": "Ia menenangkan diri setelah kertas lewat",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-penguji",
+     "why": "Sudut uji nomor 2 melihat penguji berbicara",
+     "move": "Mendekat pelan pada kalimat nomor 2"
+    },
+    "elements": {
+     "kuas-penguji": "pelaku: berbicara di shot 2",
+     "kubus": "petunjuk: benda uji di shot 2",
+     "meja": "tempat: alas uji di shot 2"
+    }
+   },
+   "intent": "Ia tahu tidak ada bahaya dan lega.",
+   "allowCut": true
+  }
+ ]
+}

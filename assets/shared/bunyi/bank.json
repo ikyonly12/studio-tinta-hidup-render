@@ -1,0 +1,881 @@
+{
+ "sumber": "earshot @ 613c86743cc912c1dbbbf7a8c54ac472184b5b05 (MIT); rekaman asal CC0/domain publik",
+ "efek": {
+  "langkah-batu": {
+   "stem": "foley",
+   "gainDb": -17,
+   "deskripsi": "a footstep on a stone floor",
+   "versi": [
+    {
+     "berkas": "efek/langkah-batu-a1.flac",
+     "desain": "step/concrete",
+     "seed": 1,
+     "kali": 1.0,
+     "puncak": 0.061,
+     "kendali": {
+      "size": -0.3,
+      "hard": -0.2
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-batu-a2.flac",
+     "desain": "step/concrete",
+     "seed": 2,
+     "kali": 0.8862,
+     "puncak": 0.137,
+     "kendali": {
+      "size": -0.3,
+      "hard": -0.2
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-batu-a3.flac",
+     "desain": "step/concrete",
+     "seed": 3,
+     "kali": 1.0,
+     "puncak": 0.016,
+     "kendali": {
+      "size": -0.3,
+      "hard": -0.2
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-batu-a4.flac",
+     "desain": "step/concrete",
+     "seed": 4,
+     "kali": 0.8783,
+     "puncak": 0.233,
+     "kendali": {
+      "size": -0.3,
+      "hard": -0.2
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-batu-b0.flac",
+     "desain": "step/tile",
+     "seed": 0,
+     "kali": 1.0,
+     "puncak": 0.112,
+     "kendali": {
+      "size": -0.2,
+      "hard": -0.3
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-batu-b1.flac",
+     "desain": "step/tile",
+     "seed": 1,
+     "kali": 1.0,
+     "puncak": 0.026,
+     "kendali": {
+      "size": -0.2,
+      "hard": -0.3
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-batu-b2.flac",
+     "desain": "step/tile",
+     "seed": 2,
+     "kali": 1.0,
+     "puncak": 0.11,
+     "kendali": {
+      "size": -0.2,
+      "hard": -0.3
+     },
+     "maks": 0.5
+    }
+   ]
+  },
+  "langkah-basah": {
+   "stem": "foley",
+   "gainDb": -17,
+   "deskripsi": "a footstep splashing in a puddle",
+   "versi": [
+    {
+     "berkas": "efek/langkah-basah-a0.flac",
+     "desain": "step/puddle",
+     "seed": 0,
+     "kali": 1.0,
+     "puncak": 0.042,
+     "kendali": {
+      "size": -0.3
+     },
+     "maks": 0.8
+    },
+    {
+     "berkas": "efek/langkah-basah-a1.flac",
+     "desain": "step/puddle",
+     "seed": 1,
+     "kali": 1.0,
+     "puncak": 0.062,
+     "kendali": {
+      "size": -0.3
+     },
+     "maks": 0.8
+    },
+    {
+     "berkas": "efek/langkah-basah-a2.flac",
+     "desain": "step/puddle",
+     "seed": 2,
+     "kali": 1.0,
+     "puncak": 0.093,
+     "kendali": {
+      "size": -0.3
+     },
+     "maks": 0.8
+    },
+    {
+     "berkas": "efek/langkah-basah-a3.flac",
+     "desain": "step/puddle",
+     "seed": 3,
+     "kali": 1.0,
+     "puncak": 0.048,
+     "kendali": {
+      "size": -0.3
+     },
+     "maks": 0.8
+    }
+   ]
+  },
+  "langkah-kayu": {
+   "stem": "foley",
+   "gainDb": -21,
+   "deskripsi": "a footstep on a wooden floor",
+   "versi": [
+    {
+     "berkas": "efek/langkah-kayu-a0.flac",
+     "desain": "step/floorboard",
+     "seed": 0,
+     "kali": 0.9863,
+     "puncak": 0.047,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-kayu-a1.flac",
+     "desain": "step/floorboard",
+     "seed": 1,
+     "kali": 0.7199,
+     "puncak": 0.089,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-kayu-a2.flac",
+     "desain": "step/floorboard",
+     "seed": 2,
+     "kali": 0.8109,
+     "puncak": 0.016,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-kayu-a4.flac",
+     "desain": "step/floorboard",
+     "seed": 4,
+     "kali": 1.0,
+     "puncak": 0.029,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/langkah-kayu-a5.flac",
+     "desain": "step/floorboard",
+     "seed": 5,
+     "kali": 1.0,
+     "puncak": 0.045,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 0.5
+    }
+   ]
+  },
+  "mendarat-batu": {
+   "stem": "foley",
+   "gainDb": -11,
+   "deskripsi": "a person jumping and landing on concrete",
+   "versi": [
+    {
+     "berkas": "efek/mendarat-batu-a0.flac",
+     "desain": "land/concrete",
+     "seed": 0,
+     "kali": 0.9484,
+     "puncak": 0.024,
+     "kendali": {},
+     "maks": 0.7
+    },
+    {
+     "berkas": "efek/mendarat-batu-a1.flac",
+     "desain": "land/concrete",
+     "seed": 1,
+     "kali": 1.0,
+     "puncak": 0.025,
+     "kendali": {},
+     "maks": 0.7
+    },
+    {
+     "berkas": "efek/mendarat-batu-a2.flac",
+     "desain": "land/concrete",
+     "seed": 2,
+     "kali": 0.938,
+     "puncak": 0.024,
+     "kendali": {},
+     "maks": 0.7
+    }
+   ]
+  },
+  "mendarat-air": {
+   "stem": "foley",
+   "gainDb": -10,
+   "deskripsi": "a splash of water",
+   "versi": [
+    {
+     "berkas": "efek/mendarat-air-a0.flac",
+     "desain": "splash/plunge",
+     "seed": 0,
+     "kali": 1.0,
+     "puncak": 0.113,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 1.0
+    },
+    {
+     "berkas": "efek/mendarat-air-a1.flac",
+     "desain": "splash/plunge",
+     "seed": 1,
+     "kali": 1.0,
+     "puncak": 0.037,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 1.0
+    },
+    {
+     "berkas": "efek/mendarat-air-a2.flac",
+     "desain": "splash/plunge",
+     "seed": 2,
+     "kali": 1.0,
+     "puncak": 0.113,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 1.0
+    }
+   ]
+  },
+  "jatuh-badan": {
+   "stem": "foley",
+   "gainDb": -10,
+   "deskripsi": "a person falling down on the floor",
+   "versi": [
+    {
+     "berkas": "efek/jatuh-badan-a0.flac",
+     "desain": "person/fall",
+     "seed": 0,
+     "kali": 0.9433,
+     "puncak": 0.765,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 1.4
+    },
+    {
+     "berkas": "efek/jatuh-badan-a1.flac",
+     "desain": "person/fall",
+     "seed": 1,
+     "kali": 0.7419,
+     "puncak": 0.028,
+     "kendali": {
+      "size": -0.2
+     },
+     "maks": 1.4
+    }
+   ]
+  },
+  "kucing-ngeong": {
+   "stem": "foley",
+   "gainDb": -16,
+   "deskripsi": "a cat meowing",
+   "versi": [
+    {
+     "berkas": "efek/kucing-ngeong-a3.flac",
+     "desain": "cat/meow",
+     "seed": 3,
+     "kali": 0.5188,
+     "puncak": 0.756,
+     "kendali": {},
+     "maks": 1.4
+    },
+    {
+     "berkas": "efek/kucing-ngeong-a0.flac",
+     "desain": "cat/meow",
+     "seed": 0,
+     "kali": 0.5102,
+     "puncak": 0.498,
+     "kendali": {},
+     "maks": 1.4
+    }
+   ]
+  },
+  "kucing-dengkur": {
+   "stem": "foley",
+   "gainDb": -25,
+   "deskripsi": "a cat purring",
+   "versi": [
+    {
+     "berkas": "efek/kucing-dengkur-a0.flac",
+     "desain": "cat/purr",
+     "seed": 0,
+     "kali": 0.9964,
+     "puncak": 2.183,
+     "kendali": {},
+     "maks": 2.8
+    }
+   ]
+  },
+  "kain-sambar": {
+   "stem": "foley",
+   "gainDb": -15,
+   "deskripsi": "cloth flapping quickly",
+   "versi": [
+    {
+     "berkas": "efek/kain-sambar-a0.flac",
+     "desain": "cloth/flag",
+     "seed": 0,
+     "kendali": {
+      "size": -0.4,
+      "bright": 0.3
+     },
+     "maks": 0.42,
+     "kali": 1.0,
+     "puncak": 0.312
+    },
+    {
+     "berkas": "efek/kain-sambar-a1.flac",
+     "desain": "cloth/flag",
+     "seed": 1,
+     "kendali": {
+      "size": -0.4,
+      "bright": 0.3
+     },
+     "maks": 0.42,
+     "kali": 1.0,
+     "puncak": 0.316
+    },
+    {
+     "berkas": "efek/kain-sambar-a2.flac",
+     "desain": "cloth/flag",
+     "seed": 2,
+     "kendali": {
+      "size": -0.4,
+      "bright": 0.3
+     },
+     "maks": 0.42,
+     "kali": 1.0,
+     "puncak": 0.171
+    },
+    {
+     "berkas": "efek/kain-sambar-b0.flac",
+     "desain": "swipe/hand",
+     "seed": 0,
+     "kendali": {},
+     "maks": 0.42,
+     "kali": 0.9244,
+     "puncak": 0.039
+    }
+   ]
+  },
+  "kain-kibar": {
+   "stem": "foley",
+   "gainDb": -15,
+   "deskripsi": "a flag flapping in the wind",
+   "versi": [
+    {
+     "berkas": "efek/kain-kibar-a0.flac",
+     "desain": "cloth/flag",
+     "seed": 0,
+     "kali": 1.0,
+     "puncak": 0.36,
+     "kendali": {},
+     "maks": 1.1
+    },
+    {
+     "berkas": "efek/kain-kibar-a1.flac",
+     "desain": "cloth/flag",
+     "seed": 1,
+     "kali": 1.0,
+     "puncak": 0.356,
+     "kendali": {},
+     "maks": 1.1
+    },
+    {
+     "berkas": "efek/kain-kibar-a2.flac",
+     "desain": "cloth/flag",
+     "seed": 2,
+     "kali": 1.0,
+     "puncak": 0.197,
+     "kendali": {},
+     "maks": 1.1
+    }
+   ]
+  },
+  "genggam": {
+   "stem": "foley",
+   "gainDb": -14,
+   "deskripsi": "a hand grabbing leather",
+   "versi": [
+    {
+     "berkas": "efek/genggam-a0.flac",
+     "desain": "leather/grab",
+     "seed": 0,
+     "kendali": {},
+     "maks": 0.35,
+     "kali": 0.9152,
+     "puncak": 0.112
+    },
+    {
+     "berkas": "efek/genggam-a1.flac",
+     "desain": "leather/grab",
+     "seed": 1,
+     "kendali": {},
+     "maks": 0.35,
+     "kali": 1.0,
+     "puncak": 0.098
+    }
+   ]
+  },
+  "cakar-kucing": {
+   "stem": "foley",
+   "gainDb": -19,
+   "deskripsi": "a small animal running with quick light steps",
+   "versi": [
+    {
+     "berkas": "efek/cakar-kucing-a1.flac",
+     "desain": "step/tile",
+     "seed": 1,
+     "kendali": {
+      "size": -0.9,
+      "hard": 0.3,
+      "rangkai": [
+       0,
+       0.07,
+       0.16,
+       0.22,
+       0.33,
+       0.39,
+       0.5,
+       0.57
+      ]
+     },
+     "maks": 0.9,
+     "kali": 0.9267,
+     "puncak": 0.08
+    },
+    {
+     "berkas": "efek/cakar-kucing-a2.flac",
+     "desain": "step/tile",
+     "seed": 2,
+     "kendali": {
+      "size": -0.9,
+      "hard": 0.3,
+      "rangkai": [
+       0,
+       0.07,
+       0.16,
+       0.22,
+       0.33,
+       0.39,
+       0.5,
+       0.57
+      ]
+     },
+     "maks": 0.9,
+     "kali": 1.0,
+     "puncak": 0.589
+    }
+   ]
+  },
+  "pintu-kayu": {
+   "stem": "foley",
+   "gainDb": -13,
+   "deskripsi": "a wooden door sliding open",
+   "versi": [
+    {
+     "berkas": "efek/pintu-kayu-a0.flac",
+     "desain": "drawer/wood",
+     "seed": 0,
+     "kali": 0.9734,
+     "puncak": 0.93,
+     "kendali": {
+      "size": 0.5
+     },
+     "maks": 1.4
+    },
+    {
+     "berkas": "efek/pintu-kayu-a1.flac",
+     "desain": "drawer/wood",
+     "seed": 1,
+     "kali": 1.0,
+     "puncak": 0.602,
+     "kendali": {
+      "size": 0.5
+     },
+     "maks": 1.4
+    },
+    {
+     "berkas": "efek/pintu-kayu-a2.flac",
+     "desain": "drawer/wood",
+     "seed": 2,
+     "kali": 1.0,
+     "puncak": 0.866,
+     "kendali": {
+      "size": 0.5
+     },
+     "maks": 1.4
+    }
+   ]
+  },
+  "korek-nyala": {
+   "stem": "efek",
+   "gainDb": -15,
+   "deskripsi": "a match being lit",
+   "versi": [
+    {
+     "berkas": "efek/korek-nyala-a0.flac",
+     "desain": "match/light",
+     "seed": 0,
+     "kali": 1.0,
+     "puncak": 0.061,
+     "kendali": {},
+     "maks": 1.6
+    }
+   ]
+  },
+  "desir-udara": {
+   "stem": "efek",
+   "gainDb": -16,
+   "deskripsi": "a whoosh of air",
+   "versi": [
+    {
+     "berkas": "efek/desir-udara-a0.flac",
+     "desain": "whoosh/airy",
+     "seed": 0,
+     "kali": 0.6087,
+     "puncak": 0.497,
+     "kendali": {},
+     "maks": 0.6
+    },
+    {
+     "berkas": "efek/desir-udara-a1.flac",
+     "desain": "whoosh/airy",
+     "seed": 1,
+     "kali": 0.6484,
+     "puncak": 0.079,
+     "kendali": {},
+     "maks": 0.6
+    },
+    {
+     "berkas": "efek/desir-udara-a2.flac",
+     "desain": "whoosh/airy",
+     "seed": 2,
+     "kali": 0.7106,
+     "puncak": 0.052,
+     "kendali": {},
+     "maks": 0.6
+    },
+    {
+     "berkas": "efek/desir-udara-a3.flac",
+     "desain": "whoosh/airy",
+     "seed": 3,
+     "kali": 0.83,
+     "puncak": 0.039,
+     "kendali": {},
+     "maks": 0.6
+    }
+   ]
+  },
+  "desir-cepat": {
+   "stem": "efek",
+   "gainDb": -16,
+   "deskripsi": "a fast swish",
+   "versi": [
+    {
+     "berkas": "efek/desir-cepat-a0.flac",
+     "desain": "swish/fast",
+     "seed": 0,
+     "kali": 0.8062,
+     "puncak": 0.358,
+     "kendali": {},
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/desir-cepat-a1.flac",
+     "desain": "swish/fast",
+     "seed": 1,
+     "kali": 0.6879,
+     "puncak": 0.046,
+     "kendali": {},
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/desir-cepat-a2.flac",
+     "desain": "swish/fast",
+     "seed": 2,
+     "kali": 0.6367,
+     "puncak": 0.066,
+     "kendali": {},
+     "maks": 0.5
+    },
+    {
+     "berkas": "efek/desir-cepat-a3.flac",
+     "desain": "swish/fast",
+     "seed": 3,
+     "kali": 0.8719,
+     "puncak": 0.04,
+     "kendali": {},
+     "maks": 0.5
+    }
+   ]
+  },
+  "desir-besar": {
+   "stem": "efek",
+   "gainDb": -14,
+   "deskripsi": "a deep whoosh",
+   "versi": [
+    {
+     "berkas": "efek/desir-besar-a0.flac",
+     "desain": "whoosh/low",
+     "seed": 0,
+     "kali": 0.6023,
+     "puncak": 0.35,
+     "kendali": {},
+     "maks": 1.6
+    },
+    {
+     "berkas": "efek/desir-besar-a1.flac",
+     "desain": "whoosh/low",
+     "seed": 1,
+     "kali": 0.5518,
+     "puncak": 0.581,
+     "kendali": {},
+     "maks": 1.6
+    },
+    {
+     "berkas": "efek/desir-besar-a2.flac",
+     "desain": "whoosh/low",
+     "seed": 2,
+     "kali": 0.5647,
+     "puncak": 0.397,
+     "kendali": {},
+     "maks": 1.6
+    }
+   ]
+  },
+  "guntur-jauh": {
+   "stem": "ambience",
+   "gainDb": -9,
+   "deskripsi": "distant thunder rolling",
+   "versi": [
+    {
+     "berkas": "efek/guntur-jauh-a0.flac",
+     "desain": "thunder/roll",
+     "seed": 0,
+     "kali": 0.6127,
+     "puncak": 1.402,
+     "kendali": {},
+     "maks": 6.0
+    }
+   ]
+  }
+ },
+ "nada": {
+  "pizzicato": {
+   "berkas": {
+    "28": "nada/pizzicato-28.flac",
+    "32": "nada/pizzicato-32.flac",
+    "36": "nada/pizzicato-36.flac",
+    "40": "nada/pizzicato-40.flac",
+    "48": "nada/pizzicato-48.flac",
+    "52": "nada/pizzicato-52.flac",
+    "56": "nada/pizzicato-56.flac",
+    "60": "nada/pizzicato-60.flac",
+    "64": "nada/pizzicato-64.flac",
+    "68": "nada/pizzicato-68.flac",
+    "72": "nada/pizzicato-72.flac",
+    "76": "nada/pizzicato-76.flac",
+    "80": "nada/pizzicato-80.flac",
+    "84": "nada/pizzicato-84.flac"
+   }
+  },
+  "upright_bass": {
+   "berkas": {
+    "28": "nada/upright_bass-28.flac",
+    "31": "nada/upright_bass-31.flac",
+    "34": "nada/upright_bass-34.flac",
+    "37": "nada/upright_bass-37.flac",
+    "40": "nada/upright_bass-40.flac",
+    "43": "nada/upright_bass-43.flac",
+    "46": "nada/upright_bass-46.flac",
+    "49": "nada/upright_bass-49.flac",
+    "52": "nada/upright_bass-52.flac",
+    "55": "nada/upright_bass-55.flac"
+   }
+  },
+  "string_pad": {
+   "berkas": {
+    "48": "nada/string_pad-48.flac",
+    "52": "nada/string_pad-52.flac",
+    "56": "nada/string_pad-56.flac",
+    "60": "nada/string_pad-60.flac",
+    "64": "nada/string_pad-64.flac",
+    "68": "nada/string_pad-68.flac",
+    "72": "nada/string_pad-72.flac",
+    "76": "nada/string_pad-76.flac",
+    "80": "nada/string_pad-80.flac",
+    "84": "nada/string_pad-84.flac"
+   }
+  },
+  "felt_piano": {
+   "berkas": {
+    "33": "nada/felt_piano-33.flac",
+    "36": "nada/felt_piano-36.flac",
+    "39": "nada/felt_piano-39.flac",
+    "42": "nada/felt_piano-42.flac",
+    "48": "nada/felt_piano-48.flac",
+    "51": "nada/felt_piano-51.flac",
+    "54": "nada/felt_piano-54.flac",
+    "57": "nada/felt_piano-57.flac",
+    "60": "nada/felt_piano-60.flac",
+    "63": "nada/felt_piano-63.flac",
+    "66": "nada/felt_piano-66.flac",
+    "69": "nada/felt_piano-69.flac",
+    "72": "nada/felt_piano-72.flac",
+    "75": "nada/felt_piano-75.flac",
+    "78": "nada/felt_piano-78.flac",
+    "81": "nada/felt_piano-81.flac",
+    "84": "nada/felt_piano-84.flac",
+    "87": "nada/felt_piano-87.flac"
+   }
+  },
+  "celesta": {
+   "berkas": {
+    "60": "nada/celesta-60.flac",
+    "65": "nada/celesta-65.flac",
+    "70": "nada/celesta-70.flac",
+    "75": "nada/celesta-75.flac",
+    "80": "nada/celesta-80.flac",
+    "85": "nada/celesta-85.flac",
+    "90": "nada/celesta-90.flac",
+    "95": "nada/celesta-95.flac",
+    "100": "nada/celesta-100.flac"
+   }
+  },
+  "harp": {
+   "berkas": {
+    "49": "nada/harp-49.flac",
+    "53": "nada/harp-53.flac",
+    "57": "nada/harp-57.flac",
+    "61": "nada/harp-61.flac",
+    "65": "nada/harp-65.flac",
+    "69": "nada/harp-69.flac",
+    "73": "nada/harp-73.flac",
+    "77": "nada/harp-77.flac",
+    "81": "nada/harp-81.flac",
+    "85": "nada/harp-85.flac",
+    "89": "nada/harp-89.flac"
+   }
+  },
+  "marimba": {
+   "berkas": {
+    "49": "nada/marimba-49.flac",
+    "53": "nada/marimba-53.flac",
+    "57": "nada/marimba-57.flac",
+    "61": "nada/marimba-61.flac",
+    "65": "nada/marimba-65.flac",
+    "69": "nada/marimba-69.flac",
+    "73": "nada/marimba-73.flac",
+    "77": "nada/marimba-77.flac",
+    "81": "nada/marimba-81.flac",
+    "85": "nada/marimba-85.flac"
+   }
+  }
+ },
+ "pukul": {
+  "kocok": [
+   "pukul/kocok-0.flac",
+   "pukul/kocok-1.flac",
+   "pukul/kocok-2.flac",
+   "pukul/kocok-3.flac",
+   "pukul/kocok-4.flac",
+   "pukul/kocok-5.flac"
+  ],
+  "cajon-bas": [
+   "pukul/cajon-bas-0.flac",
+   "pukul/cajon-bas-1.flac",
+   "pukul/cajon-bas-2.flac",
+   "pukul/cajon-bas-3.flac",
+   "pukul/cajon-bas-4.flac",
+   "pukul/cajon-bas-5.flac"
+  ],
+  "cajon-tepi": [
+   "pukul/cajon-tepi-0.flac",
+   "pukul/cajon-tepi-1.flac",
+   "pukul/cajon-tepi-2.flac",
+   "pukul/cajon-tepi-3.flac",
+   "pukul/cajon-tepi-4.flac"
+  ],
+  "bongo-tinggi": [
+   "pukul/bongo-tinggi-0.flac",
+   "pukul/bongo-tinggi-1.flac",
+   "pukul/bongo-tinggi-2.flac"
+  ],
+  "bongo-rendah": [
+   "pukul/bongo-rendah-0.flac",
+   "pukul/bongo-rendah-1.flac",
+   "pukul/bongo-rendah-2.flac"
+  ],
+  "kayu": [
+   "pukul/kayu-0.flac",
+   "pukul/kayu-1.flac",
+   "pukul/kayu-2.flac",
+   "pukul/kayu-3.flac",
+   "pukul/kayu-4.flac"
+  ],
+  "timpani": [
+   "pukul/timpani-0.flac",
+   "pukul/timpani-1.flac",
+   "pukul/timpani-2.flac"
+  ],
+  "simbal-naik": [
+   "pukul/simbal-naik-0.flac"
+  ]
+ },
+ "alas": {
+  "hujan-atap": {
+   "berkas": "alas/hujan-atap.flac",
+   "gainDb": -17,
+   "deskripsi": "rain falling on a terrace"
+  },
+  "angin-atap": {
+   "berkas": "alas/angin-atap.flac",
+   "gainDb": -24,
+   "deskripsi": "wind blowing"
+  }
+ }
+}

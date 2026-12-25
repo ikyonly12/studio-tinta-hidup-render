@@ -1,0 +1,231 @@
+{
+ "id": "dapur-arsy",
+ "keterangan": "Dapur kecil pagi hari: roti melompat dari pemanggang dan ditangkap Arsy, dijejalkan ke tas hingga remahnya memanggil kucing masuk tas, lalu ritsleting macet dan ekor kucing menggelitik hidungnya.",
+ "untuk": "this-is-arsy",
+ "stage": "scenes/dapur-arsy/stage.js",
+ "varian": "scenes/dapur-arsy/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "roti-panggang",
+  "tas",
+  "kucing",
+  "pemanggang",
+  "sisir"
+ ],
+ "posisi": {
+  "kuas-arsy": [
+   -0.38,
+   0,
+   -0.12
+  ],
+  "roti-panggang": [
+   -1.02,
+   0.9,
+   -1.14
+  ],
+  "tas": [
+   0.52,
+   0,
+   0.08
+  ],
+  "kucing": [
+   1.1,
+   0.8,
+   -1.3
+  ],
+  "pemanggang": [
+   -1.02,
+   0.8,
+   -1.14
+  ],
+  "sisir": [
+   -0.3,
+   1.45,
+   -0.2
+  ]
+ },
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  }
+ },
+ "kamera": {
+  "sarapan-s090": {
+   "pos": [
+    0.85,
+    1.5,
+    3.4
+   ],
+   "target": [
+    -0.3,
+    0.92,
+    -0.5
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "sarapan-s100": {
+   "pos": [
+    1.42,
+    1.18,
+    1.95
+   ],
+   "target": [
+    0.3,
+    0.62,
+    0.02
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "sarapan-s110": {
+   "pos": [
+    -0.35,
+    1.62,
+    3.65
+   ],
+   "target": [
+    0.32,
+    0.68,
+    -0.55
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "sarapan-s120": {
+   "pos": [
+    1.58,
+    1.1,
+    2.12
+   ],
+   "target": [
+    0.3,
+    0.72,
+    0.05
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  }
+ },
+ "aksi": {
+  "sarapan": {
+   "rig": "kuas-arsy",
+   "benda": "roti-panggang",
+   "durasi": 13,
+   "titik": {
+    "pop": 0.35,
+    "tangkap": 0.95,
+    "mendarat": 1.15,
+    "jejal": 3.55,
+    "remah": 4.15,
+    "kucingEndus": 5,
+    "kucingTurun": 5.7,
+    "kucingLompat": 8.05,
+    "kucingMasuk": 8.75,
+    "kepalaKucing": 9.45,
+    "ritsleting": 9.6,
+    "ekorMenggelitik": 11.1,
+    "bersinDitahan": 12.55
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 2.54,
+      "layar": -0.002
+     },
+     {
+      "t": 2.78,
+      "layar": 0.266
+     },
+     {
+      "t": 3.02,
+      "layar": 0.266
+     },
+     {
+      "t": 5.46,
+      "layar": 0.031
+     },
+     {
+      "t": 5.72,
+      "layar": 0.031
+     },
+     {
+      "t": 8.96,
+      "layar": 0.239
+     },
+     {
+      "t": 9.2,
+      "layar": 0.239
+     }
+    ]
+   }
+  }
+ },
+ "tampilan": {
+  "sarapan-s090": {
+   "set": "dapur-kecil-pagi",
+   "camera": "sarapan-s090",
+   "aksi": "sarapan",
+   "aset": [
+    "kuas-arsy",
+    "roti-panggang",
+    "pemanggang",
+    "tas",
+    "sisir"
+   ]
+  },
+  "sarapan-s100": {
+   "set": "dapur-kecil-pagi",
+   "camera": "sarapan-s100",
+   "aksi": "sarapan",
+   "aset": [
+    "kuas-arsy",
+    "roti-panggang",
+    "tas"
+   ]
+  },
+  "sarapan-s110": {
+   "set": "dapur-kecil-pagi",
+   "camera": "sarapan-s110",
+   "aksi": "sarapan",
+   "aset": [
+    "kuas-arsy",
+    "tas",
+    "kucing",
+    "roti-panggang"
+   ]
+  },
+  "sarapan-s120": {
+   "set": "dapur-kecil-pagi",
+   "camera": "sarapan-s120",
+   "aksi": "sarapan",
+   "aset": [
+    "kuas-arsy",
+    "tas",
+    "kucing",
+    "roti-panggang"
+   ]
+  }
+ }
+}

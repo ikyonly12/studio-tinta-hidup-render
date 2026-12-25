@@ -1,0 +1,572 @@
+{
+ "id": "teras-arsy",
+ "keterangan": "Teras dan gerbang rumah pagi hari: Arsy terkunci di luar, meminta tolong ibu, lalu menancap papan namanya di gerbang.",
+ "untuk": "this-is-arsy",
+ "stage": "scenes/teras-arsy/stage.js",
+ "varian": "scenes/teras-arsy/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-ibu"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kuas-ibu",
+  "pintu",
+  "kunci",
+  "tas",
+  "catatan",
+  "sisir",
+  "papan-nama",
+  "kucing",
+  "payung",
+  "tali",
+  "sendok",
+  "kaus-kaki",
+  "pensil",
+  "tali-sepatu"
+ ],
+ "posisi": {
+  "kuas-arsy": [
+   -0.52,
+   0.34,
+   -1.13
+  ],
+  "kuas-ibu": [
+   -0.73,
+   0.34,
+   -1.4
+  ],
+  "kunci": [
+   -0.42,
+   1.55,
+   -1.82
+  ],
+  "tas": [
+   -0.02,
+   0.34,
+   -1
+  ],
+  "papan-nama": [
+   1.05,
+   0,
+   2.28
+  ]
+ },
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-ibu": {
+   "sebutan": "Ibu",
+   "gender": "perempuan",
+   "umur": "dewasa"
+  }
+ },
+ "kamera": {
+  "teras-s150": {
+   "pos": [
+    1.3,
+    1.62,
+    1.5
+   ],
+   "target": [
+    -0.52,
+    1.28,
+    -1.35
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "teras-s160": {
+   "pos": [
+    0.95,
+    1.55,
+    0.62
+   ],
+   "target": [
+    -0.36,
+    1.18,
+    -1.02
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "teras-s170": {
+   "pos": [
+    0.62,
+    1.78,
+    -0.05
+   ],
+   "target": [
+    -0.46,
+    1.52,
+    -1.5
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "teras-s180": {
+   "pos": [
+    1.05,
+    1.3,
+    1.3
+   ],
+   "target": [
+    -0.42,
+    0.82,
+    -0.4
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "teras-s190": {
+   "pos": [
+    0.22,
+    1.02,
+    1.02
+   ],
+   "target": [
+    -0.43,
+    0.62,
+    0
+   ],
+   "fov": 33,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "teras-s200": {
+   "pos": [
+    1.15,
+    1.66,
+    0.5
+   ],
+   "target": [
+    -0.52,
+    1.3,
+    -1.35
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "teras-s210": {
+   "pos": [
+    1.35,
+    1.72,
+    0.85
+   ],
+   "target": [
+    -0.48,
+    1.28,
+    -1.12
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "teras-s220": {
+   "pos": [
+    1.75,
+    1.69,
+    0.81
+   ],
+   "target": [
+    -0.65,
+    1.06,
+    -1.39
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 3.053,
+    "ukuran": "luas"
+   }
+  },
+  "teras-s230": {
+   "pos": [
+    0.32,
+    1.74,
+    5.8
+   ],
+   "target": [
+    0.78,
+    0.82,
+    2.25
+   ],
+   "fov": 47,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "teras-s240": {
+   "pos": [
+    0.3,
+    1.7,
+    5.7
+   ],
+   "target": [
+    0.77,
+    0.8,
+    2.22
+   ],
+   "fov": 47,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "teras-s250": {
+   "pos": [
+    0.3,
+    1.66,
+    5.6
+   ],
+   "target": [
+    0.77,
+    0.78,
+    2.3
+   ],
+   "fov": 47,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  }
+ },
+ "aksi": {
+  "teras": {
+   "rig": "kuas-arsy",
+   "benda": "kunci",
+   "durasi": 33.08333,
+   "titik": {
+    "klik-pintu": 1.55,
+    "coba-knop": 2.75,
+    "kucing-pop": 7.2,
+    "tangan-kosong": 8.9,
+    "coret-alone": 15.85,
+    "tulis-ask": 16.35,
+    "ketuk-satu": 18.35,
+    "ketuk-dua": 18.8,
+    "serah-kunci": 20.95,
+    "lepas-sisir": 21.6,
+    "tancap-papan": 26.45,
+    "tersandung": 31.35
+   },
+   "kontak": {
+    "jenis": "daftar",
+    "titik": [
+     {
+      "t": 0.5,
+      "layar": 0.228
+     },
+     {
+      "t": 0.85,
+      "layar": 0.17
+     },
+     {
+      "t": 1.2,
+      "layar": 0.214
+     },
+     {
+      "t": 1.55,
+      "layar": 0.242
+     },
+     {
+      "t": 2.3,
+      "layar": 0.242
+     },
+     {
+      "t": 2.65,
+      "layar": 0.242
+     },
+     {
+      "t": 3,
+      "layar": 0.242
+     },
+     {
+      "t": 4.6,
+      "layar": 0.242
+     },
+     {
+      "t": 4.9,
+      "layar": 0.242
+     },
+     {
+      "t": 5.2,
+      "layar": 0.242
+     },
+     {
+      "t": 8.3,
+      "layar": -0.137
+     },
+     {
+      "t": 8.65,
+      "layar": 0.003
+     },
+     {
+      "t": 11.5,
+      "layar": -0.164
+     },
+     {
+      "t": 11.85,
+      "layar": -0.338
+     },
+     {
+      "t": 12.2,
+      "layar": -0.583
+     },
+     {
+      "t": 12.55,
+      "layar": -0.861
+     },
+     {
+      "t": 12.9,
+      "layar": -1.184
+     },
+     {
+      "t": 17.77,
+      "layar": -0.835
+     },
+     {
+      "t": 18.09,
+      "layar": -0.535
+     },
+     {
+      "t": 18.41,
+      "layar": -0.106
+     },
+     {
+      "t": 18.73,
+      "layar": -0.106
+     },
+     {
+      "t": 19.42,
+      "layar": -0.167
+     },
+     {
+      "t": 19.74,
+      "layar": -0.062
+     },
+     {
+      "t": 22.77,
+      "layar": -0.159
+     },
+     {
+      "t": 23.09,
+      "layar": -0.436
+     },
+     {
+      "t": 23.41,
+      "layar": -0.775
+     },
+     {
+      "t": 23.73,
+      "layar": -1.106
+     },
+     {
+      "t": 24.05,
+      "layar": -1.422
+     },
+     {
+      "t": 24.37,
+      "layar": -1.884
+     },
+     {
+      "t": 24.69,
+      "layar": -2
+     },
+     {
+      "t": 25.01,
+      "layar": -2
+     },
+     {
+      "t": 25.33,
+      "layar": -2
+     },
+     {
+      "t": 25.65,
+      "layar": -2
+     },
+     {
+      "t": 25.97,
+      "layar": -2
+     },
+     {
+      "t": 26.29,
+      "layar": -2
+     },
+     {
+      "t": 27.87,
+      "layar": -2
+     },
+     {
+      "t": 28.19,
+      "layar": -2
+     },
+     {
+      "t": 31.35,
+      "layar": 2
+     },
+     {
+      "t": 31.65,
+      "layar": 2
+     }
+    ]
+   }
+  }
+ },
+ "tampilan": {
+  "teras-s150": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s150",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "pintu",
+    "kunci",
+    "tas",
+    "sisir"
+   ]
+  },
+  "teras-s160": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s160",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "tas",
+    "payung",
+    "tali",
+    "sendok",
+    "kaus-kaki",
+    "kucing",
+    "sisir"
+   ]
+  },
+  "teras-s170": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s170",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "pintu",
+    "kunci"
+   ]
+  },
+  "teras-s180": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s180",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "tas",
+    "sisir",
+    "kucing"
+   ]
+  },
+  "teras-s190": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s190",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "catatan",
+    "pensil"
+   ]
+  },
+  "teras-s200": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s200",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "pintu",
+    "kunci"
+   ]
+  },
+  "teras-s210": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s210",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ibu",
+    "pintu",
+    "kunci",
+    "sisir",
+    "kucing",
+    "tas"
+   ]
+  },
+  "teras-s220": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s220",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "kuas-ibu",
+    "tas",
+    "kunci",
+    "kucing"
+   ]
+  },
+  "teras-s230": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s230",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "papan-nama",
+    "tas",
+    "kunci"
+   ]
+  },
+  "teras-s240": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s240",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "papan-nama",
+    "tali-sepatu",
+    "kunci",
+    "kuas-ibu",
+    "kucing"
+   ]
+  },
+  "teras-s250": {
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s250",
+   "aksi": "teras",
+   "aset": [
+    "kuas-arsy",
+    "papan-nama",
+    "tali-sepatu",
+    "kucing"
+   ]
+  }
+ }
+}

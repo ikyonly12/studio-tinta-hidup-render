@@ -1,0 +1,1676 @@
+{
+ "episode": "this-is-arsy",
+ "label": "THIS IS ARSY",
+ "style": "style-03",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 251225,
+ "samples": 12,
+ "captions": {
+  "mode": "phrase",
+  "y": 0.76
+ },
+ "cast": [
+  {
+   "id": "narrator",
+   "role": "narrator",
+   "voiceGender": "perempuan",
+   "language": "en"
+  },
+  {
+   "id": "arsy",
+   "rig": "kuas-arsy",
+   "engine": "muse-tts",
+   "preset": "boisterous-rosette",
+   "voiceGender": "perempuan",
+   "language": "en"
+  },
+  {
+   "id": "mom",
+   "rig": "kuas-ibu",
+   "engine": "muse-tts",
+   "preset": "homey-slipper",
+   "voiceGender": "perempuan",
+   "language": "en"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "text": "This is Arsy, and today she is leaving home alone.",
+   "durationSec": 3.778792,
+   "intent": "warm, dry irony"
+  },
+  {
+   "id": "l02",
+   "speaker": "arsy",
+   "text": "Outside. Alone. One whole minute.",
+   "durationSec": 2.628,
+   "intent": "serious captain"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "She wrote it down, so it was official.",
+   "durationSec": 2.56775,
+   "intent": "warm, amused"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "First, she packed everything a brave explorer might need.",
+   "durationSec": 3.7015,
+   "intent": "building"
+  },
+  {
+   "id": "l05",
+   "speaker": "arsy",
+   "text": "Umbrella. Rope. Spoon. Emergency sock.",
+   "durationSec": 3.216375,
+   "intent": "proud checklist"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "Then she chose her fastest shoes.",
+   "durationSec": 2.8465,
+   "intent": "deadpan"
+  },
+  {
+   "id": "l07",
+   "speaker": "arsy",
+   "text": "Matching is optional.",
+   "durationSec": 1.500625,
+   "intent": "unbothered, to camera"
+  },
+  {
+   "id": "l08",
+   "speaker": "arsy",
+   "text": "Hair, cooperate. We have a schedule.",
+   "durationSec": 2.298208,
+   "intent": "bossy, then stuck"
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "text": "Breakfast refused to follow the schedule.",
+   "durationSec": 2.587625,
+   "intent": "playful"
+  },
+  {
+   "id": "l10",
+   "speaker": "arsy",
+   "text": "Stay. Please?",
+   "durationSec": 1.59825,
+   "intent": "pleading to toast"
+  },
+  {
+   "id": "l11",
+   "speaker": "narrator",
+   "text": "Unfortunately, toast is cat language for \"come here.\"",
+   "durationSec": 3.596167,
+   "intent": "dry"
+  },
+  {
+   "id": "l12",
+   "speaker": "arsy",
+   "text": "No passengers. This is a solo mission.",
+   "durationSec": 2.424042,
+   "intent": "stern, tickled"
+  },
+  {
+   "id": "l13",
+   "speaker": "narrator",
+   "text": "At last, Arsy was ready.",
+   "durationSec": 2.174292,
+   "intent": "ironic"
+  },
+  {
+   "id": "l14",
+   "speaker": "arsy",
+   "text": "Ready. Steady. Grown-up.",
+   "durationSec": 1.890458,
+   "intent": "brave breath"
+  },
+  {
+   "id": "l15",
+   "speaker": "narrator",
+   "text": "The key, however, had stayed home.",
+   "durationSec": 2.726667,
+   "intent": "soft, after silence"
+  },
+  {
+   "id": "l16",
+   "speaker": "arsy",
+   "text": "Umbrella... rope... spoon... sock... cat.",
+   "durationSec": 3.193333,
+   "intent": "searching, deflating"
+  },
+  {
+   "id": "l17",
+   "speaker": "narrator",
+   "text": "Everything except the one thing she needed.",
+   "durationSec": 2.799208,
+   "intent": "gentle"
+  },
+  {
+   "id": "l18",
+   "speaker": "arsy",
+   "text": "I do not need help. I just... need the door.",
+   "durationSec": 3.148083,
+   "intent": "holding back, small"
+  },
+  {
+   "id": "l19",
+   "speaker": "arsy",
+   "text": "Asking is also a plan.",
+   "durationSec": 1.85125,
+   "intent": "deciding"
+  },
+  {
+   "id": "l20",
+   "speaker": "arsy",
+   "text": "Mom? I need help, please.",
+   "durationSec": 2.081,
+   "intent": "brave, polite"
+  },
+  {
+   "id": "l21",
+   "speaker": "mom",
+   "text": "Coming, Captain. Nice asking.",
+   "durationSec": 2.249167,
+   "intent": "warm adult"
+  },
+  {
+   "id": "l22",
+   "speaker": "narrator",
+   "text": "Arsy did not do it alone after all.",
+   "durationSec": 2.616625,
+   "intent": "warm"
+  },
+  {
+   "id": "l23",
+   "speaker": "arsy",
+   "text": "But I did the asking myself.",
+   "durationSec": 1.879083,
+   "intent": "proud, to camera"
+  },
+  {
+   "id": "l24",
+   "speaker": "narrator",
+   "text": "This is Arsy: brave, prepared, and—",
+   "durationSec": 3.016875,
+   "intent": "title-card warmth, cut off"
+  },
+  {
+   "id": "l25",
+   "speaker": "arsy",
+   "text": "—almost ready.",
+   "durationSec": 1.035292,
+   "intent": "sheepish smile"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "persiapan-s010",
+   "motion": [
+    "persiapan"
+   ],
+   "intent": "Arsy prepares to leave home alone",
+   "line": "l01",
+   "leadFrames": 1,
+   "tailFrames": 6,
+   "durationFrames": 98,
+   "from": 0,
+   "assets": [
+    "kuas-arsy",
+    "tas",
+    "kunci"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "awal",
+    "action": "She fixes her ponytail and faces the front door like a mountain",
+    "set": "This place is where the s010 problem physically happens in the morning",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kuas-arsy",
+     "why": "The wide frame shows Arsy, bag, key hook, mirror, shoes and door together"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s010 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s010 without relying on dialogue alone",
+     "kunci": "petunjuk: kunci makes this exact story beat readable in s010 without relying on dialogue alone"
+    }
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 24,
+     "sound": "kain-kibar"
+    }
+   ]
+  },
+  {
+   "id": "s020",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "persiapan-s020",
+   "motion": [
+    "persiapan"
+   ],
+   "intent": "Arsy makes the one-minute rule official",
+   "line": "l02",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 73,
+   "from": 4.0833,
+   "assets": [
+    "kuas-arsy",
+    "catatan",
+    "pensil",
+    "tas"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s010",
+    "action": "She writes the mission and clips the note to her bag",
+    "set": "This place is where the s020 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "catatan",
+     "why": "The closer frame lets the note and her serious hands carry the joke"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s020 without relying on dialogue alone",
+     "catatan": "tanam: catatan makes this exact story beat readable in s020 without relying on dialogue alone",
+     "pensil": "petunjuk: pensil makes this exact story beat readable in s020 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s020 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s010 causes the action in s020 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 28,
+     "sound": "kertas-kibar"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 64,
+     "sound": "denting"
+    }
+   ]
+  },
+  {
+   "id": "s030",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "persiapan-s030",
+   "motion": [
+    "persiapan"
+   ],
+   "intent": "The written mission can be read clearly",
+   "line": "l03",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 71,
+   "from": 7.125,
+   "assets": [
+    "catatan",
+    "kuas-arsy",
+    "tas"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s020",
+    "action": "She salutes the note she has just written",
+    "set": "This place is where the s030 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "catatan",
+     "why": "The note fills the frame so its words become a planted promise"
+    },
+    "elements": {
+     "catatan": "tanam: catatan makes this exact story beat readable in s030 without relying on dialogue alone",
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s030 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s030 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s020 causes the action in s030 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 20,
+     "sound": "kain-kibar"
+    }
+   ]
+  },
+  {
+   "id": "s040",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "persiapan-s040",
+   "motion": [
+    "persiapan"
+   ],
+   "intent": "Arsy packs far more than she needs",
+   "line": "l04",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 98,
+   "from": 10.0833,
+   "assets": [
+    "kuas-arsy",
+    "tas"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s030",
+    "action": "Explorer gear flies into the bag until it swells",
+    "set": "This place is where the s040 problem physically happens in the morning",
+    "camera": {
+     "reason": "ungkap",
+     "on": "tas",
+     "why": "The medium frame shows each object land and the bag grow"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s040 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s040 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s030 causes the action in s040 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 20,
+     "sound": "kain-kibar"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 88,
+     "sound": "gedebuk"
+    }
+   ]
+  },
+  {
+   "id": "s050",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "persiapan-s050",
+   "motion": [
+    "persiapan"
+   ],
+   "intent": "Her checklist items appear one by one",
+   "line": "l05",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 87,
+   "from": 14.1667,
+   "assets": [
+    "kuas-arsy",
+    "tas",
+    "payung",
+    "tali",
+    "sendok",
+    "kaus-kaki"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s040",
+    "action": "She counts umbrella rope spoon and emergency sock",
+    "set": "This place is where the s050 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "tas",
+     "why": "The bag close-up matches every spoken item to a visible object"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s050 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s050 without relying on dialogue alone",
+     "payung": "petunjuk: payung makes this exact story beat readable in s050 without relying on dialogue alone",
+     "tali": "petunjuk: tali makes this exact story beat readable in s050 without relying on dialogue alone",
+     "sendok": "petunjuk: sendok makes this exact story beat readable in s050 without relying on dialogue alone",
+     "kaus-kaki": "petunjuk: kaus-kaki makes this exact story beat readable in s050 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s040 causes the action in s050 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 8,
+     "sound": "denting"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 27,
+     "sound": "denting"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 46,
+     "sound": "denting"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 65,
+     "sound": "denting"
+    }
+   ]
+  },
+  {
+   "id": "s060",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "persiapan-s060",
+   "motion": [
+    "persiapan"
+   ],
+   "intent": "Her fastest shoes do not match",
+   "line": "l06",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 78,
+   "from": 17.7917,
+   "assets": [
+    "kuas-arsy",
+    "sepatu-beda"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s050",
+    "action": "She steps forward in one red boot and one teal sneaker",
+    "set": "This place is where the s060 problem physically happens in the morning",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "The low frame makes the mismatched shoes impossible to miss"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s060 without relying on dialogue alone",
+     "sepatu-beda": "petunjuk: sepatu-beda makes this exact story beat readable in s060 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s050 causes the action in s060 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 50,
+     "sound": "langkah-kayu"
+    }
+   ]
+  },
+  {
+   "id": "s070",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "persiapan-s070",
+   "motion": [
+    "persiapan"
+   ],
+   "intent": "Arsy refuses to be embarrassed by the shoes",
+   "line": "l07",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 46,
+   "from": 21.0417,
+   "assets": [
+    "kuas-arsy",
+    "sepatu-beda"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s060",
+    "action": "She looks to camera and wiggles her toes",
+    "set": "This place is where the s070 problem physically happens in the morning",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "The reaction frame catches her unbothered face above the shoes"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s070 without relying on dialogue alone",
+     "sepatu-beda": "petunjuk: sepatu-beda makes this exact story beat readable in s070 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s060 causes the action in s070 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 10,
+     "sound": "denting"
+    }
+   ]
+  },
+  {
+   "id": "s080",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "persiapan-s080",
+   "motion": [
+    "persiapan"
+   ],
+   "intent": "The comb gets stuck in her ponytail",
+   "line": "l08",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 65,
+   "from": 22.9583,
+   "assets": [
+    "kuas-arsy",
+    "sisir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s070",
+    "action": "She brushes fast, pulls once, then leaves the comb there",
+    "set": "This place is where the s080 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "sisir",
+     "why": "The mirror frame shows hair, comb and her annoyed decision"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s080 without relying on dialogue alone",
+     "sisir": "petunjuk: sisir makes this exact story beat readable in s080 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s070 causes the action in s080 to happen next"
+   },
+   "allowCut": true,
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 48,
+     "sound": "pegas-habis"
+    }
+   ]
+  },
+  {
+   "id": "s090",
+   "scene": "dapur-arsy",
+   "set": "dapur-kecil-pagi",
+   "camera": "sarapan-s090",
+   "motion": [
+    "sarapan"
+   ],
+   "intent": "Breakfast toast launches into the air",
+   "line": "l09",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 72,
+   "from": 0,
+   "assets": [
+    "kuas-arsy",
+    "roti-panggang",
+    "pemanggang",
+    "tas",
+    "sisir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s080",
+    "action": "Arsy catches the flying toast with both hands",
+    "set": "This place is where the s090 problem physically happens in the morning",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "The kitchen frame shows toaster, toast arc and her catch"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s090 without relying on dialogue alone",
+     "roti-panggang": "petunjuk: roti-panggang makes this exact story beat readable in s090 without relying on dialogue alone",
+     "pemanggang": "petunjuk: pemanggang makes this exact story beat readable in s090 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s090 without relying on dialogue alone",
+     "sisir": "petunjuk: sisir makes this exact story beat readable in s090 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s080 causes the action in s090 to happen next"
+   },
+   "transition": {
+    "type": "kuas",
+    "frames": 12,
+    "direction": "kanan"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 4,
+     "sound": "desir-lompat"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 22,
+     "sound": "tangkap"
+    }
+   ]
+  },
+  {
+   "id": "s100",
+   "scene": "dapur-arsy",
+   "set": "dapur-kecil-pagi",
+   "camera": "sarapan-s100",
+   "motion": [
+    "sarapan"
+   ],
+   "intent": "The toast is stuffed into her bag",
+   "line": "l10",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 48,
+   "from": 3.0,
+   "assets": [
+    "kuas-arsy",
+    "roti-panggang",
+    "tas"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s090",
+    "action": "She pushes the toast down while crumbs fall",
+    "set": "This place is where the s100 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "tas",
+     "why": "The bag close-up proves where the toast and crumbs go"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s100 without relying on dialogue alone",
+     "roti-panggang": "petunjuk: roti-panggang makes this exact story beat readable in s100 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s100 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s090 causes the action in s100 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 8,
+     "sound": "kain-sambar"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 26,
+     "sound": "denting"
+    }
+   ]
+  },
+  {
+   "id": "s110",
+   "scene": "dapur-arsy",
+   "set": "dapur-kecil-pagi",
+   "camera": "sarapan-s110",
+   "motion": [
+    "sarapan"
+   ],
+   "intent": "The cat follows the toast smell into the bag",
+   "line": "l11",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 96,
+   "from": 5.0,
+   "assets": [
+    "kuas-arsy",
+    "tas",
+    "kucing",
+    "roti-panggang"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s100",
+    "action": "The cat sniffs crumbs and leaps into the open bag",
+    "set": "This place is where the s110 problem physically happens in the morning",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kucing",
+     "why": "The wider kitchen frame connects crumbs, cat and bag in one cause"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s110 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s110 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s110 without relying on dialogue alone",
+     "roti-panggang": "petunjuk: roti-panggang makes this exact story beat readable in s110 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s100 causes the action in s110 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 16,
+     "sound": "kucing-meong"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 72,
+     "sound": "lari-kucing"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 90,
+     "sound": "gedebuk"
+    }
+   ]
+  },
+  {
+   "id": "s120",
+   "scene": "dapur-arsy",
+   "set": "dapur-kecil-pagi",
+   "camera": "sarapan-s120",
+   "motion": [
+    "sarapan"
+   ],
+   "intent": "The cat refuses to leave the bag",
+   "line": "l12",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 68,
+   "from": 9.0,
+   "assets": [
+    "kuas-arsy",
+    "tas",
+    "kucing",
+    "roti-panggang"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s110",
+    "action": "She fights the zipper while the tail tickles her nose",
+    "set": "This place is where the s120 problem physically happens in the morning",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "The close frame shows cat head, zipper and her held-back sneeze"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s120 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s120 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s120 without relying on dialogue alone",
+     "roti-panggang": "petunjuk: roti-panggang makes this exact story beat readable in s120 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s110 causes the action in s120 to happen next"
+   },
+   "allowCut": true,
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 12,
+     "sound": "kucing-dengkur"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 48,
+     "sound": "kain-sambar"
+    }
+   ]
+  },
+  {
+   "id": "s130",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "berangkat-s130",
+   "motion": [
+    "berangkat"
+   ],
+   "intent": "Arsy drags her whole chaotic mission to the door",
+   "line": "l13",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 62,
+   "from": 0,
+   "assets": [
+    "kuas-arsy",
+    "tas",
+    "catatan",
+    "sepatu-beda",
+    "sisir",
+    "kunci",
+    "kucing"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s120",
+    "action": "She hauls the giant bag with comb, shoes, cat and note",
+    "set": "This place is where the s130 problem physically happens in the morning",
+    "camera": {
+     "reason": "ikuti",
+     "on": "kuas-arsy",
+     "why": "The moving frame follows the bag drag toward the front door",
+     "move": "The camera moves in s130 because Arsy changes position and the story follows her"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s130 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s130 without relying on dialogue alone",
+     "catatan": "petunjuk: catatan makes this exact story beat readable in s130 without relying on dialogue alone",
+     "sepatu-beda": "petunjuk: sepatu-beda makes this exact story beat readable in s130 without relying on dialogue alone",
+     "sisir": "petunjuk: sisir makes this exact story beat readable in s130 without relying on dialogue alone",
+     "kunci": "petunjuk: kunci makes this exact story beat readable in s130 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s130 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "action",
+    "why": "The visible result of s120 causes the action in s130 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 8,
+     "sound": "kain-sambar"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 54,
+     "sound": "gedebuk"
+    }
+   ]
+  },
+  {
+   "id": "s140",
+   "scene": "ruang-masuk-arsy",
+   "set": "ruang-masuk-pagi",
+   "camera": "berangkat-s140",
+   "motion": [
+    "berangkat"
+   ],
+   "intent": "Arsy takes a brave breath at the handle",
+   "line": "l14",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 55,
+   "from": 2.5833,
+   "assets": [
+    "kuas-arsy",
+    "tas",
+    "catatan",
+    "kunci",
+    "kucing"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s130",
+    "action": "She grips the door handle and puffs her chest",
+    "set": "This place is where the s140 problem physically happens in the morning",
+    "camera": {
+     "reason": "tekan",
+     "on": "kuas-arsy",
+     "why": "The door frame makes the small handle feel like a final gate"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s140 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s140 without relying on dialogue alone",
+     "catatan": "petunjuk: catatan makes this exact story beat readable in s140 without relying on dialogue alone",
+     "kunci": "petunjuk: kunci makes this exact story beat readable in s140 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s140 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s130 causes the action in s140 to happen next"
+   },
+   "allowCut": true,
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 12,
+     "sound": "pintu-kayu"
+    }
+   ]
+  },
+  {
+   "id": "s150",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s150",
+   "motion": [
+    "teras"
+   ],
+   "intent": "The key stays inside after the door clicks",
+   "line": "l15",
+   "leadFrames": 28,
+   "tailFrames": 8,
+   "durationFrames": 102,
+   "from": 0,
+   "assets": [
+    "kuas-arsy",
+    "pintu",
+    "kunci",
+    "tas",
+    "sisir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s140",
+    "action": "She steps out, freezes, and sees the key through the round window",
+    "set": "This place is where the s150 problem physically happens in the morning",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kunci",
+     "why": "The porch frame holds Arsy outside and the key inside together"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s150 without relying on dialogue alone",
+     "pintu": "petunjuk: pintu makes this exact story beat readable in s150 without relying on dialogue alone",
+     "kunci": "tanam: kunci makes this exact story beat readable in s150 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s150 without relying on dialogue alone",
+     "sisir": "petunjuk: sisir makes this exact story beat readable in s150 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "action",
+    "why": "The visible result of s140 causes the action in s150 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 36,
+     "sound": "pintu-kayu"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 64,
+     "sound": "lentera-klik"
+    }
+   ]
+  },
+  {
+   "id": "s160",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s160",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Her inventory has everything except the key",
+   "line": "l16",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 86,
+   "from": 4.25,
+   "assets": [
+    "kuas-arsy",
+    "tas",
+    "payung",
+    "tali",
+    "sendok",
+    "kaus-kaki",
+    "kucing",
+    "sisir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s150",
+    "action": "She pulls out gear one by one and finds the cat last",
+    "set": "This place is where the s160 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "tas",
+     "why": "The bag frame turns her checklist into visible failure"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s160 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s160 without relying on dialogue alone",
+     "payung": "petunjuk: payung makes this exact story beat readable in s160 without relying on dialogue alone",
+     "tali": "petunjuk: tali makes this exact story beat readable in s160 without relying on dialogue alone",
+     "sendok": "petunjuk: sendok makes this exact story beat readable in s160 without relying on dialogue alone",
+     "kaus-kaki": "petunjuk: kaus-kaki makes this exact story beat readable in s160 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s160 without relying on dialogue alone",
+     "sisir": "petunjuk: sisir makes this exact story beat readable in s160 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s150 causes the action in s160 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 10,
+     "sound": "kain-kibar"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 70,
+     "sound": "kucing-ngeong"
+    }
+   ]
+  },
+  {
+   "id": "s170",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s170",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Her empty hand reaches toward the indoor key",
+   "line": "l17",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 77,
+   "from": 7.8333,
+   "assets": [
+    "kuas-arsy",
+    "pintu",
+    "kunci"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s160",
+    "action": "She opens her empty hand before the round window",
+    "set": "This place is where the s170 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "kunci",
+     "why": "The close frame contrasts empty fingers with the unreachable key"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s170 without relying on dialogue alone",
+     "pintu": "petunjuk: pintu makes this exact story beat readable in s170 without relying on dialogue alone",
+     "kunci": "taruhan: kunci makes this exact story beat readable in s170 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s160 causes the action in s170 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 24,
+     "sound": "angin-hembus"
+    }
+   ]
+  },
+  {
+   "id": "s180",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s180",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Arsy holds back sadness on the porch steps",
+   "line": "l18",
+   "leadFrames": 10,
+   "tailFrames": 10,
+   "durationFrames": 96,
+   "from": 11.0417,
+   "assets": [
+    "kuas-arsy",
+    "tas",
+    "sisir",
+    "kucing"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s170",
+    "action": "She sits small with drooping ponytail and comb still stuck",
+    "set": "This place is where the s180 problem physically happens in the morning",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "The quiet frame lets her face and shoulders carry the feeling",
+     "dark": "Her face falls into porch shadow while she holds back sadness, then light returns when she asks"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s180 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s180 without relying on dialogue alone",
+     "sisir": "petunjuk: sisir makes this exact story beat readable in s180 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s180 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s170 causes the action in s180 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 12,
+     "sound": "angin-hembus"
+    }
+   ]
+  },
+  {
+   "id": "s190",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s190",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Arsy changes alone to ask on the note",
+   "line": "l19",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 54,
+   "from": 15.0417,
+   "assets": [
+    "kuas-arsy",
+    "catatan",
+    "pensil"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s180",
+    "action": "She crosses out alone and writes ask above it",
+    "set": "This place is where the s190 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "catatan",
+     "why": "The note close-up shows her decision changing in ink"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s190 without relying on dialogue alone",
+     "catatan": "bayar: catatan makes this exact story beat readable in s190 without relying on dialogue alone",
+     "pensil": "petunjuk: pensil makes this exact story beat readable in s190 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s180 causes the action in s190 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 18,
+     "sound": "kertas-kibar"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 30,
+     "sound": "denting"
+    }
+   ]
+  },
+  {
+   "id": "s200",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s200",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Arsy politely knocks and waits",
+   "line": "l20",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 59,
+   "from": 17.2917,
+   "assets": [
+    "kuas-arsy",
+    "pintu",
+    "kunci"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s190",
+    "action": "She knocks twice and folds her hands neatly",
+    "set": "This place is where the s200 problem physically happens in the morning",
+    "camera": {
+     "reason": "tekan",
+     "on": "pintu",
+     "why": "The door frame makes waiting itself the brave action"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s200 without relying on dialogue alone",
+     "pintu": "petunjuk: pintu makes this exact story beat readable in s200 without relying on dialogue alone",
+     "kunci": "petunjuk: kunci makes this exact story beat readable in s200 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s190 causes the action in s200 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 22,
+     "sound": "jari-kayu"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 34,
+     "sound": "jari-kayu"
+    }
+   ]
+  },
+  {
+   "id": "s210",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s210",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Mom opens the door and helps her",
+   "line": "l21",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 63,
+   "from": 19.75,
+   "assets": [
+    "kuas-arsy",
+    "kuas-ibu",
+    "pintu",
+    "kunci",
+    "sisir",
+    "kucing",
+    "tas"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s200",
+    "action": "Mom gives the key, removes the comb, and the cat steps out",
+    "set": "This place is where the s210 problem physically happens in the morning",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-ibu",
+     "why": "The doorway frame shows help arriving because Arsy asked"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s210 without relying on dialogue alone",
+     "kuas-ibu": "pelaku: kuas-ibu makes this exact story beat readable in s210 without relying on dialogue alone",
+     "pintu": "petunjuk: pintu makes this exact story beat readable in s210 without relying on dialogue alone",
+     "kunci": "bayar: kunci makes this exact story beat readable in s210 without relying on dialogue alone",
+     "sisir": "petunjuk: sisir makes this exact story beat readable in s210 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s210 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s210 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s200 causes the action in s210 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 8,
+     "sound": "putar-kunci"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 38,
+     "sound": "cabut-kunci"
+    }
+   ]
+  },
+  {
+   "id": "s220",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s220",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Arsy walks to the gate with the key on her neck",
+   "line": "l22",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 72,
+   "from": 22.375,
+   "assets": [
+    "kuas-arsy",
+    "kuas-ibu",
+    "tas",
+    "kunci",
+    "kucing"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s210",
+    "action": "She waves back while Mom waves and the cat watches",
+    "set": "This place is where the s220 problem physically happens in the morning",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-arsy",
+     "why": "The wider porch frame shows the whole family distance closing",
+     "move": "The camera moves in s220 because Arsy changes position and the story follows her"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s220 without relying on dialogue alone",
+     "kuas-ibu": "pelaku: kuas-ibu makes this exact story beat readable in s220 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s220 without relying on dialogue alone",
+     "kunci": "bayar: kunci makes this exact story beat readable in s220 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s220 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s210 causes the action in s220 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 10,
+     "sound": "langkah-batu"
+    }
+   ]
+  },
+  {
+   "id": "s230",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s230",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Arsy plants her name sign by the gate",
+   "line": "l23",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 55,
+   "from": 25.375,
+   "assets": [
+    "kuas-arsy",
+    "papan-nama",
+    "tas",
+    "kunci"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s220",
+    "action": "She pushes the sign in, pats it, and looks to camera",
+    "set": "This place is where the s230 problem physically happens in the morning",
+    "camera": {
+     "reason": "detail",
+     "on": "papan-nama",
+     "why": "The sign frame makes her name the payoff image"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s230 without relying on dialogue alone",
+     "papan-nama": "petunjuk: papan-nama makes this exact story beat readable in s230 without relying on dialogue alone",
+     "tas": "petunjuk: tas makes this exact story beat readable in s230 without relying on dialogue alone",
+     "kunci": "petunjuk: kunci makes this exact story beat readable in s230 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s220 causes the action in s230 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 24,
+     "sound": "gedebuk"
+    }
+   ]
+  },
+  {
+   "id": "s240",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s240",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Her shoelace quietly comes undone",
+   "line": "l24",
+   "leadFrames": 3,
+   "tailFrames": 6,
+   "durationFrames": 82,
+   "from": 27.6667,
+   "assets": [
+    "kuas-arsy",
+    "papan-nama",
+    "tali-sepatu",
+    "kunci",
+    "kuas-ibu",
+    "kucing"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s230",
+    "action": "She poses like a hero while the lace slips loose",
+    "set": "This place is where the s240 problem physically happens in the morning",
+    "camera": {
+     "reason": "ungkap",
+     "on": "tali-sepatu",
+     "why": "The lower frame reveals the lace while she stays proud"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s240 without relying on dialogue alone",
+     "papan-nama": "petunjuk: papan-nama makes this exact story beat readable in s240 without relying on dialogue alone",
+     "tali-sepatu": "petunjuk: tali-sepatu makes this exact story beat readable in s240 without relying on dialogue alone",
+     "kunci": "petunjuk: kunci makes this exact story beat readable in s240 without relying on dialogue alone",
+     "kuas-ibu": "pelaku: kuas-ibu makes this exact story beat readable in s240 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s240 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s230 causes the action in s240 to happen next"
+   },
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 40,
+     "sound": "kain-kibar"
+    }
+   ]
+  },
+  {
+   "id": "s250",
+   "scene": "teras-arsy",
+   "set": "teras-gerbang-pagi",
+   "camera": "teras-s250",
+   "motion": [
+    "teras"
+   ],
+   "intent": "Arsy trips lightly and smiles at camera",
+   "line": "l25",
+   "leadFrames": 3,
+   "tailFrames": 20,
+   "durationFrames": 48,
+   "from": 31.0833,
+   "assets": [
+    "kuas-arsy",
+    "papan-nama",
+    "tali-sepatu",
+    "kucing"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s240",
+    "action": "She catches the tilting sign as the cat touches her lace",
+    "set": "This place is where the s250 problem physically happens in the morning",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "The final frame holds sign, lace, cat paw and her smile"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: kuas-arsy makes this exact story beat readable in s250 without relying on dialogue alone",
+     "papan-nama": "petunjuk: papan-nama makes this exact story beat readable in s250 without relying on dialogue alone",
+     "tali-sepatu": "petunjuk: tali-sepatu makes this exact story beat readable in s250 without relying on dialogue alone",
+     "kucing": "petunjuk: kucing makes this exact story beat readable in s250 without relying on dialogue alone"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The visible result of s240 causes the action in s250 to happen next"
+   },
+   "allowCut": true,
+   "events": [
+    {
+     "at": "shot.start",
+     "offsetFrames": 8,
+     "sound": "terpeleset"
+    },
+    {
+     "at": "shot.start",
+     "offsetFrames": 28,
+     "sound": "kucing-meong"
+    }
+   ]
+  }
+ ],
+ "score": {
+  "key": "D",
+  "gainDb": -3,
+  "sections": [
+   {
+    "from": "s010",
+    "mood": "riang",
+    "energy": [
+     0.35,
+     0.55
+    ],
+    "theme": "buka",
+    "why": "Arsy believes her one minute mission is completely under control"
+   },
+   {
+    "from": "s040",
+    "mood": "penasaran",
+    "energy": [
+     0.45,
+     0.6
+    ],
+    "theme": "tanya",
+    "why": "Packing explorer gear turns confidence into visible overpreparation"
+   },
+   {
+    "from": "s060",
+    "mood": "jahil",
+    "energy": [
+     0.5,
+     0.55
+    ],
+    "theme": "tanya",
+    "why": "Mismatched shoes and stuck comb make her serious mission funny"
+   },
+   {
+    "from": "s090",
+    "mood": "jahil",
+    "energy": [
+     0.45,
+     0.6
+    ],
+    "theme": "tanya",
+    "why": "Toast and the cat turn preparation into playful chaos"
+   },
+   {
+    "from": "s130",
+    "mood": "kejar",
+    "energy": [
+     0.6,
+     0.7
+    ],
+    "theme": "tanya",
+    "why": "Dragging the giant bag rushes Arsy toward the front door"
+   },
+   {
+    "from": "s150",
+    "mood": "sepi",
+    "energy": [
+     0.08,
+     0.18
+    ],
+    "theme": "tidak",
+    "why": "The clicked door leaves Arsy alone with the unreachable key"
+   },
+   {
+    "from": "s180",
+    "mood": "kalah",
+    "energy": [
+     0.18,
+     0.12
+    ],
+    "theme": "tidak",
+    "why": "Sitting on the steps lets the held-back sadness land"
+   },
+   {
+    "from": "s190",
+    "mood": "haru",
+    "energy": [
+     0.25,
+     0.45
+    ],
+    "theme": "tanya",
+    "why": "Arsy chooses asking as her brave new plan"
+   },
+   {
+    "from": "s210",
+    "mood": "hangat",
+    "energy": [
+     0.45,
+     0.65
+    ],
+    "theme": "jawab",
+    "why": "Mom arrives because Arsy asked and warmth returns home"
+   },
+   {
+    "from": "s240",
+    "mood": "lega",
+    "energy": [
+     0.5,
+     0.35
+    ],
+    "theme": "utuh",
+    "why": "Her name sign stands proudly before the final shoelace joke"
+   }
+  ],
+  "hits": [
+   {
+    "shot": "s150",
+    "at": "shot.start",
+    "offsetFrames": 28,
+    "do": "henti",
+    "lengthFrames": 36,
+    "power": 0.9,
+    "why": "Music stops when the door clicks and the key is trapped inside"
+   },
+   {
+    "shot": "s210",
+    "at": "shot.start",
+    "offsetFrames": 8,
+    "do": "mekar",
+    "lengthFrames": 24,
+    "power": 0.7,
+    "why": "The opening door releases the held sadness into warmth"
+   }
+  ]
+ },
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ }
+}

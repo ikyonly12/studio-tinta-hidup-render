@@ -1,0 +1,427 @@
+{
+ "versi": "r003",
+ "tampilan": {
+  "siang": {
+   "seed": 31,
+   "tinta": "#2b1636",
+   "kunci": {
+    "arah": [
+     -0.72,
+     0.78,
+     0.62
+    ],
+    "warna": "#fff3d8",
+    "kuat": 1
+   },
+   "teduh": [
+    0.6,
+    0.47,
+    0.7
+   ],
+   "tepi": {
+    "arah": [
+     0.9,
+     0.25,
+     -0.5
+    ],
+    "warna": "#ffe9b5",
+    "kuat": 1
+   },
+   "kabut": {
+    "warna": "#fbc79a",
+    "mulai": 5.2,
+    "pekat": 0.075
+   },
+   "cerita": "#fff0a0",
+   "serat": 0.1,
+   "vinyet": 0.28,
+   "kertas": "#fff3e0",
+   "kota": {
+    "rumah": [
+     "#e8694a",
+     "#f0b23e",
+     "#fbeed2",
+     "#2a8c8a",
+     "#f3a48e",
+     "#e8694a",
+     "#f6cf86"
+    ],
+    "krem": "#fbeed2",
+    "koral": "#e8694a",
+    "mustar": "#f0b23e",
+    "toska": "#2a8c8a",
+    "ubin": [
+     "#f2c9a0",
+     "#e9b58a"
+    ],
+    "tembok": "#e98f6c",
+    "daun": [
+     "#4f9a6a",
+     "#6fb06a",
+     "#2f7f6c"
+    ],
+    "jendela": "#5a3a5e",
+    "lampu": "#ffe08a",
+    "nyala": 0.12,
+    "langit": [
+     "#ffe7b0",
+     "#f9b48c"
+    ],
+    "awan": "#fff6de",
+    "surya": "#fffbe8"
+   },
+   "benda": {
+    "peti": "#e8694a",
+    "tutup": "#ffc93f",
+    "dalam": "#7a2f4a",
+    "tatakan": "#fbeed2",
+    "kaki": "#54345f",
+    "burung": "#ffd23f",
+    "perut": "#fff3cf",
+    "paruh": "#f0563f"
+   },
+   "nama": "Kuas Sore",
+   "pantul": {
+    "lantai": [
+     0.16,
+     0.09,
+     0.03
+    ],
+    "dinding": [
+     0.17,
+     0.07,
+     0.03
+    ],
+    "arah": [
+     0.4,
+     0.1,
+     -0.9
+    ]
+   },
+   "angkat": 0.16
+  },
+  "malam": {
+   "seed": 31,
+   "tinta": "#17123f",
+   "kunci": {
+    "arah": [
+     0.55,
+     0.8,
+     0.45
+    ],
+    "warna": "#c9d2ff",
+    "kuat": 0.62
+   },
+   "teduh": [
+    0.46,
+    0.42,
+    0.74
+   ],
+   "tepi": {
+    "arah": [
+     0.9,
+     0.3,
+     -0.4
+    ],
+    "warna": "#aebcff",
+    "kuat": 0.9
+   },
+   "kabut": {
+    "warna": "#5b57b5",
+    "mulai": 5.2,
+    "pekat": 0.07
+   },
+   "cerita": "#ffd98a",
+   "serat": 0.17,
+   "vinyet": 0.55,
+   "kertas": "#ffeed8",
+   "kota": {
+    "rumah": [
+     "#3b4aa0",
+     "#4a5cb8",
+     "#6b5fc0",
+     "#2f3f8f",
+     "#7a63b8",
+     "#3f57ab"
+    ],
+    "krem": "#8fa0e0",
+    "koral": "#d9506a",
+    "mustar": "#c98a5a",
+    "toska": "#3a7fb0",
+    "ubin": [
+     "#6a6fc4",
+     "#5a5fb4"
+    ],
+    "tembok": "#5a55ae",
+    "daun": [
+     "#3a8f9a",
+     "#2f7a96",
+     "#4aa39a"
+    ],
+    "jendela": "#1c1d55",
+    "lampu": "#ffd76a",
+    "nyala": 0.34,
+    "langit": [
+     "#1d2467",
+     "#5b57b5"
+    ],
+    "awan": "#7a78cf",
+    "surya": "#fff0c4"
+   },
+   "benda": {
+    "peti": "#e8694a",
+    "tutup": "#ffc93f",
+    "dalam": "#7a2f4a",
+    "tatakan": "#fbeed2",
+    "kaki": "#54345f",
+    "burung": "#ffd23f",
+    "perut": "#fff3cf",
+    "paruh": "#f0563f"
+   },
+   "raster": true,
+   "geser": [
+    2.2,
+    -1.6
+   ],
+   "cahaya": 2.1,
+   "nama": "Cetak Malam",
+   "angkat": 0.12
+  }
+ },
+ "tokoh": {
+  "anak": {
+   "sosok": "kacang",
+   "skala": 0.88,
+   "gender": "perempuan",
+   "umur": "anak",
+   "siang": {
+    "kulit": "#cf8558",
+    "hidung": "#c87350",
+    "iris": "#c9822e",
+    "rambut": "#3a1f45",
+    "ujung": "#f0563f",
+    "jaket": "#1f7f86",
+    "saku": "#2c979b",
+    "aksen": "#f0563f",
+    "aksen2": "#ffc93f",
+    "celana": "#54345f",
+    "sepatu": "#ffc93f",
+    "sol": "#b8562f",
+    "anting": "#ffc93f",
+    "pipi": [
+     1.04,
+     0.62,
+     0.56
+    ]
+   },
+   "malam": {
+    "kulit": "#d58a68",
+    "hidung": "#c9705a",
+    "iris": "#c9822e",
+    "rambut": "#33235e",
+    "ujung": "#f0563f",
+    "jaket": "#2c93a0",
+    "saku": "#3aa9b0",
+    "aksen": "#f0563f",
+    "aksen2": "#ffc93f",
+    "celana": "#574a9a",
+    "sepatu": "#ffc93f",
+    "sol": "#b8562f",
+    "anting": "#ffc93f",
+    "pipi": [
+     1.04,
+     0.6,
+     0.6
+    ]
+   }
+  },
+  "dewasa": {
+   "sosok": "jangkung",
+   "skala": 1,
+   "gender": "laki-laki",
+   "umur": "dewasa",
+   "siang": {
+    "kulit": "#c07a50",
+    "hidung": "#b96a4a",
+    "iris": "#7a4a2c",
+    "rambut": "#33203a",
+    "ujung": "#f0563f",
+    "jaket": "#d95a45",
+    "saku": "#e8745a",
+    "aksen": "#fbeed2",
+    "aksen2": "#fbeed2",
+    "celana": "#2f5f6e",
+    "sepatu": "#7a3f3a",
+    "sol": "#4d2838",
+    "anting": null,
+    "pipi": [
+     1.02,
+     0.84,
+     0.8
+    ]
+   },
+   "malam": {
+    "kulit": "#c47d60",
+    "hidung": "#bd6a55",
+    "iris": "#7a4a3c",
+    "rambut": "#2c1f55",
+    "ujung": "#f0563f",
+    "jaket": "#d05a66",
+    "saku": "#de7078",
+    "aksen": "#e6dcf0",
+    "aksen2": "#e6dcf0",
+    "celana": "#3f5fa0",
+    "sepatu": "#7a4468",
+    "sol": "#3a2350",
+    "anting": null,
+    "pipi": [
+     1.02,
+     0.84,
+     0.82
+    ]
+   }
+  },
+  "bocah": {
+   "sosok": "bocah",
+   "skala": 0.9,
+   "gender": "laki-laki",
+   "umur": "anak",
+   "siang": {
+    "kulit": "#b9714a",
+    "hidung": "#b0623f",
+    "iris": "#5f7a3a",
+    "rambut": "#4a2430",
+    "ujung": "#ffc93f",
+    "jaket": "#f0a63a",
+    "saku": "#f7bd58",
+    "aksen": "#2f8f6c",
+    "aksen2": "#fbeed2",
+    "celana": "#3d6f8a",
+    "sepatu": "#d9503f",
+    "sol": "#7a2f3a",
+    "anting": null,
+    "pipi": [
+     1.04,
+     0.66,
+     0.6
+    ]
+   },
+   "malam": {
+    "kulit": "#c07a60",
+    "hidung": "#b56a55",
+    "iris": "#5f7a4a",
+    "rambut": "#3c2150",
+    "ujung": "#ffc93f",
+    "jaket": "#d99a55",
+    "saku": "#e6ad6a",
+    "aksen": "#3a9a8c",
+    "aksen2": "#e6dcf0",
+    "celana": "#4a6fb4",
+    "sepatu": "#d9506a",
+    "sol": "#54305f",
+    "anting": null,
+    "pipi": [
+     1.04,
+     0.64,
+     0.62
+    ]
+   }
+  },
+  "ibu": {
+   "sosok": "ibu",
+   "skala": 1.0,
+   "gender": "perempuan",
+   "umur": "dewasa",
+   "siang": {
+    "kulit": "#c98457",
+    "hidung": "#c0744f",
+    "iris": "#6b4a2a",
+    "rambut": "#2c1a38",
+    "ujung": "#ffc93f",
+    "jaket": "#f3a48e",
+    "saku": "#f8bda8",
+    "aksen": "#ffc93f",
+    "aksen2": "#fbeed2",
+    "celana": "#7a3f5e",
+    "rok": "#8f3f5c",
+    "sepatu": "#4d2838",
+    "sol": "#33203a",
+    "anting": "#ffc93f",
+    "pipi": [
+     1.03,
+     0.74,
+     0.7
+    ]
+   },
+   "malam": {
+    "kulit": "#cc8868",
+    "hidung": "#c0765c",
+    "iris": "#6b4a3c",
+    "rambut": "#281c50",
+    "ujung": "#ffc93f",
+    "jaket": "#d98ea6",
+    "saku": "#e6a6b8",
+    "aksen": "#ffc93f",
+    "aksen2": "#e6dcf0",
+    "celana": "#6a4590",
+    "rok": "#7a4590",
+    "sepatu": "#3f2c66",
+    "sol": "#2c1f55",
+    "anting": "#ffc93f",
+    "pipi": [
+     1.03,
+     0.74,
+     0.74
+    ]
+   }
+  },
+  "nenek": {
+   "sosok": "nenek",
+   "skala": 1.0,
+   "gender": "perempuan",
+   "umur": "tua",
+   "siang": {
+    "kulit": "#bd7e58",
+    "hidung": "#b3704f",
+    "iris": "#5a4634",
+    "rambut": "#efe2d2",
+    "ujung": "#e8694a",
+    "jaket": "#3f6f7a",
+    "saku": "#55868f",
+    "aksen": "#e8694a",
+    "aksen2": "#ffc93f",
+    "celana": "#54345f",
+    "rok": "#5f4a78",
+    "sepatu": "#7a3f3a",
+    "sol": "#4d2838",
+    "anting": "#ffc93f",
+    "pipi": [
+     1.03,
+     0.78,
+     0.74
+    ]
+   },
+   "malam": {
+    "kulit": "#c48468",
+    "hidung": "#b8755c",
+    "iris": "#5a4640",
+    "rambut": "#cfd0f0",
+    "ujung": "#d9506a",
+    "jaket": "#4a76a8",
+    "saku": "#5f8aba",
+    "aksen": "#d9506a",
+    "aksen2": "#ffd76a",
+    "celana": "#574a9a",
+    "rok": "#5d55a8",
+    "sepatu": "#7a4468",
+    "sol": "#3a2350",
+    "anting": "#ffd76a",
+    "pipi": [
+     1.03,
+     0.78,
+     0.78
+    ]
+   }
+  }
+ }
+}

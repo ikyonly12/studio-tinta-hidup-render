@@ -1,0 +1,66 @@
+name: render
+run-name: ${{ inputs.episode && format('{0} · {1}', inputs.episode, inputs.shot || 'semua shot') || format('{0} · {1} frame · {2} sampel', inputs.varian, inputs.total, inputs.sampel) }} · ${{ inputs.shard }} shard
+on:
+  workflow_dispatch:
+    inputs:
+      varian: { description: Varian adegan, default: angkat-dekat, type: string }
+      total: { description: Jumlah frame mulai dari 0, default: '90', type: string }
+      sampel: { description: Sampel cahaya per frame, default: '20', type: string }
+      shard: { description: 'Jumlah shard (maks 256), atau auto untuk biaya terendah', default: '40', type: string }
+      adegan: { description: Folder di scenes/, default: uji-mesin, type: string }
+      episode: { description: 'Folder di episodes/. Bila diisi: varian, total, sampel, adegan diambil dari timeline.json', default: '', type: string }
+      shot: { description: 'Hanya shot ini, misalnya s030,s060. Kosong = semua shot', default: '', type: string }
+      mutu: { description: 'Batas sampel untuk episode: draf 6, benchmark 10, final apa adanya', default: final, type: choice, options: [draf, benchmark, final] }
+permissions: { contents: read }
+env: { GL: swangle, VARIAN: '${{ inputs.varian }}', TOTAL: '${{ inputs.total }}', SAMPEL: '${{ inputs.sampel }}', SHARD: '${{ inputs.shard }}', ADEGAN: '${{ inputs.adegan }}', EPISODE: '${{ inputs.episode }}', SHOT: '${{ inputs.shot }}', MUTU: '${{ inputs.mutu }}' }
+jobs:
+  siap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs: { daftar: '${{ steps.m.outputs.daftar }}', total: '${{ steps.m.outputs.total }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - id: m
+        run: node tools/biaya.mjs --ci 1 >> "$GITHUB_OUTPUT"
+      - run: npm ci --no-audit --no-fund
+      - name: Gerbang, hanya shot yang sudah lolos pratinjau
+        if: inputs.episode != ''
+        run: node tools/siap.mjs --episode "$EPISODE" --shot "$SHOT"
+      - run: node tools/still.mjs --bundle-saja 1 && mv cache/bundle-* cache/bundle
+      - uses: actions/upload-artifact@v7
+        with: { name: bundle, path: cache/bundle, retention-days: 3 }
+  render:
+    needs: siap
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: { fail-fast: false, max-parallel: 40, matrix: { i: '${{ fromJson(needs.siap.outputs.daftar) }}' } }
+    env: { I: '${{ matrix.i }}', N: '${{ strategy.job-total }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v8
+        with: { name: bundle, path: cache/bundle }
+      - run: |
+          if [ -n "$EPISODE" ]; then node tools/clip.mjs --bundle cache/bundle --timeline "episodes/$EPISODE/timeline.json" --shot "$SHOT" --mutu "$MUTU" --shard "$I/$N" --out out/frames
+          else node tools/clip.mjs --bundle cache/bundle --adegan "$ADEGAN" --v "$VARIAN" --s "$SAMPEL" --total "$TOTAL" --shard "$I/$N" --out out/frames; fi
+      - uses: actions/upload-artifact@v7
+        with: { name: 'frames-${{ matrix.i }}', path: out/frames, if-no-files-found: error, retention-days: 3 }
+  gabung:
+    needs: [siap, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env: { JUMLAH: '${{ needs.siap.outputs.total }}', NAMA: '${{ inputs.episode || inputs.varian }}' }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with: { pattern: frames-*, path: out/frames, merge-multiple: true }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: |
+          if [ -n "$EPISODE" ]; then node tools/gabung.mjs --in out/frames --total "$JUMLAH" --episode "$EPISODE" --shot "$SHOT" --mutu "$MUTU" --out out
+          else node tools/gabung.mjs --in out/frames --total "$JUMLAH" --out "out/$NAMA.mp4"; fi
+      - uses: actions/upload-artifact@v7
+        with: { name: 'video-${{ inputs.episode || inputs.varian }}', path: 'out/*.mp4', if-no-files-found: error }

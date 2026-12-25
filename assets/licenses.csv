@@ -1,0 +1,5 @@
+aset,sumber,pemegang hak,izin,atribusi
+assets/shared/bunyi/,"earshot (github.com/Leonxlnx/earshot) commit 613c86743cc912c1dbbbf7a8c54ac472184b5b05, dirender lokal oleh tools/bank_bunyi.py","kode: penulis earshot; rekaman asal: CC0/domain publik (daftar di earshot/data/*/CREDITS.md)","kode MIT; hasil render bebas dipakai termasuk komersial menurut README earshot","tidak wajib; dicatat di bank.json"
+engine/audio/sintesis.py,dihitung dari rumus di repo ini,proyek ini,milik proyek,tidak perlu
+"models/pendengar/clap-*.onnx","huggingface.co/Xenova/clap-htsat-unfused",LAION / konversi Xenova,Apache-2.0,tidak ikut dibagikan; hanya alat uji lokal
+models/pendengar/ced.onnx,"sherpa-onnx audio tagging, CED-small",Xiaomi / k2-fsa,Apache-2.0,tidak ikut dibagikan; hanya alat uji lokal

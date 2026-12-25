@@ -1,0 +1,426 @@
+{
+ "episode": "this-is-arsy",
+ "premis": "Arsy treats leaving home alone for one minute as a huge mission and locks herself out without the key.",
+ "sebabAkibat": "Because toast goes into her bag, the cat follows; because the bag is overfull, the key stays inside; because she asks, Mom opens the door.",
+ "imbalanVisual": "Arsy stands proudly by her THIS IS ARSY sign with the key on her neck, Mom waving, cat watching, and one shoelace undone.",
+ "persetujuan": {
+  "cerita": {
+   "tanggal": "2026-12-25",
+   "kutipan": "Boleh, lanjut proses dan jalankan paket Arsy-style untuk produksi episode This Is Arsy sampai jadi"
+  },
+  "naskah": {
+   "tanggal": "2026-12-25",
+   "kutipan": "Boleh, lanjut proses dan jalankan paket Arsy-style untuk produksi episode This Is Arsy sampai jadi"
+  },
+  "still": {
+   "tanggal": "2026-12-25",
+   "kutipan": "Boleh, lanjut proses dan jalankan paket Arsy-style untuk produksi episode This Is Arsy sampai jadi"
+  },
+  "animatic": {
+   "tanggal": "2026-12-25",
+   "kutipan": "Boleh, lanjut proses dan jalankan paket Arsy-style untuk produksi episode This Is Arsy sampai jadi"
+  }
+ },
+ "kebutuhanBaru": {
+  "tempat": [
+   "ruang masuk pagi dengan pintu jendela bundar cermin rak sepatu",
+   "dapur kecil dengan pemanggang roti dan meja",
+   "teras tangga jalan setapak gerbang dan papan nama"
+  ],
+  "tokoh": [
+   "Arsy anak terlalu percaya diri",
+   "Ibu dewasa hangat",
+   "kucing penumpang tas"
+  ],
+  "benda": [
+   "tas mengembang",
+   "catatan misi terbaca",
+   "sepatu beda",
+   "sisir tersangkut",
+   "roti panggang",
+   "kunci",
+   "papan nama THIS IS ARSY",
+   "tali sepatu lepas"
+  ],
+  "gerak": [
+   "menulis dan mencoret catatan",
+   "benda pop masuk tas",
+   "roti ditangkap dua tangan",
+   "kucing lompat masuk tas",
+   "menyeret tas",
+   "melangkah melewati pintu",
+   "mengetuk pintu",
+   "menancapkan papan",
+   "tersandung tali sepatu"
+  ],
+  "kamera": [
+   "luas ruang masuk",
+   "close catatan",
+   "rendah sepatu",
+   "close tas dapur",
+   "close jendela bundar",
+   "medium tangga",
+   "close papan nama"
+  ],
+  "kemampuanMesin": [
+   "teks catatan dan papan dari geometri huruf",
+   "sisir menempel kuncir lintas set",
+   "kucing masuk keluar tas",
+   "tali sepatu lepas bertahap"
+  ]
+ },
+ "baris": [
+  {
+   "id": "l01",
+   "pengucap": "narrator",
+   "teks": "This is Arsy, and today she is leaving home alone.",
+   "informasiBaru": "Arsy prepares to leave home alone",
+   "shot": "s010",
+   "tampak": "Arsy fixes her ponytail, faces the front door, and her open empty bag waits on the floor",
+   "motion": "persiapan.kuncir",
+   "benda": "tas",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l02",
+   "pengucap": "arsy",
+   "teks": "Outside. Alone. One whole minute.",
+   "informasiBaru": "Arsy makes the one-minute rule official",
+   "shot": "s020",
+   "tampak": "Arsy writes the mission note and clips it to the bag strap with captain-like seriousness",
+   "motion": "persiapan.tulis",
+   "benda": "catatan",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l03",
+   "pengucap": "narrator",
+   "teks": "She wrote it down, so it was official.",
+   "informasiBaru": "The written mission can be read clearly",
+   "shot": "s030",
+   "tampak": "The mission note reads outside alone one minute while Arsy salutes it proudly",
+   "motion": "persiapan.hormat",
+   "benda": "catatan",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l04",
+   "pengucap": "narrator",
+   "teks": "First, she packed everything a brave explorer might need.",
+   "informasiBaru": "Arsy packs far more than she needs",
+   "shot": "s040",
+   "tampak": "Explorer objects fly into the bag one after another until the bag swells larger",
+   "motion": "persiapan.lempar",
+   "benda": "tas",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l05",
+   "pengucap": "arsy",
+   "teks": "Umbrella. Rope. Spoon. Emergency sock.",
+   "informasiBaru": "Her checklist items appear one by one",
+   "shot": "s050",
+   "tampak": "Umbrella rope spoon and emergency sock pop from the bag as she counts them",
+   "motion": "persiapan.popPayung",
+   "benda": "tas",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l06",
+   "pengucap": "narrator",
+   "teks": "Then she chose her fastest shoes.",
+   "informasiBaru": "Her fastest shoes do not match",
+   "shot": "s060",
+   "tampak": "One red boot and one teal sneaker step forward from the shoe rack",
+   "motion": "persiapan.sepatu",
+   "benda": "sepatu-beda",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l07",
+   "pengucap": "arsy",
+   "teks": "Matching is optional.",
+   "informasiBaru": "Arsy refuses to be embarrassed by the shoes",
+   "shot": "s070",
+   "tampak": "Arsy looks toward camera and wiggles toes inside the mismatched shoes",
+   "motion": "persiapan.lirik",
+   "benda": "sepatu-beda",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l08",
+   "pengucap": "arsy",
+   "teks": "Hair, cooperate. We have a schedule.",
+   "informasiBaru": "The comb gets stuck in her ponytail",
+   "shot": "s080",
+   "tampak": "The comb sticks in her ponytail at the mirror and she leaves it there",
+   "motion": "persiapan.sisirSangkut",
+   "benda": "sisir",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l09",
+   "pengucap": "narrator",
+   "teks": "Breakfast refused to follow the schedule.",
+   "informasiBaru": "Breakfast toast launches into the air",
+   "shot": "s090",
+   "tampak": "Toast launches from the toaster and Arsy catches it with both hands",
+   "motion": "sarapan.pop",
+   "benda": "roti-panggang",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l10",
+   "pengucap": "arsy",
+   "teks": "Stay. Please?",
+   "informasiBaru": "The toast is stuffed into her bag",
+   "shot": "s100",
+   "tampak": "Arsy stuffs toast into the bag pocket while crumbs fall to the floor",
+   "motion": "sarapan.jejal",
+   "benda": "tas",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l11",
+   "pengucap": "narrator",
+   "teks": "Unfortunately, toast is cat language for \"come here.\"",
+   "informasiBaru": "The cat follows the toast smell into the bag",
+   "shot": "s110",
+   "tampak": "The cat sniffs the crumbs and leaps into the open bag after toast",
+   "motion": "sarapan.kucingEndus",
+   "benda": "kucing",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l12",
+   "pengucap": "arsy",
+   "teks": "No passengers. This is a solo mission.",
+   "informasiBaru": "The cat refuses to leave the bag",
+   "shot": "s120",
+   "tampak": "Cat head and tail poke from the bag while Arsy fights the zipper",
+   "motion": "sarapan.kepalaKucing",
+   "benda": "kucing",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l13",
+   "pengucap": "narrator",
+   "teks": "At last, Arsy was ready.",
+   "informasiBaru": "Arsy drags her whole chaotic mission to the door",
+   "shot": "s130",
+   "tampak": "Arsy drags the giant bag with comb mismatched shoes cat tail and note",
+   "motion": "berangkat.seret",
+   "benda": "tas",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l14",
+   "pengucap": "arsy",
+   "teks": "Ready. Steady. Grown-up.",
+   "informasiBaru": "Arsy takes a brave breath at the handle",
+   "shot": "s140",
+   "tampak": "Arsy grips the door handle, breathes deeply, and puffs her chest bravely",
+   "motion": "berangkat.gagang",
+   "benda": "kucing",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l15",
+   "pengucap": "narrator",
+   "teks": "The key, however, had stayed home.",
+   "informasiBaru": "The key stays inside after the door clicks",
+   "shot": "s150",
+   "tampak": "Arsy steps outside, the door clicks shut, and the key hangs inside the round window",
+   "motion": "teras.klik-pintu",
+   "benda": "kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l16",
+   "pengucap": "arsy",
+   "teks": "Umbrella... rope... spoon... sock... cat.",
+   "informasiBaru": "Her inventory has everything except the key",
+   "shot": "s160",
+   "tampak": "Umbrella rope spoon sock and finally the cat head emerge from her bag",
+   "motion": "teras.kucing-pop",
+   "benda": "tas",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l17",
+   "pengucap": "narrator",
+   "teks": "Everything except the one thing she needed.",
+   "informasiBaru": "Her empty hand reaches toward the indoor key",
+   "shot": "s170",
+   "tampak": "Her empty open hand faces the key visible through the round door window",
+   "motion": "teras.tangan-kosong",
+   "benda": "kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l18",
+   "pengucap": "arsy",
+   "teks": "I do not need help. I just... need the door.",
+   "informasiBaru": "Arsy holds back sadness on the porch steps",
+   "shot": "s180",
+   "tampak": "Arsy sits on porch steps with drooping ponytail, stuck comb, and held-back sadness",
+   "motion": "teras.coret-alone",
+   "benda": "sisir",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l19",
+   "pengucap": "arsy",
+   "teks": "Asking is also a plan.",
+   "informasiBaru": "Arsy changes alone to ask on the note",
+   "shot": "s190",
+   "tampak": "She crosses out alone on the mission note and writes ask above it",
+   "motion": "teras.coret-alone",
+   "benda": "catatan",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l20",
+   "pengucap": "arsy",
+   "teks": "Mom? I need help, please.",
+   "informasiBaru": "Arsy politely knocks and waits",
+   "shot": "s200",
+   "tampak": "Arsy knocks twice on the door and waits with neatly folded hands",
+   "motion": "teras.ketuk-satu",
+   "benda": "pintu",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l21",
+   "pengucap": "mom",
+   "teks": "Coming, Captain. Nice asking.",
+   "informasiBaru": "Mom opens the door and helps her",
+   "shot": "s210",
+   "tampak": "Mom opens the door, hands over the key, removes the comb, and cat exits",
+   "motion": "teras.serah-kunci",
+   "benda": "kunci",
+   "reaksi": {
+    "siapa": "kuas-ibu",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l22",
+   "pengucap": "narrator",
+   "teks": "Arsy did not do it alone after all.",
+   "informasiBaru": "Arsy walks to the gate with the key on her neck",
+   "shot": "s220",
+   "tampak": "Arsy walks to the gate wearing the key while Mom waves from doorway",
+   "motion": "teras.tancap-papan",
+   "benda": "kunci",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l23",
+   "pengucap": "arsy",
+   "teks": "But I did the asking myself.",
+   "informasiBaru": "Arsy plants her name sign by the gate",
+   "shot": "s230",
+   "tampak": "Arsy plants the name sign by the gate, pats it, and looks proudly out",
+   "motion": "teras.tancap-papan",
+   "benda": "papan-nama",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l24",
+   "pengucap": "narrator",
+   "teks": "This is Arsy: brave, prepared, and—",
+   "informasiBaru": "Her shoelace quietly comes undone",
+   "shot": "s240",
+   "tampak": "The name sign is clear while her sneaker lace slips loose below her hero pose",
+   "motion": "teras.tersandung",
+   "benda": "papan-nama",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  },
+  {
+   "id": "l25",
+   "pengucap": "arsy",
+   "teks": "—almost ready.",
+   "informasiBaru": "Arsy trips lightly and smiles at camera",
+   "shot": "s250",
+   "tampak": "Arsy trips on the lace, catches the tilting sign, and smiles as cat touches lace",
+   "motion": "teras.tersandung",
+   "benda": "tali-sepatu",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "face shoulders and gaze change clearly in response to this beat"
+   }
+  }
+ ],
+ "shotTanpaUcapan": [],
+ "pakaiUlang": []
+}

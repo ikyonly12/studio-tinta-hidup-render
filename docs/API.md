@@ -1,0 +1,130 @@
+# Daftar fungsi
+
+Katalog awal, bukan batas. Tanda tangan di sini dicocokkan dengan kode versi paket ini.
+
+## Bentuk `adegan.js`
+
+```js
+export default adegan({
+  id, untuk, keterangan,
+  tokoh: { <nama>: 'anak' | { dari, sebutan, gender, umur, skala, sosok, siang, malam } },
+  cahaya: { siang: {...}, malam: {...} },        // tidak wajib; menimpa style.json untuk seluruh adegan
+  lakon: { <nama>: {
+    lama,                                        // detik, kelipatan 1/24
+    set,                                         // nama tempat dan waktunya
+    pelaku, benda, aset,                         // aset = semua yang tampak: nama tokoh dan benda
+    titik: { nama: detik }, langkah: LANGKAH.slice(2), posisi: { benda: [x, y, z] },
+    malam: 0..1, dalam: false, cahaya: {...},
+    bangun(S) { ...; return (t) => {...}; },
+    kamera: { <nama>: { ukuran: 'dekat'|'sedang'|'luas', di: (t) => ({ pos, lihat, fov }), dalam: [awal, akhir], aset, set } } } } });
+```
+
+- Di `episode.json`: `camera` = `<lakon>-<kamera>`, `motion` = `[<lakon>]`, tokoh = `kuas-<nama>`, tapak kaki = `<lakon>.kontak`.
+- Nama `set` yang memuat `kamar`, `dalam`, `loteng`, atau `ruang` dianggap di dalam ruangan: gema lebih dekat dan cuaca teredam.
+- `kamera.dalam` membatasi rentang detik kamera itu dipakai, untuk menghitung geraknya. `kamera.aset` dipakai bila kamera itu tidak melihat semua aset.
+
+## `S`, isi `bangun(S)`
+
+| Nama | Guna |
+|---|---|
+| `S.pal` | warna: `krem koral mustar toska tembok jendela lampu awan surya`, daftar `rumah ubin daun langit`. Isinya pasangan siang dan malam |
+| `S.set(k => ...)` | bangunan dan perabot diam |
+| `S.benda(k => ..., { jari, penting })` | benda bergerak; mengembalikan `THREE.Group` |
+| `S.aktor(nama, {...})` | tokoh; lihat di bawah |
+| `S.pegang(O, t, s, { p, r, sumbu, dari, arah, siku, lekuk, buka })` | tangan memegang titik `p` |
+| `S.campurTangan(a, b, u)` | peralihan dua keadaan tangan, `u` 0 sampai 1 |
+| `S.geser(O, t, p, x, y, z)` | geser titik sejauh meter menurut badan tokoh |
+| `S.langit()` | langit, matahari atau bulan, awan |
+| `S.depan([{ jenis: 'pot'\|'sulur'\|'tiang', p, s, w }])` | bingkai depan |
+| `S.diLayar({ pos, lihat, fov }, sx, sy, jarak)` | titik dunia dari letak di layar (-1 sampai 1) |
+| `S.tiap(t => ...)` | gerak latar |
+| `S.tambah(objek)` | masukkan objek efek (`root`, `g`, atau `m`) ke dunia |
+| `S.info` | `angin` (Vector3), `mendung` (0 sampai 1), `malam`, `hentak` |
+| `S.T` | perender: `malam(m)`, `sorot(p)`, `lampuTetap(L)`, `cat({...})`, `benda(geo, bahan, induk)`, `u` |
+| `S.scene`, `S.cam`, `S.G`, `S.lama`, `S.V`, `S.lerp`, `S.clamp` | alat dasar |
+
+`S.info.hentak = [{ t, kuat }]` mengguncang kamera pada benturan.
+
+## Tokoh `O`
+
+`S.aktor(nama, { tempat, hadap, jalan, aksi, emosi, tatap, kunci, bentur, kuat, condong, loncat, angin })`
+
+| Nama | Guna |
+|---|---|
+| `O.tangan = [kiri, kanan]` | dua fungsi `(t) => keadaan tangan` |
+| `O.bebas(t, s, { lengan, tangan })` | tangan bebas. `tangan`: `santai terbuka tunjuk kepal genggam cubit`; `lengan`: `[ayun, bengkok, buka]` radian |
+| `O.gantung(t, [x, y, z])` | titik yang ikut badan, dari tengah bahu |
+| `O.arah(t, x, y, z)` | arah badan ke arah dunia, **panjang selalu 1** |
+| `O.P(t)` | pose: `akar`, `hadap`, `yaw`, `pitch`, ... |
+| `O.q`, `O.S` | skala dan ukuran sosok |
+
+`s` = -1 tangan kiri, 1 tangan kanan. Ekspresi: `netral senang curiga kaget takut sedih cemberut geram bangga malu lelah lega tertawa teriak`. Menambah: `engine/characters/ekspresi-tinta.js`.
+
+## Langkah dan gerak
+
+| Fungsi | Berkas |
+|---|---|
+| `berdiri(c, hadap)`, `susunLangkah(mulai, [{ dt, angkat, ayun, titik }])`, `jejakan(L, { jarak, angkat })` | `engine/motion/jalan.js` |
+| `halus(t, a, b)` 0 ke 1 dengan ujung lembut; `denyut(t, [[detik, kuat]])` | `engine/motion/membal.js` |
+| `hidup(t, benih, laju)` goyangan halus; `pegas(f, t, { hz, redam })` ikut terlambat | `engine/motion/pegas.js` |
+| `rangkai([{ aksi: 'sprint', ... }], { di, hadap, mulai })` | `engine/motion/aksi.js` |
+| `tempo([...])` gerak lambat dan beku sesaat | `engine/motion/tempo.js` |
+
+Aksi `rangkai`: `diam jalan sprint hindar loncat tergelincir terjang tangkap jatuh guling rem bangkit`. Pilihan tiap aksi ditulis di komentar berkasnya.
+
+## Kit set (`engine/world/perangkat.js`)
+
+`k` adalah Rakit; `w` warna dari `S.pal` atau `{ a: '#siang', b: '#malam' }`.
+
+| Fungsi | Isian |
+|---|---|
+| `lantai` | `x0 x1 z0 z1 y tebal w garis w2` |
+| `dinding` | `dari [x,z], ke [x,z], y tinggi tebal w bingkai, bukaan [{ dari, sampai, bawah, atas }]` |
+| `tiang` | `p tinggi r w` |
+| `papan` | `p` (tengah) `u [lebar, tinggi, dalam] r w` |
+| `meja` | `p u w w2 r` |
+| `bangku` | `p panjang tinggi lebar w r sandaran` |
+| `rak` | `p u tingkat w isi [warna] benih` |
+| `tangga`, `injakTangga` | `p arah anak naik maju lebar w`; `injakTangga(T, i)` = titik pijak |
+| `pagar` | `dari ke y tinggi jarak w w2` |
+| `atapMiring` | `x0 x1 z0 z1 y0 y1 w alur w2`; tinggi `y0` di `z0`, `y1` di `z1` |
+| `pohon`, `semak` | `p tinggi w daun [warna] benih condong`; `p s daun benih` |
+| `bohlam` | `p r tali w nyala`; cahayanya dipasang lewat `lampuTetap` |
+
+Bentuk bebas: `k.tambah(geometri, warna, { p, r, s, tebal, jenis })`. `jenis`: `biasa kulit kain logam kayu daun batu nyala api`.
+
+## Kehidupan dan efek
+
+| Fungsi | Berkas | Catatan |
+|---|---|---|
+| `kucing`, `burung`, `warga`, `lentera` | `engine/world/kehidupan.js` | mahluk dan benda siap gerak |
+| `langitTinta`, `rumahDi`, `potDi`, `jemuran` | `engine/world/kota.js` | bagian lepas |
+| `kota`, `kamar`, `DENAH` | keduanya | **tempat jadi milik contoh; ditolak di episode baru** |
+| `hujan(T, { benih, jumlah, lantai })` lalu `.set(t, { deras, angin, pusat })` | `engine/fx/tinta-fx.js` | `lantai`: `[{ x0, x1, z0, z1, y }]` |
+| `cipratan(T, { tinta, debu })` lalu `.set(t, [{ t, p, kuat }])` | sama | benturan |
+| `asap(T, [titik], w)` lalu `.set(t, angin)` | sama | uap, dapur |
+| `sapuan(T, { warna })` lalu `.set(f, t, cam)` | sama | jejak gerak cepat |
+| `efekAksi(T, scene, O, R)` | `engine/fx/aksi-fx.js` | debu, gesek, garis laju untuk `rangkai` |
+
+## Perintah
+
+| Perintah | Guna |
+|---|---|
+| `node tools/doctor.mjs [--gambar 1]` | periksa mesin |
+| `node tools/bedah_naskah.mjs --episode --naskah` | naskah menjadi lembar bedah |
+| `node tools/adegan_baru.mjs --id --episode` | kerangka kosong |
+| `node tools/daftar_adegan.mjs [--id] [--periksa 1]` | daftarkan adegan |
+| `node tools/draft.mjs --adegan --varian --vf --s --k --out` | gambar cepat |
+| `node tools/still.mjs --adegan <id> --v <varian> --f <frame> --s 16 --ukuran 1080x1920` | gambar mutu penuh |
+| `node tools/lembar_tokoh.mjs --adegan --tokoh` | lembar tokoh |
+| `node tools/direct.mjs --episode [--periksa 1]` | validasi dan timeline |
+| `node tools/periksa_pembedahan.mjs --episode --tahap` | matriks naskah-gambar |
+| `node tools/pratinjau.mjs --episode --semua 1` | lembar still dan izin render |
+| `node tools/uji_tinta.mjs --episode` | sendi, jangkauan tangan, selip kaki |
+| `node tools/uji_sambungan.mjs --episode` | sambungan antar shot |
+| `node tools/tata_teks.mjs --episode` | letak teks |
+| `node tools/rancang_bunyi.mjs --episode` | lembar cue |
+| `node tools/animatic.mjs --episode --k --s --out` | animatic |
+| `node tools/render.mjs --episode [--lokal 1]` | rencana dan render |
+| `python tools/qc_master.py --episode --file` | periksa MP4 jadi |
+| `node tools/kecilkan.mjs --in --out` | versi di bawah 16 MB |

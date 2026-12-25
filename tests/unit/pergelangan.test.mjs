@@ -1,0 +1,13 @@
+// Pergelangan tidak boleh keputar: sudut selalu dalam batas sendi, tidak melompat, dan kiri-kanan bercermin.
+import test from 'node:test'; import assert from 'node:assert/strict'; import * as THREE from 'three'; import { BATAS, lunak, netral, dariSudut, keSudut, pergelangan } from '../../engine/characters/pergelangan.js';
+const V = (x, y, z) => new THREE.Vector3(x, y, z), D = 180 / Math.PI, N = netral(V(0, 1, 0), V(0.1, 0.75, -0.05), V(0.12, 0.6, 0.15), V(0.5, -0.5, -0.5), 1), M = [BATAS.puntir * D, BATAS.tekuk * D, BATAS.miring * D];
+const acak = (() => { let a = 82; return () => { a = (a * 1103515245 + 12345) % 2147483648; return a / 1073741824 - 1; }; })(), arah = () => { let v; do v = V(acak(), acak(), acak()); while (v.length() < 0.2 || v.length() > 1); return v.normalize(); };
+test('arah pegang sembarang tetap dalam batas sendi', () => { for (let i = 0; i < 4000; i++) { const d = arah(), n = arah(); if (Math.abs(d.dot(n)) > 0.95) continue; for (const s of [-1, 1]) { const { sudut } = pergelangan(N, s, { d, n }); sudut.forEach((x, k) => assert.ok(Number.isFinite(x) && Math.abs(x) <= M[k] + 1e-6, `sudut ${k} = ${x}`)); } } });
+test('gerak bebas berlebihan juga dibatasi', () => { const { sudut } = pergelangan(N, 1, { sendi: [9, -9, 9] }); assert.ok(sudut[0] <= M[0] && -sudut[1] <= BATAS.tengadah * D && sudut[2] <= M[2]); });
+test('batas lunak: tidak mengubah sudut wajar, naik terus, tanpa sentakan', () => { assert.equal(lunak(0.5, 1), 0.5); let p = lunak(-3, 1); for (let x = -3 + 0.01; x < 3; x += 0.01) { const q = lunak(x, 1); assert.ok(q >= p && q - p <= 0.0101); p = q; } });
+test('sudut ke putaran dan kembali sama', () => { for (const s of [-1, 1]) for (const a of [[0.8, 0.5, 0.2], [-1.2, -0.6, -0.3], [0, 0, 0]]) keSudut(dariSudut(a, s), s).forEach((x, i) => assert.ok(Math.abs(x - a[i]) < 1e-6)); });
+test('melepas benda berpindah halus dari pegang ke bebas', () => { const d = V(0.1, 0.3, 1).normalize(), n = V(-1, 0, 0); let p = null; for (let b = 0; b <= 1.0001; b += 0.02) { const { q } = pergelangan(N, 1, { d, n, sendi: [0.3, 0.1, 0], bebas: Math.min(1, b) }); if (p) assert.ok(p.angleTo(q) * D < 5, `lompat ${p.angleTo(q) * D}`); p = q; } });
+test('genggaman ke genggaman: tanpa sudut sendi, bebas = 1 tetap mengikuti arah pegangan (dulu galat di uji-tinta-2 s120)', async () => {
+  const THREE = await import('three'), { pergelangan: pg } = await import('../../engine/characters/pergelangan.js'), d = new THREE.Vector3(0, 1, 0), n = new THREE.Vector3(0, 0, 1), a = pg(new THREE.Quaternion(), 1, { d, n, bebas: 1 }), b = pg(new THREE.Quaternion(), 1, { d, n, bebas: 0 });
+  assert.ok(a.q.angleTo(b.q) < 1e-6);
+});
