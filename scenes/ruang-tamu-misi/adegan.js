@@ -121,7 +121,7 @@ export default adegan({
         penjaga(S, () => ({ p: V(0.33, 0.83, -1.12), duduk: 1, kepala: [0, 0.5] }));
         return () => S.T.sorot(V(-1.3, 0.85, -0.2));
       },
-      kamera: { dekat: kam(-0.35, 1.35, 2.6, -1.3, 0.9, 0.1, 37, 'dekat'),
+      kamera: { dekat: kam(0.15, 1.45, 2.7, -1.25, 0.95, 0.25, 38, 'dekat'),
                 sedang: kam(0.15, 1.42, 2.9, -1.25, 0.85, -0.3, 34, 'sedang') } },
     peta: { lama: 6.5, set: 'ruang-tamu-sore', pelaku: 'arsy', benda: 'kacamata',
       aset: ['kuas-arsy', 'kacamata'], titik: { tunjuk: 2.2, pintu: 3.6 },
@@ -180,7 +180,7 @@ export default adegan({
         return () => S.T.sorot(V(0.3, 0.85, 0.3));
       },
       kamera: { luas: kam(0.75, 1.7, 5.4, -0.1, 1.0, -0.5, 37, 'luas'),
-                dekat: { ukuran: 'dekat', di: (t) => ({ pos: V(lerp(1.15, 1.85, halus(t, 2, 5)), 1.3, 2.15), lihat: V(lerp(0.05, 0.8, halus(t, 2, 5)), 0.92, 0.35), fov: 33 }) } } },
+                dekat: { ukuran: 'dekat', di: (t) => ({ pos: V(lerp(1.35, 2.05, halus(t, 2, 5)), 1.45, 3.0), lihat: V(lerp(0.1, 0.8, halus(t, 2, 5)), 0.9, 0.35), fov: 38 }) } } },
     penjaga: { lama: 5.5, set: 'ruang-tamu-sore', pelaku: 'arsy', benda: 'kacamata',
       aset: ['kuas-arsy', 'kacamata'], titik: { bangun: 1.1, bisik: 2.6 },
       posisi: { kacamata: [0.9, 1.0, 0.5] }, dalam: true,

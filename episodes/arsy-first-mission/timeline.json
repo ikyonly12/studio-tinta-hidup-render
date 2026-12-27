@@ -522,16 +522,16 @@
    "camera": {
     "id": "ambil-dekat",
     "pos": [
-     -0.35,
-     1.35,
-     2.6
+     0.15,
+     1.45,
+     2.7
     ],
     "target": [
-     -1.3,
-     0.9,
-     0.1
+     -1.25,
+     0.95,
+     0.25
     ],
-    "fov": 37,
+    "fov": 38,
     "ciri": {
      "gerak": 0,
      "ukuran": "dekat"
@@ -1782,16 +1782,16 @@
    "camera": {
     "id": "laser-dekat",
     "pos": [
-     1.15,
-     1.3,
-     2.15
+     1.35,
+     1.45,
+     3
     ],
     "target": [
-     0.05,
-     0.92,
+     0.1,
+     0.9,
      0.35
     ],
-    "fov": 33,
+    "fov": 38,
     "ciri": {
      "gerak": 0.7,
      "ukuran": "dekat"
@@ -6086,7 +6086,7 @@
    "inSampel": 872000,
    "outSampel": 961548,
    "gainDb": 0,
-   "pan": 0.176,
+   "pan": 0.047,
    "take": {
     "berkas": "audio/selected/l05.wav",
     "sha256": "883715d9a0612ab9b39c72e0bff661bff385b99da33c41c2eb21610cdd90f20b",
@@ -6666,7 +6666,7 @@
    "stem": "efek",
    "atSampel": 45600,
    "frame": 22,
-   "pan": -0.7,
+   "pan": -0.612,
    "gainDb": 0,
    "seed": 271227,
    "acuan": "ambil.sambar",
