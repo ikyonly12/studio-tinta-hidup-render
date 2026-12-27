@@ -507,15 +507,19 @@ export default adegan({
       },
       kamera: { sedang: kam(0.02, 1.44, 4.95, 0, 0.84, 0.25, 36, 'sedang') } },
     // s170 tembok: Bimo menyebar tangan jadi tembok angin; bergeser beriringan; api tegak membesar.
+    // Jarak pusat 0,91 m (dx 0,84 + dz 0,36): Bimo di depan-kiri sisi angin (z 0,54),
+    // Arsy di belakang kantong tenang (z 0,18) — ujung lengan bentang Bimo (~0,60 m dari
+    // pusatnya) berhenti ~0,24 m sebelum pusat Arsy dan lewat di depannya, tidak menembus.
+    // Keduanya mulai bergeser bersamaan (1,65) supaya jarak tidak menyusut di tengah langkah.
     tembok: { lama: 4, set: 'halaman-senja', pelaku: 'arsy', benda: 'lenteraApi', malam: 0.79, dalam: false,
-      aset: ASET_JUBAH, titik: { tembok: 0.9, tegak: 2.4 }, posisi: { lenteraApi: [0.4, 1.05, 0.72] },
+      aset: ASET_JUBAH, titik: { tembok: 0.9, tegak: 2.4 }, posisi: { lenteraApi: [0.49, 1.05, 0.54] },
       bangun(S) {
         setHalaman(S, { seprai: false, anginKuat: 1.2 });
-        const B = S.aktor('bimo', { jalan: jalanKe(-0.45, 0.44, -0.15, 0.44, 0.12, 1.6, 0.5, 4, 0.045, 0.1),
+        const B = S.aktor('bimo', { jalan: jalanKe(-0.6, 0.54, -0.3, 0.54, 0.12, 1.65, 0.5, 4, 0.045, 0.1),
           emosi: [[0, 'bangga'], [2.6, 'senang']], kunci: [[0.5, 0.8, { condong: -0.05, pitch: -0.1, roll: 0.05 }]] });
         const lamaB = B.tangan[1];
         B.tangan[1] = (t) => S.campurTangan(lamaB(t), B.bebas(t, 1, { lengan: [0.15, 0.12, 1.4], tangan: 'terbuka' }), halus(t, 0.4, 1.0));
-        const A = S.aktor('arsy', { jalan: jalanKe(0.15, 0.36, 0.45, 0.36, 0.3, 1.7, 0.5, 4, 0.045, 0.1),
+        const A = S.aktor('arsy', { jalan: jalanKe(0.24, 0.18, 0.54, 0.18, 0.3, 1.65, 0.5, 4, 0.045, 0.1),
           emosi: [[0, 'curiga'], [1.8, 'kaget'], [3.0, 'senang']],
           kunci: [[0.8, 0.9, { condong: 0.22, pitch: 0.24 }], [2.8, 0.8, { condong: 0.05, pitch: -0.04 }]] });
         lenteraDua(S, A, B, { apiA: apiUbah(0.32, 0.88, 0.34, 0.05, 1.0, 3.2), apiB: apiTetap(0, 0),
@@ -525,9 +529,11 @@ export default adegan({
         kucingDi(S, (t) => { const u = halus(t, 1.6, 3.6);
           return { p: [lerp(0.08, 0.45, u), DUDUK, lerp(-0.33, -0.53, u)], hadap: -0.65, duduk: 0.65,
             kepala: [-0.3, 0.15 + 0.05 * Math.sin(t * 6)] }; });
-        return gerakDasar(S, [0.05, 0.98, 0.4], [0.45, 1.05, 0.7, 0.85]);
+        return gerakDasar(S, [0, 0.98, 0.37], [0.54, 1.05, 0.52, 0.85]);
       },
-      kamera: { sedang: { ukuran: 'sedang', di: (t) => ({ pos: V(0 + 0.25 * halus(t, 1.6, 3.8), 1.44, 5.0), lihat: V(0 + 0.25 * halus(t, 1.6, 3.8), 0.84, 0.3), fov: 36 }) } } },
+      // Kamera mundur (z 5,5, fov 37) + pan mengikuti pasangan supaya bentang tembok dan
+      // lentera Arsy tetap utuh di safe-zone portrait meski jarak antartokoh dilebarkan.
+      kamera: { sedang: { ukuran: 'sedang', di: (t) => ({ pos: V(-0.18 + 0.26 * halus(t, 1.6, 3.8), 1.44, 5.5), lihat: V(-0.18 + 0.26 * halus(t, 1.6, 3.8), 0.84, 0.32), fov: 37 }) } } },
     // s180 sambung: dua lentera dipertemukan; diam; api menyambar ke lentera Bimo.
     sambung: { lama: 4, set: 'halaman-senja', pelaku: 'arsy', benda: 'lenteraApi', malam: 0.8, dalam: false,
       aset: ASET_JUBAH, titik: { temu: 1.4, sambung: 2.6 }, posisi: { lenteraApi: [-0.05, 1.12, 0.75], lenteraApiBimo: [0.12, 1.12, 0.7] },
