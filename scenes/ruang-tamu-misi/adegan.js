@@ -108,14 +108,14 @@ export default adegan({
   lakon: {
     ambil: { lama: 3.75, set: 'ruang-tamu-sore', pelaku: 'arsy', benda: 'kacamata',
       aset: ['kuas-arsy', 'kacamata'], titik: { sambar: 0.95, angkat: 1.75, tatap: 2.2 },
-      posisi: { kacamata: [-1.62, 0.94, 0.66] }, dalam: true,
+      posisi: { kacamata: [-1.6, 0.92, 0.58] }, dalam: true,
       bangun(S) {
         setRuang(S);
         const g = kacamata(S);
-        const O = S.aktor('arsy', { tempat: V(-1.16, 0, 0.34), hadap: -0.85,
+        const O = S.aktor('arsy', { tempat: V(-1.24, 0, 0.42), hadap: -0.85,
           emosi: [[0, 'curiga'], [0.7, 'kaget'], [1.5, 'bangga']],
-          kunci: [[0.1, 0.4, { gy: -0.5, pitch: 0.22, condong: 0.1 }], [1.2, 0.5, { gy: 0.1, pitch: -0.05, condong: 0, yaw: 0.55 }]] });
-        S.gestur.bawa(g, { letak: [-1.62, 0.94, 0.66], putar: [0, 0.3, 0], langkah: [
+          kunci: [[0.1, 0.4, { gy: -0.5, pitch: 0.08, condong: 0.02 }], [1.2, 0.5, { gy: 0.1, pitch: -0.05, condong: 0, yaw: 0.55 }]] });
+        S.gestur.bawa(g, { letak: [-1.6, 0.92, 0.58], putar: [0, 0.3, 0], langkah: [
           { t: 0.95, mulai: 0.05, ambil: [O, 1], cara: 'jepit', titik: [0, 0.055, 0] },
           { t: 1.75, dari: 1.05, ke: { badan: [0.18, 0.26, 0.42] } }] });
         penjaga(S, () => ({ p: V(0.33, 0.83, -1.12), duduk: 1, kepala: [0, 0.5] }));
