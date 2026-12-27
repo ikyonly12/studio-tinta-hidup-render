@@ -390,7 +390,7 @@ export default adegan({
         return gerakDasar(S, [-0.5, 0.95, 0.55], [-0.7, 1.1, 1.05, 0.8]);
       },
       kamera: { sedang: { ...kam(-0.5, 1.42, 4.6, -0.55, 0.84, 0.4, 36, 'sedang'), dalam: [0, 3.5] },
-                dekat: { ...kam(-0.32, 1.34, 3.8, -0.28, 0.84, 0.4, 38, 'dekat'), dalam: [3.5, 7] } } },
+                dekat: { ...kam(-0.75, 1.36, 4.3, -0.8, 0.84, 0.45, 38, 'dekat'), dalam: [3.5, 7] } } },
     // s100+s110 kucing: menatap rumbai di rel (sedang), menepuk, lentera berputar, lompat ke bangku (dekat).
     kucing: { lama: 6.5, set: 'halaman-senja', pelaku: 'arsy', benda: 'lenteraApi', malam: 0.68, dalam: false,
       aset: ASET_JUBAH, titik: { tatap: 1.0, tepuk: 4.7, lompat: 5.35, mendarat: 6.05 }, posisi: { lenteraApi: [-0.35, 1.15, 0.45] },
