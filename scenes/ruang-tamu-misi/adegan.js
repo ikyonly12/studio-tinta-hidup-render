@@ -121,7 +121,7 @@ export default adegan({
         penjaga(S, () => ({ p: V(0.33, 0.83, -1.12), duduk: 1, kepala: [0, 0.5] }));
         return () => S.T.sorot(V(-1.3, 0.85, -0.2));
       },
-      kamera: { dekat: kam(-0.55, 1.28, 1.75, -1.35, 0.92, -0.3, 33, 'dekat'),
+      kamera: { dekat: kam(-0.35, 1.35, 2.6, -1.3, 0.9, 0.1, 37, 'dekat'),
                 sedang: kam(0.15, 1.42, 2.9, -1.25, 0.85, -0.3, 34, 'sedang') } },
     peta: { lama: 6.5, set: 'ruang-tamu-sore', pelaku: 'arsy', benda: 'kacamata',
       aset: ['kuas-arsy', 'kacamata'], titik: { tunjuk: 2.2, pintu: 3.6 },
@@ -200,7 +200,7 @@ export default adegan({
         return () => S.T.sorot(V(0.8, 0.9, 0));
       },
       kamera: { sedang: kam(1.75, 1.45, 3.3, 0.55, 0.92, -0.35, 35, 'sedang'),
-                dekat: kam(2.0, 1.3, 2.1, 1.05, 0.95, 0.2, 33, 'dekat') } },
+                dekat: kam(2.25, 1.45, 3.1, 0.95, 0.9, 0.1, 37, 'dekat') } },
     cakar: { lama: 5.25, set: 'ruang-tamu-sore', pelaku: 'arsy', benda: 'kacamata',
       aset: ['kuas-arsy', 'kacamata', 'bantal', 'vacuum'], titik: { sapu: 0.85, bantal: 1.25, planb: 3.1 },
       posisi: { kacamata: [1.2, 1.0, 0.4], vacuum: [2.35, 0.05, 0.75] }, dalam: true,
@@ -228,7 +228,7 @@ export default adegan({
         return () => S.T.sorot(V(1.1, 0.9, 0.1));
       },
       kamera: { sedang: kam(2.35, 1.5, 3.6, 0.95, 0.85, -0.2, 36, 'sedang'),
-                dekat: kam(2.55, 1.32, 2.5, 1.6, 0.95, 0.45, 33, 'dekat') } },
+                dekat: kam(2.9, 1.5, 3.6, 1.75, 0.8, 0.35, 37, 'dekat') } },
     vacuum: { lama: 6.0, set: 'ruang-tamu-sore', pelaku: 'arsy', benda: 'kacamata',
       aset: ['kuas-arsy', 'kacamata', 'vacuum'], titik: { nyala: 0.8, lompat: 2.3, naik: 3.0 },
       posisi: { kacamata: [1.7, 1.05, 0.65], vacuum: [2.35, 0.05, 0.75] }, dalam: true,

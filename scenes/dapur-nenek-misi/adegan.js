@@ -210,7 +210,7 @@ export default adegan({
           { t: 2.6, dari: 2.1, ke: { badan: [0.2, 0.22, 0.5] } }] });
         return () => { S.T.sorot(V(0.7, 1.0, -0.1)); S.T.lampuTetap([{ p: V(0.95, 2.2, -0.55), warna: '#ffb060', kuat: 1.1 }]); };
       },
-      kamera: { sedang: kam(-0.15, 1.55, 3.8, 0.95, 1.05, -0.2, 36, 'sedang'),
+      kamera: { sedang: kam(0.35, 1.7, 4.2, 1.05, 1.0, -0.25, 37, 'sedang'),
                 dekat: kam(-0.5, 1.35, 2.2, 0.8, 1.05, -0.3, 33, 'dekat') } },
     // Pakai: potongan ke kacamata sudah di wajah nenek (satu lensa berembun), nenek tersenyum.
     pakai: { lama: 4.25, set: 'dapur-sore', pelaku: 'nenek', benda: 'kacamata',
@@ -284,6 +284,6 @@ export default adegan({
         return () => { S.T.sorot(V(0.2, 1.0, 0.2)); S.T.lampuTetap([{ p: V(0.95, 2.2, -0.55), warna: '#ffb060', kuat: 1.1 }]); };
       },
       kamera: { sedang: { ukuran: 'sedang', di: (t) => ({ pos: V(lerp(1.5, 0.35, halus(t, 1.5, 5)), 1.55, lerp(3.7, 4.3, halus(t, 1.5, 5))), lihat: V(lerp(0.75, -0.75, halus(t, 1.5, 5)), 1.0, 0.15), fov: 36 }) },
-                dekat: kam(1.35, 1.4, 2.6, 0.1, 1.05, 0.35, 33, 'dekat') } },
+                dekat: kam(0.9, 1.6, 4.2, -0.45, 0.85, 0.55, 38, 'dekat') } },
   },
 });
