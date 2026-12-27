@@ -1,0 +1,26 @@
+// Kejar-kejaran: kucing mencuri syal Arsy. Satu pengejaran utuh, dua belas kamera; tempo melambat di dua puncak dan berhenti sekejap di benturan.
+import * as THREE from 'three'; import { V, clamp, lerp } from '../../engine/core/util.js'; import { pegas, hidup } from '../../engine/motion/pegas.js'; import { Rakit } from '../../engine/core/bentuk.js'; import { halus } from '../../engine/motion/membal.js'; import { sapuan, cipratan } from '../../engine/fx/tinta-fx.js'; import { hentak } from '../../engine/camera/bidik.js'; import { kucing } from '../../engine/world/kehidupan.js'; import { jemuran } from '../../engine/world/kota.js';
+import { efekAksi } from '../../engine/fx/aksi-fx.js'; import { R, W, TEMPO, KUCING, TALI, GENANG } from './kejar-jalur.js';
+const ikut = (s, hz, n = 18) => (t) => pegas((q) => R.akar(q)[s], t, { hz, redam: 0.95, n }), X = ikut('x', 2.2), Y = ikut('y', 1.1, 22), Z = ikut('z', 1.6);
+export const KAMERA = {
+  teras: (t) => { const u = halus(t, 0, 1.5); return { pos: V(-0.02, 1.08, 4.25 - 0.2 * u), lihat: V(-0.06, 0.78, 0.8), fov: 32 }; },
+  kaget: (t) => ({ pos: V(-1.02, 0.96, 2.95 - 0.25 * halus(t, 1.2, 1.9)), lihat: V(-0.27, 0.87, 0.98), fov: 34 }),
+  peta: (t) => { const u = halus(t, 1.7, 3.5); return { pos: V(-0.3 + 0.35 * u, 1.9 + 0.7 * u, 7.0), lihat: V(-0.25 + 0.3 * u, 1.35 + 0.55 * u, -1), fov: 40 }; },
+  bordes: () => ({ pos: V(2.28, 1.78, 0.02), lihat: V(1.2, 2.14, -0.72), fov: 54 }),
+  puncak: (t) => ({ pos: V(-2.3, 3.75, 0.55), lihat: V(lerp(X(t), -1.2, 0.45), 3.2 - 0.45 * (1 - halus(t, 4.2, 4.8)) + 0.4 * halus(t, 4.1, 5), -1.55), fov: 46 }),
+  jemuran: (t) => ({ pos: V(-1.22, 3.74, -5.0), lihat: V(-1.44, 3.82 - 0.06 * halus(t, 5.2, 5.8), -3.62), fov: 54 }),
+  samping: (t) => { const x = X(t); return { pos: V(x + 0.5, 4.02, -1.62), lihat: V(x + 0.38, 3.74, -4), fov: 42 }; },
+  licin: (t) => { const x = X(t); return { pos: V(lerp(x, 1.0, 0.6) + 0.85, 3.66, -2.12), lihat: V(lerp(x, 0.7, 0.4) - 0.12, 3.76, -3.6), fov: 58 }; },
+  sombong: (t) => ({ pos: V(0.72, 3.5, -2.62 - 0.08 * halus(t, 7.6, 8.4)), lihat: V(1.53, 3.38, -3.52), fov: 34 }),
+  bangun: (t) => ({ pos: V(2.2, 3.72, -2.3), lihat: V(1.08, 3.7 + 0.1 * halus(t, 8.1, 8.8), -3.6), fov: 44 }),
+  terjang: (t) => ({ pos: V(2.05, 3.98, -1.8), lihat: V(1.22 + 0.1 * halus(t, 9.3, 10), 3.86, -3.6), fov: 58 }),
+  punggung: (t) => { const u = halus(t, 10.2, 13); return { pos: V(2.5 - 0.05 * u, 3.5 - 0.02 * u, -2.4 - 0.26 * u), lihat: V(1.6, 3.58 - 0.06 * u, -3.6), fov: 49 + 5 * u }; } };
+export function kejar(S) { const { T, scene, G, lama, pal, Lt, Kt, info, tambah, aktor, kam } = S, kt = G.kamera ?? 'teras'; S.hidupKota(0); Lt.g.visible = false; const an = V(0.3, 0, 0.14);
+  const anak = aktor('anak', { aksi: R, angin: () => an, tatap: { gx: 0.5, gy: -0.2, yaw: 0.2 }, kunci: [[0.35, 0.12, { gx: 0.1, gy: 0.1 }], [0.4, 0.25, { yaw: -0.1, pitch: -0.05 }], [0.98, 0.1, { gx: 0.6 }], [1.02, 0.2, { yaw: 0.35 }], [1.3, 0.12, { gx: -0.7, yaw: -0.4 }], [1.6, 0.2, { gx: 0, yaw: 0 }], [W.tengkurap + 0.7, 0.12, { gy: 0.5 }], [W.duduk + 0.25, 0.12, { gy: 0.75, gx: -0.35 }], [W.duduk + 0.9, 0.12, { gy: 0, gx: 0 }]] });
+  { const q = new Rakit(); q.tambah(new THREE.BoxGeometry(0.5, 0.06, 0.4), pal.mustar, { p: [0, 0.57, 0], tebal: 4, jenis: 'kayu' }).tambah(new THREE.BoxGeometry(0.46, 0.54, 0.36), pal.toska, { p: [0, 0.27, 0], tebal: 4, jenis: 'kayu' }); T.benda(q.jadi(), T.cat({ arsir: 12 }), scene).position.set(0.4, 0, 0.78); }
+  { const k = new Rakit(); k.tambah(new THREE.CylinderGeometry(0.42, 0.42, 0.006, 30).scale(1.3, 1, 0.62), { a: '#8fb0c8', b: '#3f4fae' }, { p: [GENANG.x, 3.204, GENANG.z], tebal: 2 }).tambah(new THREE.CylinderGeometry(0.22, 0.22, 0.006, 26).scale(1.4, 1, 0.6), { a: '#d4e6ea', b: '#6f86d8' }, { p: [GENANG.x - 0.06, 3.208, GENANG.z + 0.03], tebal: 0 }); T.benda(k.jadi(), T.cat({ arsir: 8 }), scene); }
+  const jm = tambah(jemuran(T, [{ p: V(TALI.x - 0.05, 4.86, TALI.z + 0.01), w: 0.62, h: 0.62, c: pal.mustar }])), kc = tambah(kucing(T, undefined, undefined, { syal: { warna: pal.koral, cara: 'gigit' } })), fx = efekAksi(T, scene, anak, R, { tempo: TEMPO });
+  const sp = tambah(sapuan(T, { warna: '#1f7f86', lebar: 0.15, mulai: 2.2, penuh: 3.6, lama: 0.13 })), sk = tambah(sapuan(T, { warna: '#d9506a', lebar: 0.05, mulai: 2.0, penuh: 3.4, lama: 0.15 })), cp = tambah(cipratan(T, { tinta: { a: '#7fb0c4', b: '#c9d2ff' }, debu: { a: '#fbeed2', b: '#8fa0e0' } }));
+  kc.g.scale.setScalar(1.25); const air = [{ t: W.licin + 0.02, p: V(0.18, 3.21, GENANG.z), kuat: 1.2, debu: 0 }, { t: W.jatuh, p: R.akar(W.jatuh).setY(3.21), kuat: 1.6, debu: 0 }]; info.sesudah = (t, ts) => fx.set(t, ts, S.cam);
+  return (t, ts) => { T.malam(0); const r = R.akar(t); T.sorot(V(clamp(r.x, -1.2, 1.4), r.y + 0.5, r.z)); info.angin = an; info.malam = 0; info.hujan = 0; const C = KAMERA[kt](t), g = TEMPO.goyang(ts); info.hentak = hentak(ts, [[TEMPO.dari(W.jatuh), 1], [TEMPO.dari(W.tengkurap), 0.8]]); info.hentak.y += g.y; kam(C.pos.add(V(g.x, 0, 0)), C.lihat.add(V(g.x, 0, 0)), C.fov);
+    const q = KUCING.di(t); kc.set(q); sp.set((x) => anak.gantung(x, [0, -0.1, -0.1]), t, S.cam); sk.set((x) => KUCING.di(x).p.clone().add(V(0, 0.16, 0)), t, S.cam); cp.set(t, air); jm.set(t, V(0.3 + 0.9 * Math.exp(-(((t - W.bawah - 0.1) / 0.25) ** 2)), 0, 0.3)); }; }

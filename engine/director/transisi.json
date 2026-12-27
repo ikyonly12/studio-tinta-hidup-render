@@ -1,0 +1,14 @@
+{
+ "catatan": "Daftar transisi, dibaca sutradara (JS) dan tools/transisi.py. frames: [paling sedikit, bawaan, paling banyak]. tutup: bagian 0..1 saat layar tertutup penuh atau kedua gambar bertukar; cut jatuh tepat di situ. butuhDua: perlu gambar A dan B di frame yang sama.",
+ "cut": { "frames": [0, 0, 0] },
+ "kuas": { "frames": [8, 12, 18], "tutup": 0.5, "butuhDua": false, "bunyi": "sapuan-layar", "untuk": "pindah tempat sambil bergerak", "opsi": ["arah", "warna"] },
+ "cipratan": { "frames": [8, 12, 18], "tutup": 0.42, "butuhDua": false, "bunyi": "cipratan-layar", "untuk": "ganti set tepat di benturan atau kejutan", "opsi": ["pusat", "warna"] },
+ "sobek": { "frames": [10, 14, 20], "tutup": 0.5, "butuhDua": true, "bunyi": "kertas-sobek", "untuk": "ganti set di pergantian babak", "opsi": ["arah"] },
+ "kain": { "frames": [10, 14, 20], "tutup": 0.5, "butuhDua": false, "bunyi": "kain-layar", "untuk": "pindah tempat yang santai atau lucu", "opsi": ["arah", "warna"] },
+ "cahaya": { "frames": [12, 18, 28], "tutup": 0.5, "butuhDua": false, "bunyi": "cahaya-layar", "untuk": "ganti set di momen hangat dan haru", "opsi": ["pusat", "pusatB"] },
+ "tumpah": { "frames": [12, 18, 26], "tutup": 0.5, "butuhDua": true, "bunyi": "cipratan-layar", "untuk": "tinta membentuk tempat berikutnya", "opsi": ["pusat", "warna"] },
+ "kibas": { "frames": [6, 8, 12], "tutup": 0.5, "butuhDua": true, "bunyi": "kibas-layar", "untuk": "kamera mengibas ke tempat lain di waktu yang sama", "opsi": ["arah"] },
+ "serupa": { "frames": [6, 10, 16], "tutup": 0.5, "butuhDua": true, "bunyi": null, "untuk": "dua benda berbentuk sama", "opsi": ["pusat", "pusatB", "jari", "jariB"] },
+ "bayangan": { "frames": [12, 16, 24], "tutup": 0.5, "butuhDua": false, "bunyi": "sapuan-layar", "untuk": "bayangan membesar menjadi tinta", "opsi": ["pusat", "warna"] },
+ "panel": { "frames": [12, 18, 30], "tutup": 0.5, "butuhDua": true, "bunyi": "kertas-sobek", "untuk": "dua kejadian bersamaan, lalu satu panel membesar", "opsi": ["arah"] }
+}

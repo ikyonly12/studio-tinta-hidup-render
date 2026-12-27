@@ -1,0 +1,327 @@
+{
+ "episode": "arsy-first-mission",
+ "premis": "Arsy treats delivering Grandma's glasses across the house before her tea goes cold as a secret-agent first mission.",
+ "sebabAkibat": "Because she treats a sunbeam as a laser and the sofa cat as a guard, her Plan B vacuum ride nearly drops the glasses in the soup, and the fogged lens proves the delivery.",
+ "imbalanVisual": "A small agent riding a robot vacuum across a layered living room, glasses raised, then saluting Grandma who smiles through one fogged lens.",
+ "persetujuan": {
+  "cerita": {
+   "tanggal": "2026-12-27",
+   "kutipan": "Boleh, jalankan Studio Kayu 6.2.0 buat Run or Fight sampai jadi dan Arsy 1.3.0 buat episode uji mesin aslinya, termasuk checker, commit, push, dan render GitHub 40 shard, tanpa upload"
+  },
+  "naskah": {
+   "tanggal": "2026-12-27",
+   "kutipan": "misi pertama antar kacamata nenek ruang tamu ke dapur sebelum teh dingin; operasi rahasia, laser sinar matahari, kucing penjaga sofa, robot vacuum, kacamata hampir jatuh sup, nenek \"Mission complete, Agent Arsy\", hormat lalu vacuum membawa pergi"
+  },
+  "still": null,
+  "animatic": null
+ },
+ "kebutuhanBaru": {
+  "tempat": [
+   "ruang tamu berlapis: meja samping depan, sofa tengah, jendela laser, pintu dapur bercahaya",
+   "dapur berlapis: panci sup depan, meja teh tengah, jendela dan rak belakang"
+  ],
+  "tokoh": [
+   "Arsy (anak, terkunci)",
+   "Grandma (nenek, sanggul putih)",
+   "kucing penjaga bersyal mustar"
+  ],
+  "benda": [
+   "kacamata koral satu pemilik S.gestur.bawa",
+   "robot vacuum",
+   "bantal sofa",
+   "cangkir teh beruap"
+  ],
+  "gerak": [
+   "sambar kacamata",
+   "jinjit",
+   "limbo bawah sinar",
+   "menghindar cakar",
+   "naik dan menunggang vacuum",
+   "kacamata jatuh-ditangkap di atas sup",
+   "oper ke nenek",
+   "hormat",
+   "dibawa pergi vacuum"
+  ],
+  "kamera": [
+   "dekat hook",
+   "luas peta ruang",
+   "tracking jinjit",
+   "luas laser lalu dekat limbo",
+   "sedang penjaga lalu dekat bisik",
+   "tracking tumpangan",
+   "tracking sup",
+   "dekat embun",
+   "dekat wajah nenek"
+  ],
+  "kemampuanMesin": [
+   "bunyi vacuum-dengung di katalog sintesis (ditambah lokal + tes)"
+  ]
+ },
+ "baris": [
+  {
+   "id": "l01",
+   "pengucap": "arsy",
+   "teks": "Agent Arsy. First mission.",
+   "informasiBaru": "Arsy snatches the coral glasses from the side table and faces camera, chin high",
+   "shot": "s010",
+   "tampak": "Arsy snatches the coral glasses from the side table and faces camera, chin high",
+   "motion": "ambil.angkat",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Her grip tightens on the glasses she just claimed"
+   }
+  },
+  {
+   "id": "l02",
+   "pengucap": "narrator",
+   "teks": "Grandma's glasses were in the living room. Grandma, and her tea, were in the kitchen.",
+   "informasiBaru": "Wide living room",
+   "shot": "s020",
+   "tampak": "Wide living room: glasses in her hand, sofa and cat centre, kitchen door glowing far right",
+   "motion": "peta.tunjuk",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "She looks from glasses to the distant kitchen door"
+   }
+  },
+  {
+   "id": "l03",
+   "pengucap": "arsy",
+   "teks": "Deliver them before the tea goes cold. Easy.",
+   "informasiBaru": "Arsy tiptoes across the rug holding the glasses high",
+   "shot": "s030",
+   "tampak": "Arsy tiptoes across the rug holding the glasses high",
+   "motion": "berangkat.langkah",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Chest out, certain the crossing is easy"
+   }
+  },
+  {
+   "id": "l04",
+   "pengucap": "narrator",
+   "teks": "Then the hallway deployed... a laser.",
+   "informasiBaru": "Diagonal sunbeam and striped floor grid block her path",
+   "shot": "s040",
+   "tampak": "Diagonal sunbeam and striped floor grid block her path; she freezes mid-step",
+   "motion": "laser.beku",
+   "benda": "laser",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Eyes wide at the laser line"
+   }
+  },
+  {
+   "id": "l05",
+   "pengucap": "arsy",
+   "teks": "Sunbeam. Classic.",
+   "informasiBaru": "Arsy bends backwards under the sunbeam, glasses raised clear",
+   "shot": "s050",
+   "tampak": "Arsy bends backwards under the sunbeam, glasses raised clear",
+   "motion": "laser.limbo",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Smug smile as she emerges on the other side"
+   }
+  },
+  {
+   "id": "l06",
+   "pengucap": "narrator",
+   "teks": "The sofa had a guard.",
+   "informasiBaru": "Cat guard wakes on the sofa armrest and stares at creeping Arsy",
+   "shot": "s060",
+   "tampak": "Cat guard wakes on the sofa armrest and stares at creeping Arsy",
+   "motion": "penjaga.bangun",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "She freezes under the guard's stare"
+   }
+  },
+  {
+   "id": "l07",
+   "pengucap": "arsy",
+   "teks": "Nice kitty. Official business.",
+   "informasiBaru": "Arsy edges past with one calming hand raised, glasses in the other",
+   "shot": "s070",
+   "tampak": "Arsy edges past with one calming hand raised, glasses in the other",
+   "motion": "penjaga.bisik",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Pleading sweet-talk face toward the cat"
+   }
+  },
+  {
+   "id": "l08",
+   "pengucap": "narrator",
+   "teks": "The guard disagreed.",
+   "informasiBaru": "Cat leaps and swipes, cushion falls, Arsy dodges with glasses yanked high",
+   "shot": "s080",
+   "tampak": "Cat leaps and swipes, cushion falls, Arsy dodges with glasses yanked high",
+   "motion": "cakar.sapu",
+   "benda": "bantal",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Shock as the negotiation collapses"
+   }
+  },
+  {
+   "id": "l09",
+   "pengucap": "arsy",
+   "teks": "Okay. Plan B!",
+   "informasiBaru": "Arsy points at the parked vacuum, glasses still safe",
+   "shot": "s090",
+   "tampak": "Arsy points at the parked vacuum, glasses still safe",
+   "motion": "cakar.planb",
+   "benda": "vacuum",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Idea arrives: instant Plan B confidence"
+   }
+  },
+  {
+   "id": "l10",
+   "pengucap": "narrator",
+   "teks": "Plan B woke the vacuum.",
+   "informasiBaru": "Vacuum eye light wakes and it rolls toward Arsy",
+   "shot": "s100",
+   "tampak": "Vacuum eye light wakes and it rolls toward Arsy",
+   "motion": "vacuum.nyala",
+   "benda": "vacuum",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "She backs up, plan moving by itself"
+   }
+  },
+  {
+   "id": "l11",
+   "pengucap": "arsy",
+   "teks": "Hey! This is not a taxi!",
+   "informasiBaru": "Arsy balances on top of the moving vacuum, glasses raised",
+   "shot": "s110",
+   "tampak": "Arsy balances on top of the moving vacuum, glasses raised",
+   "motion": "vacuum.naik",
+   "benda": "vacuum",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Indignant protest while riding"
+   }
+  },
+  {
+   "id": "l12",
+   "pengucap": "narrator",
+   "teks": "It was, however, going to the kitchen.",
+   "informasiBaru": "Vacuum carries her across the room toward the glowing kitchen door, cat watching",
+   "shot": "s120",
+   "tampak": "Vacuum carries her across the room toward the glowing kitchen door, cat watching",
+   "motion": "tumpangan.pintu",
+   "benda": "vacuum",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Surprise turning to pride as it heads the right way"
+   }
+  },
+  {
+   "id": "l13",
+   "pengucap": "arsy",
+   "teks": "No, no, no, not the soup!",
+   "informasiBaru": "Glasses slip above the steaming soup pot and her other hand catches them",
+   "shot": "s130",
+   "tampak": "Glasses slip above the steaming soup pot and her other hand catches them",
+   "motion": "sup.tangkap",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Panic, then relief at the catch"
+   }
+  },
+  {
+   "id": "l14",
+   "pengucap": "narrator",
+   "teks": "One lens fogged. The tea was still warm.",
+   "informasiBaru": "Close glasses with one fogged lens",
+   "shot": "s140",
+   "tampak": "Close glasses with one fogged lens; tea cup steams beside Grandma",
+   "motion": "embun.angkat",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "She checks the fogged lens, then the warm tea"
+   }
+  },
+  {
+   "id": "l15",
+   "pengucap": "grandma",
+   "teks": "Mission complete, Agent Arsy.",
+   "informasiBaru": "Grandma wears the fogged glasses and smiles at Arsy",
+   "shot": "s160",
+   "tampak": "Grandma wears the fogged glasses and smiles at Arsy",
+   "motion": "pakai.senyum",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-nenek",
+    "apa": "Ceremonial kindness behind one fogged lens"
+   }
+  },
+  {
+   "id": "l16",
+   "pengucap": "arsy",
+   "teks": "Thank you, Grandma.",
+   "informasiBaru": "Arsy salutes while Grandma lifts her warm tea",
+   "shot": "s170",
+   "tampak": "Arsy salutes while Grandma lifts her warm tea",
+   "motion": "hormat.hormat",
+   "benda": "cangkir",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Small sincere salute, eyes on Grandma"
+   }
+  },
+  {
+   "id": "l17",
+   "pengucap": "narrator",
+   "teks": "The agent departed exactly as planned.",
+   "informasiBaru": "Vacuum bumps Arsy and carries her backwards past the tea table",
+   "shot": "s180",
+   "tampak": "Vacuum bumps Arsy and carries her backwards past the tea table",
+   "motion": "pergi.senggol",
+   "benda": "vacuum",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Startled, then instantly composed"
+   }
+  },
+  {
+   "id": "l18",
+   "pengucap": "arsy",
+   "teks": "Totally planned!",
+   "informasiBaru": "Arsy waves from the departing vacuum, Grandma waves back",
+   "shot": "s190",
+   "tampak": "Arsy waves from the departing vacuum, Grandma waves back",
+   "motion": "pergi.lambai",
+   "benda": "vacuum",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Proud denial: totally planned"
+   }
+  }
+ ],
+ "shotTanpaUcapan": [
+  {
+   "shot": "s150",
+   "tampak": "Arsy walks to the tea table and passes the fogged glasses hand to hand to Grandma",
+   "motion": "serah.oper",
+   "benda": "kacamata",
+   "reaksi": {
+    "siapa": "kuas-nenek",
+    "apa": "receives her glasses with both attention and a smile"
+   }
+  }
+ ],
+ "pakaiUlang": []
+}

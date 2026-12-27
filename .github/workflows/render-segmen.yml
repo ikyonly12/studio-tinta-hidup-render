@@ -1,0 +1,100 @@
+# Render efisien Arsy: 40 shard rentang frame seimbang, tiap shard encode
+# SATU segmen klip CRF12 di dalam shard (PNG tidak keluar shard), artefak
+# tar + sha256. Assembly concat -c copy + mux audio/subtitle lokal.
+name: render-segmen
+run-name: ${{ inputs.episode }} · 40 shard segmen CRF${{ inputs.crf }}
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: Folder di episodes/, required: true, type: string }
+      shards: { description: Jumlah shard, default: '40', type: string }
+      crf: { description: CRF segmen, default: '12', type: string }
+      only_shards: { description: 'Resume: daftar indeks shard koma, kosong = semua', default: '', type: string }
+permissions: { contents: read }
+concurrency: { group: 'render-segmen-${{ inputs.episode }}', cancel-in-progress: false }
+env: { GL: swangle, EPISODE: '${{ inputs.episode }}', CRF: '${{ inputs.crf }}', MUSE_TANPA_STOP_PERSETUJUAN: '1' }
+jobs:
+  siap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      fingerprint: ${{ steps.p.outputs.fingerprint }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: python -m pip install --quiet pillow numpy scipy soundfile
+      - name: Pratinjau semua shot di runner (bukan lokal)
+        run: |
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          echo "CHROME_PATH=$CHROME_PATH"
+          node tools/direct.mjs --episode "$EPISODE"
+          node tools/pratinjau.mjs --episode "$EPISODE" --semua 1
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: pratinjau, path: out/, retention-days: 7, if-no-files-found: ignore }
+      - name: Gerbang siap (pratinjau lulus)
+        run: node tools/siap.mjs --episode "$EPISODE"
+      - id: p
+        env: { SHARDS: '${{ inputs.shards }}', ONLY: '${{ inputs.only_shards }}' }
+        run: |
+          python3 tools-render/chunk_manifest.py "episodes/$EPISODE/manifest.json" --shards "$SHARDS" --crf "$CRF" --out plan.json
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          plan = json.load(open("plan.json"))
+          only = {int(x) for x in os.environ["ONLY"].split(",") if x.strip()}
+          shards = [s for s in plan["shards"] if not only or s["index"] in only]
+          print("matrix=" + json.dumps({"include": shards}))
+          print("fingerprint=" + plan["planFingerprint"])
+          PY
+          cat plan.json
+      - uses: actions/upload-artifact@v7
+        with: { name: 'plan-${{ steps.p.outputs.fingerprint }}', path: plan.json, retention-days: 7 }
+      - run: node tools/still.mjs --bundle-saja 1 && mv cache/bundle-* cache/bundle
+      - uses: actions/upload-artifact@v7
+        with: { name: bundle, path: cache/bundle, retention-days: 3 }
+  render:
+    needs: siap
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      max-parallel: 40
+      matrix: ${{ fromJson(needs.siap.outputs.matrix) }}
+    env:
+      START: '${{ matrix.start }}'
+      END: '${{ matrix.end }}'
+      FRAMES: '${{ matrix.frames }}'
+      INDEX: '${{ matrix.index }}'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --no-audit --no-fund
+      - uses: actions/download-artifact@v8
+        with: { name: bundle, path: cache/bundle }
+      - uses: actions/download-artifact@v8
+        with: { name: 'plan-${{ needs.siap.outputs.fingerprint }}', path: . }
+      - name: Render rentang + encode segmen (PNG hanya di shard ini)
+        run: |
+          mkdir -p seg
+          SEG=$(printf 'seg/seg-%03d.mp4' "$INDEX")
+          node tools/clip.mjs --bundle cache/bundle --timeline "episodes/$EPISODE/timeline.json" \
+            --mutu final --start "$START" --end "$END" --out frames \
+            --segmen "$SEG" --crf "$CRF" --hapus-png 1
+          got=$(ffprobe -v error -count_frames -select_streams v:0 \
+            -show_entries stream=nb_read_frames -of csv=p=0 "$SEG")
+          test "$got" = "$FRAMES"
+          python3 tools-render/verify_resume.py plan.json --dir seg --write-checksums
+          tar -cf "$(printf 'seg-%03d.tar' "$INDEX")" -C seg .
+      - uses: actions/upload-artifact@v7
+        with:
+          name: 'seg-${{ needs.siap.outputs.fingerprint }}-${{ matrix.index }}'
+          path: 'seg-*.tar'
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0

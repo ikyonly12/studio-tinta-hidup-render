@@ -1,0 +1,8 @@
+// Matriks naskah dan gambar. Kalimat tanpa bukti gambar, adegan acuan, atau tahap yang belum disetujui menahan pekerjaan.
+// node tools/periksa_pembedahan.mjs --episode x [--tahap rencana|still|animatic|final]
+import fs from 'node:fs'; import { arg, slug } from './_umum.mjs'; import { bacaJson } from '../engine/director/baca.js'; import { muatRegistry } from '../engine/director/registry.js'; import { periksaPembedahan, daftarPembanding, TAHAP } from '../engine/director/pembedahan.js';
+const id = slug(arg('episode'), 'episode'), tahap = arg('tahap', 'rencana'), p = `episodes/${id}/pembedahan.json`; if (!TAHAP[tahap]) { console.error(`--tahap harus salah satu: ${Object.keys(TAHAP).join(', ')}`); process.exit(2); }
+const ep = bacaJson(`episodes/${id}/episode.json`), B = fs.existsSync(p) ? bacaJson(p) : null, G = periksaPembedahan(ep, B, await muatRegistry(), { tahap, pembanding: daftarPembanding() });
+for (const l of ep.lines ?? []) { const x = B?.baris?.find((y) => y.id === l.id); console.log(`${l.id} "${l.text}"\n   ${x ? `${x.shot} · ${x.motion} · ${x.benda} · ${x.reaksi?.tidakAda ? 'tanpa reaksi' : `${x.reaksi?.siapa}: ${x.reaksi?.apa}`}\n   ${x.tampak}` : 'BELUM ADA BUKTI GAMBAR'}`); }
+for (const x of B?.shotTanpaUcapan ?? []) console.log(`${x.shot} (tanpa ucapan) ${x.kejadian ?? ''}\n   ${x.motion} · ${x.benda} · ${x.reaksi?.tidakAda ? 'tanpa reaksi' : `${x.reaksi?.siapa}: ${x.reaksi?.apa}`}\n   ${x.tampak}`);
+if (G.length) { console.error(`\nDITAHAN (${tahap}), ${G.length} masalah:\n${G.map((g) => `[${g.kode}] ${g.jalur}: ${g.pesan}`).join('\n')}`); process.exit(1); } console.log(`\nLULUS (${tahap}): ${(ep.lines ?? []).length} kalimat dan ${ep.shots.length} shot punya bukti gambar.`);

@@ -1,0 +1,156 @@
+{
+ "keterangan": "Kosakata skor. Dibaca engine/director/bunyi.js (aturan) dan engine/audio/skor.py (bunyi). geser = nada dasar terhadap key episode, setengah nada. akor = jalan akor dalam derajat tangga nada.",
+ "rasa": {
+  "hangat": {
+   "arti": "akrab dan tenang, dua orang yang saling percaya",
+   "geser": 0,
+   "modus": "mayor",
+   "tempo": 88,
+   "akor": [[0, 5, 3, 4], [0, 2, 3, 4], [0, 4, 5, 3]],
+   "iring": "alir",
+   "lagu": "felt_piano",
+   "alat": "harp",
+   "basah": 0.3
+  },
+  "riang": {
+   "arti": "semangat, berangkat, langkah ringan",
+   "geser": 0,
+   "modus": "mayor",
+   "tempo": 116,
+   "akor": [[0, 3, 0, 4], [0, 5, 1, 4], [0, 2, 3, 4]],
+   "iring": "jinjit",
+   "lagu": "marimba",
+   "alat": "pizzicato",
+   "basah": 0.16
+  },
+  "penasaran": {
+   "arti": "mencari tahu, mengendap, belum ada jawaban",
+   "geser": 2,
+   "modus": "dorian",
+   "tempo": 100,
+   "akor": [[0, 3, 0, 6], [0, 1, 3, 0]],
+   "iring": "renggang",
+   "lagu": "pizzicato",
+   "alat": "marimba",
+   "basah": 0.24
+  },
+  "jahil": {
+   "arti": "usil dan licik, biasanya milik lawan yang lucu",
+   "geser": -3,
+   "modus": "harmonik",
+   "tempo": 108,
+   "akor": [[0, 0, 3, 4], [0, 5, 3, 4]],
+   "iring": "jinjit",
+   "lagu": "pizzicato",
+   "alat": "pizzicato",
+   "basah": 0.18
+  },
+  "kejar": {
+   "arti": "kejar-kejaran, denyut cepat yang terus maju",
+   "geser": -3,
+   "modus": "minor",
+   "tempo": 152,
+   "akor": [[0, 0, 5, 6], [0, 3, 5, 4], [0, 2, 3, 4]],
+   "iring": "pacu",
+   "lagu": "marimba",
+   "alat": "pizzicato",
+   "basah": 0.14
+  },
+  "tegang": {
+   "arti": "taruhan naik, waktu sempit",
+   "geser": -3,
+   "modus": "minor",
+   "tempo": 112,
+   "akor": [[0, 5, 0, 4], [0, 1, 3, 4]],
+   "iring": "detak",
+   "lagu": "felt_piano",
+   "alat": "pizzicato",
+   "basah": 0.24
+  },
+  "cemas": {
+   "arti": "takut atau ragu, banyak ruang kosong",
+   "geser": -3,
+   "modus": "minor",
+   "tempo": 72,
+   "akor": [[0, 5, 3, 0], [0, 3, 5, 4]],
+   "iring": "renggang",
+   "lagu": "felt_piano",
+   "alat": "harp",
+   "basah": 0.4
+  },
+  "melayang": {
+   "arti": "waktu melambat, tidak ada ketukan",
+   "geser": 5,
+   "modus": "lidia",
+   "tempo": 66,
+   "akor": [[0, 1, 0, 1]],
+   "iring": "apung",
+   "lagu": "celesta",
+   "alat": "harp",
+   "basah": 0.5
+  },
+  "sepi": {
+   "arti": "hampir diam, menunggu",
+   "geser": -3,
+   "modus": "minor",
+   "tempo": 60,
+   "akor": [[0, 5, 0, 3]],
+   "iring": "diam",
+   "lagu": "felt_piano",
+   "alat": "felt_piano",
+   "basah": 0.5
+  },
+  "haru": {
+   "arti": "lembut dan dekat, biasanya tanpa kata",
+   "geser": 5,
+   "modus": "mayor",
+   "tempo": 68,
+   "akor": [[0, 4, 5, 3], [0, 2, 3, 4], [3, 4, 0, 5]],
+   "iring": "alun",
+   "lagu": "felt_piano",
+   "alat": "harp",
+   "basah": 0.42
+  },
+  "lega": {
+   "arti": "masalah selesai, akor pulang",
+   "geser": 0,
+   "modus": "mayor",
+   "tempo": 80,
+   "akor": [[0, 4, 5, 3], [3, 4, 0, 0], [0, 5, 3, 4]],
+   "iring": "alir",
+   "lagu": "felt_piano",
+   "alat": "harp",
+   "basah": 0.36
+  },
+  "kalah": {
+   "arti": "kalah yang lucu, pasrah dengan senyum",
+   "geser": 0,
+   "modus": "mayor",
+   "tempo": 84,
+   "akor": [[0, 3, 1, 4], [5, 3, 0, 4]],
+   "iring": "jinjit",
+   "lagu": "pizzicato",
+   "alat": "marimba",
+   "basah": 0.2
+  }
+ },
+ "kejadian": {
+  "hentak": "satu pukulan bersama tepat di kejadian: tabrakan, benda direbut",
+  "henti": "musik putus mendadak; sisakan suara dunia. lengthFrames = lama diam",
+  "naik": "desakan yang memuncak TEPAT di titik ini; lengthFrames = lama naiknya",
+  "turun": "nada merosot mulai dari titik ini: jatuh yang lucu",
+  "mekar": "akor terbuka lebar: cahaya menyala, rahasia terungkap",
+  "jenaka": "tiga nada penutup lelucon",
+  "gantung": "semua berhenti kecuali satu nada tinggi: waktu melambat. lengthFrames = lamanya",
+  "lega": "akor pulang yang dibiarkan berdering"
+ },
+ "tema": {
+  "buka": "separuh pertama tema, terbuka",
+  "tanya": "tema yang berakhir menggantung: belum selesai",
+  "jawab": "separuh penutup tema",
+  "utuh": "tema lengkap yang pulang. Simpan untuk penyelesaian",
+  "potong": "hanya kepala temanya, lalu berubah",
+  "tidak": "tanpa lagu, iringan saja"
+ },
+ "dasar": ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
+}

@@ -1,0 +1,19 @@
+// Gerak mulut dari take sampai ke adegan: tiap frame ucapan memakai nilai yang benar, juga sesudah cut, dan hanya untuk tokoh yang berbicara.
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import { muatRegistry } from '../../engine/director/registry.js'; import { kompilasi, SR } from '../../engine/director/sutradara.js'; import { bicara, ucapkan, dariMouth } from '../../engine/audio/mulut.mjs';
+const reg = await muatRegistry(), dasar = JSON.parse(fs.readFileSync(new URL('../fixtures/dialog.json', import.meta.url))), N = 60;
+function siap(mulut) { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'uc-')), n = N * 1600, b = Buffer.alloc(44 + n * 2); b.write('RIFF', 0); b.writeUInt32LE(36 + n * 2, 4); b.write('WAVEfmt ', 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write('data', 36); b.writeUInt32LE(n * 2, 40);
+  const s = path.join(d, 'audio/selected'); fs.mkdirSync(s, { recursive: true }); fs.writeFileSync(path.join(s, 'l01.wav'), b); fs.writeFileSync(path.join(s, 'l01.json'), JSON.stringify({ mulut })); return d; }
+const jejak = { fps: 30, frames: N, kunci: ['up', 'dn'], nilai: Array.from({ length: N }, (_, i) => [i, -i]), mutu: 'fonem' };
+const melintas = () => { const e = structuredClone(dasar); e.shots[0].endAt = { at: 'l01.end', offsetFrames: -10 }; e.shots[0].allowCut = true; e.shots[1].leadFrames = 20; e.shots[1].tailFrames = 31; return e; };
+test('mulut mengikuti ucapan frame demi frame, juga sesudah cut', () => {
+  const T = kompilasi(melintas(), reg, { folder: siap(jejak) }), l = T.lines[0], rig = dasar.cast.find((c) => c.id === l.speaker).rig; assert.equal(l.out - l.in, N); assert.equal(T.shots[0].out, l.out - 10); let n = 0;
+  for (const S of T.shots) for (let g = S.in; g < S.out; g++) { const t = (g - S.in + S.frameLokal) / T.fps, m = bicara(S.timpa.ucapan, rig, t); if (g >= l.in && g < l.out) { assert.deepEqual(m, { k: 1, m: { up: g - l.in, dn: 0 - (g - l.in) } }, `frame ${g}`); n++; } else if (g < l.in - 4 || g > l.out + 3) assert.equal(m, null, `frame ${g}`); else assert.ok(!m || m.k < 1, `frame ${g}`); assert.equal(bicara(S.timpa.ucapan, 'tokoh-lain', t), null); }
+  assert.equal(n, N); });
+test('ucapan di shot lain tidak ikut, dan data yang janggal dilaporkan', () => {
+  const T = kompilasi(structuredClone(dasar), reg, { folder: siap(jejak) }); assert.equal(T.shots[2].timpa.ucapan, undefined);
+  const P = kompilasi(structuredClone(dasar), reg, { folder: siap({ ...jejak, frames: 20, mutu: 'perkiraan-energi' }) }).peringatan.join('\n'); assert.match(P, /tidak sama dengan suaranya/); assert.match(P, /perkiraan/); });
+test('mulut melebur, tidak melompat, di awal dan akhir ucapan', () => {
+  const U = [{ rig: 'keeper', mulai: 10, fpsAdegan: 30, fps: 30, frames: 5, kunci: ['up', 'dn'], nilai: Array(5).fill([0.0025, 0.0025]) }], up = (f) => ucapkan(undefined, 1, bicara(U, 'keeper', f / 30))?.up ?? dariMouth(1).up, L = Array.from({ length: 30 }, (_, f) => up(f));
+  assert.equal(L[0], dariMouth(1).up); assert.equal(L[29], dariMouth(1).up); for (let f = 10; f < 15; f++) assert.ok(Math.abs(L[f] - 0.0025) < 1e-9); for (let f = 1; f < 30; f++) assert.ok(Math.abs(L[f] - L[f - 1]) < 0.5 * (L[0] - 0.0025), `lompat di ${f}`); const e = { w: 1 }; assert.equal(ucapkan(e, 0, null), e); });
+test('berteriak melebarkan mulut, tetapi bibir yang tertutup tetap tertutup', async () => { const { lantang } = await import('../../engine/audio/mulut.mjs'), u = (x) => ({ k: 1, m: { w: 0.03, up: x, dn: x } }); assert.ok(lantang(u(0.02)).m.dn > 0.03); assert.equal(lantang(u(0.003)).m.dn, 0.003); assert.equal(lantang(null), null); });

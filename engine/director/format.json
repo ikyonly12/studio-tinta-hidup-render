@@ -1,0 +1,80 @@
+{
+ "catatan": "Patokan awal dari pengamatan terbatas. Bukan bukti sebab-akibat.",
+ "format": {
+  "narator-tunggal": {
+   "bukti": "terukur",
+   "sumber": "pengamatan video pendek, contoh sedikit",
+   "suara": "Satu narator, paling banyak dua kutipan pendek tokoh",
+   "detik": [
+    58,
+    80
+   ],
+   "kataPerDetik": [
+    3.3,
+    3.9
+   ],
+   "kataAwalMaks": 18,
+   "penyela": false
+  },
+  "pencerita-penyela": {
+   "bukti": "terukur",
+   "sumber": "pengamatan video pendek, contoh sedikit",
+   "suara": "Pencerita dan pendengar sama-sama hadir di dalam cerita; pendengar menyela dengan pertanyaan penonton",
+   "detik": [
+    80,
+    170
+   ],
+   "kataPerDetik": [
+    1.75,
+    2
+   ],
+   "kataAwalMaks": 8,
+   "penyela": true
+  },
+  "penjelasan-singkat": {
+   "bukti": "terukur",
+   "sumber": "pengamatan video pendek, contoh sedikit",
+   "suara": "Satu narator, tanpa tokoh berbicara",
+   "detik": [
+    21,
+    60
+   ],
+   "kataPerDetik": [
+    2.5,
+    3.2
+   ],
+   "kataAwalMaks": 16,
+   "penyela": false
+  },
+  "dialog-saja": {
+   "bukti": "terukur",
+   "sumber": "pengamatan video pendek, contoh sedikit",
+   "suara": "Tokoh saja, satu lelucon, tanpa narator",
+   "detik": [
+    14,
+    20
+   ],
+   "kataPerDetik": [
+    1.1,
+    3
+   ],
+   "kataAwalMaks": 12,
+   "penyela": false
+  },
+  "narator-dan-tokoh": {
+   "bukti": "hipotesis",
+   "sumber": "pengamatan video pendek, contoh sedikit",
+   "suara": "Narator yang punya rahasia, dibantah tokoh yang terlihat",
+   "detik": [
+    45,
+    75
+   ],
+   "kataPerDetik": [
+    1.6,
+    3.6
+   ],
+   "kataAwalMaks": 12,
+   "penyela": true
+  }
+ }
+}

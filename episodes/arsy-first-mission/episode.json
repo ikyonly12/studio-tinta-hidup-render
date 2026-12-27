@@ -1,0 +1,1083 @@
+{
+ "episode": "arsy-first-mission",
+ "label": "ARSY: THE FIRST MISSION",
+ "style": "style-03",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 271227,
+ "samples": 12,
+ "captions": {
+  "mode": "phrase",
+  "y": 0.76
+ },
+ "cast": [
+  {
+   "id": "narrator",
+   "role": "narrator",
+   "voiceGender": "perempuan",
+   "language": "en"
+  },
+  {
+   "id": "arsy",
+   "rig": "kuas-arsy",
+   "engine": "muse-tts",
+   "preset": "boisterous-rosette",
+   "voiceGender": "perempuan",
+   "language": "en"
+  },
+  {
+   "id": "grandma",
+   "rig": "kuas-nenek",
+   "engine": "muse-tts",
+   "preset": "homespun-basket",
+   "voiceGender": "perempuan",
+   "language": "en"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "arsy",
+   "text": "Agent Arsy. First mission.",
+   "durationSec": 2.458,
+   "intent": "proud whisper, first mission declared"
+  },
+  {
+   "id": "l02",
+   "speaker": "narrator",
+   "text": "Grandma's glasses were in the living room. Grandma, and her tea, were in the kitchen.",
+   "durationSec": 5.32,
+   "intent": "warm, dry irony"
+  },
+  {
+   "id": "l03",
+   "speaker": "arsy",
+   "text": "Deliver them before the tea goes cold. Easy.",
+   "durationSec": 2.866,
+   "intent": "overconfident, easy"
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "text": "Then the hallway deployed... a laser.",
+   "durationSec": 3.04,
+   "intent": "deadpan escalation"
+  },
+  {
+   "id": "l05",
+   "speaker": "arsy",
+   "text": "Sunbeam. Classic.",
+   "durationSec": 1.866,
+   "intent": "smug recognition"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "The sofa had a guard.",
+   "durationSec": 1.68,
+   "intent": "deadpan warning"
+  },
+  {
+   "id": "l07",
+   "speaker": "arsy",
+   "text": "Nice kitty. Official business.",
+   "durationSec": 2.347,
+   "intent": "sweet-talking the guard"
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "text": "The guard disagreed.",
+   "durationSec": 1.76,
+   "intent": "dry verdict"
+  },
+  {
+   "id": "l09",
+   "speaker": "arsy",
+   "text": "Okay. Plan B!",
+   "durationSec": 1.977,
+   "intent": "instant new plan"
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "text": "Plan B woke the vacuum.",
+   "durationSec": 2.12,
+   "intent": "deadpan consequence"
+  },
+  {
+   "id": "l11",
+   "speaker": "arsy",
+   "text": "Hey! This is not a taxi!",
+   "durationSec": 2.347,
+   "intent": "indignant protest"
+  },
+  {
+   "id": "l12",
+   "speaker": "narrator",
+   "text": "It was, however, going to the kitchen.",
+   "durationSec": 2.64,
+   "intent": "dry rescue"
+  },
+  {
+   "id": "l13",
+   "speaker": "arsy",
+   "text": "No, no, no, not the soup!",
+   "durationSec": 2.162,
+   "intent": "panic, soup"
+  },
+  {
+   "id": "l14",
+   "speaker": "narrator",
+   "text": "One lens fogged. The tea was still warm.",
+   "durationSec": 3.36,
+   "intent": "warm relief"
+  },
+  {
+   "id": "l15",
+   "speaker": "grandma",
+   "text": "Mission complete, Agent Arsy.",
+   "durationSec": 3.097,
+   "intent": "kind, ceremonial"
+  },
+  {
+   "id": "l16",
+   "speaker": "arsy",
+   "text": "Thank you, Grandma.",
+   "durationSec": 1.667,
+   "intent": "small, sincere thanks"
+  },
+  {
+   "id": "l17",
+   "speaker": "narrator",
+   "text": "The agent departed exactly as planned.",
+   "durationSec": 2.96,
+   "intent": "dry irony"
+  },
+  {
+   "id": "l18",
+   "speaker": "arsy",
+   "text": "Totally planned!",
+   "durationSec": 1.162,
+   "intent": "proud denial"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "ambil-dekat",
+   "motion": [
+    "ambil"
+   ],
+   "intent": "Arsy snatches Grandma's glasses and declares her first mission",
+   "durationFrames": 90,
+   "leadFrames": 10,
+   "tailFrames": 14,
+   "assets": [
+    "kuas-arsy",
+    "kacamata"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "awal",
+    "action": "She grabs the glasses like a secret agent taking the prize",
+    "camera": {
+     "reason": "detail",
+     "on": "kacamata",
+     "why": "Close frame makes the coral glasses and her serious face the hook"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: agent declaring her first mission to camera",
+     "kacamata": "tanam: the coral glasses that must reach Grandma"
+    },
+    "set": "The living room side table is where the glasses were left behind"
+   },
+   "line": "l01",
+   "events": [
+    {
+     "at": "ambil.sambar",
+     "sound": "denting"
+    }
+   ]
+  },
+  {
+   "id": "s020",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "peta-luas",
+   "motion": [
+    "peta"
+   ],
+   "intent": "The whole living room: glasses here, glowing kitchen door far right, cat asleep on the sofa",
+   "durationFrames": 156,
+   "leadFrames": 6,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kacamata"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s010",
+    "action": "She holds the glasses up and reads the room like a mission map",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Wide layered room shows start, sofa obstacle and kitchen door in one geography"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: small agent measuring a big room",
+     "kacamata": "taruhan: glasses held up against the distant kitchen light"
+    }
+   },
+   "line": "l02",
+   "link": {
+    "kind": "cause",
+    "why": "Having the glasses forces her to cross the room to the kitchen"
+   }
+  },
+  {
+   "id": "s030",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "berangkat-sedang",
+   "motion": [
+    "berangkat"
+   ],
+   "intent": "Arsy tiptoes across the rug, certain this is easy",
+   "durationFrames": 96,
+   "leadFrames": 8,
+   "tailFrames": 10,
+   "assets": [
+    "kuas-arsy",
+    "kacamata"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s020",
+    "action": "She starts the crossing on tiptoe, chest out",
+    "camera": {
+     "reason": "ikuti",
+     "on": "kuas-arsy",
+     "why": "Tracking beside her keeps the rug crossing and sofa ahead readable",
+     "move": "Camera tracks beside her tiptoe crossing so the rug journey reads"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: tiptoeing with total confidence",
+     "kacamata": "taruhan: carried high so nothing can touch them"
+    }
+   },
+   "line": "l03",
+   "link": {
+    "kind": "cause",
+    "why": "The mission map sends her across the rug"
+   }
+  },
+  {
+   "id": "s040",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "laser-luas",
+   "motion": [
+    "laser"
+   ],
+   "intent": "A sunbeam stripes the floor like a laser and Arsy freezes",
+   "durationFrames": 92,
+   "leadFrames": 10,
+   "tailFrames": 8,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "laser"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s030",
+    "action": "She stops dead before the sunbeam crossing her path",
+    "camera": {
+     "reason": "ungkap",
+     "on": "laser",
+     "why": "Wide frame reveals the diagonal sunbeam and the striped floor grid"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: frozen mid-step before the beam",
+     "kacamata": "taruhan: clutched safe above the laser line",
+     "laser": "lawan: sunbeam treated as a security laser"
+    }
+   },
+   "line": "l04",
+   "link": {
+    "kind": "cause",
+    "why": "Her tiptoe route runs straight into the sunbeam"
+   },
+   "events": [
+    {
+     "at": "laser.beku",
+     "sound": "sinar-hangat"
+    }
+   ]
+  },
+  {
+   "id": "s050",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "laser-dekat",
+   "motion": [
+    "laser"
+   ],
+   "intent": "Arsy limbos under the sunbeam and emerges proud",
+   "durationFrames": 70,
+   "leadFrames": 2,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "laser"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s040",
+    "action": "She bends backwards under the beam without dropping the glasses",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Closer tracking shows the limbo bend and proud recovery on her face",
+     "move": "Camera slides with her limbo so the beam stays overhead"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: limboing under the laser, then smug",
+     "kacamata": "taruhan: raised clear of the beam the whole way",
+     "laser": "lawan: the beam she must pass under without touching"
+    }
+   },
+   "line": "l05",
+   "link": {
+    "kind": "action",
+    "why": "The same limbo continues in a closer frame"
+   },
+   "from": "continue"
+  },
+  {
+   "id": "s060",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "penjaga-sedang",
+   "motion": [
+    "penjaga"
+   ],
+   "intent": "The sofa cat wakes and watches Arsy pass",
+   "durationFrames": 60,
+   "leadFrames": 10,
+   "tailFrames": 8,
+   "assets": [
+    "kuas-arsy",
+    "kacamata"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s050",
+    "action": "She creeps past the sofa as the guard cat opens its eyes",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Medium frame holds sofa, guard cat and creeping Arsy in one triangle"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: creeping past the sofa",
+     "kacamata": "taruhan: held still so the guard stays calm"
+    }
+   },
+   "line": "l06",
+   "link": {
+    "kind": "cause",
+    "why": "Passing the laser brings her beside the guarded sofa"
+   },
+   "events": [
+    {
+     "at": "penjaga.bangun",
+     "sound": "kucing-meong"
+    }
+   ]
+  },
+  {
+   "id": "s070",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "penjaga-dekat",
+   "motion": [
+    "penjaga"
+   ],
+   "intent": "Arsy sweet-talks the guard cat with one calming hand",
+   "durationFrames": 72,
+   "leadFrames": 2,
+   "tailFrames": 10,
+   "assets": [
+    "kuas-arsy",
+    "kacamata"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s060",
+    "action": "She whispers official business while edging past",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Closer frame reads her pleading face and calming hand"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: negotiating with the guard",
+     "kacamata": "taruhan: the official business she is carrying"
+    }
+   },
+   "line": "l07",
+   "link": {
+    "kind": "action",
+    "why": "Her creep past the sofa continues closer"
+   },
+   "from": "continue"
+  },
+  {
+   "id": "s080",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "cakar-sedang",
+   "motion": [
+    "cakar"
+   ],
+   "intent": "The cat swipes, a cushion falls, Arsy dodges",
+   "durationFrames": 60,
+   "leadFrames": 8,
+   "tailFrames": 6,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "bantal",
+    "vacuum"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s070",
+    "action": "She leaps back as the guard attacks and knocks a cushion down",
+    "camera": {
+     "reason": "tekan",
+     "on": "kuas-arsy",
+     "why": "Medium frame keeps cat leap, falling cushion and dodge together"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: dodging the guard's swipe",
+     "kacamata": "taruhan: yanked high out of claw range",
+     "bantal": "petunjuk: cushion knocked down proves the attack",
+     "vacuum": "tanam: parked vacuum waiting as the next idea"
+    }
+   },
+   "line": "l08",
+   "link": {
+    "kind": "cause",
+    "why": "Her negotiation fails and the guard attacks"
+   },
+   "events": [
+    {
+     "at": "cakar.sapu",
+     "sound": "kucing-kaget"
+    },
+    {
+     "at": "cakar.bantal",
+     "sound": "gedebuk"
+    }
+   ]
+  },
+  {
+   "id": "s090",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "cakar-dekat",
+   "motion": [
+    "cakar"
+   ],
+   "intent": "Arsy points at the vacuum: Plan B",
+   "durationFrames": 66,
+   "leadFrames": 2,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "bantal",
+    "vacuum"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s080",
+    "action": "She instantly invents Plan B and points at the vacuum",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Closer frame catches the idea arriving on her face"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: declaring Plan B",
+     "kacamata": "taruhan: still safe in her raised hand",
+     "bantal": "petunjuk: fallen cushion proves the guard attacked",
+     "vacuum": "bayar: the parked vacuum she now chooses as Plan B"
+    }
+   },
+   "line": "l09",
+   "link": {
+    "kind": "action",
+    "why": "Her dodge lands her facing the vacuum"
+   },
+   "from": "continue"
+  },
+  {
+   "id": "s100",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "vacuum-sedang",
+   "motion": [
+    "vacuum"
+   ],
+   "intent": "The vacuum wakes and rolls toward Arsy",
+   "durationFrames": 68,
+   "leadFrames": 10,
+   "tailFrames": 6,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "vacuum"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s090",
+    "action": "She watches Plan B switch itself on and approach",
+    "camera": {
+     "reason": "ungkap",
+     "on": "vacuum",
+     "why": "Medium frame shows the vacuum waking with its eye light on"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: backing up as her plan moves by itself",
+     "kacamata": "taruhan: held high while she retreats",
+     "vacuum": "lawan: the plan that now drives itself"
+    }
+   },
+   "line": "l10",
+   "link": {
+    "kind": "cause",
+    "why": "Pointing at the vacuum wakes it up"
+   }
+  },
+  {
+   "id": "s110",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "vacuum-dekat",
+   "motion": [
+    "vacuum"
+   ],
+   "intent": "Arsy hops on top of the vacuum, protesting it is not a taxi",
+   "durationFrames": 76,
+   "leadFrames": 2,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "vacuum"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s100",
+    "action": "She jumps aboard and balances with the glasses raised",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Closer frame reads her protest while she rides"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: riding the vacuum against her will",
+     "kacamata": "taruhan: raised like a trophy above the ride",
+     "vacuum": "lawan: taxi she never ordered"
+    }
+   },
+   "line": "l11",
+   "link": {
+    "kind": "action",
+    "why": "The approaching vacuum carries into her hop aboard"
+   },
+   "events": [
+    {
+     "at": "vacuum.lompat",
+     "sound": "desir-lompat"
+    }
+   ],
+   "from": "continue"
+  },
+  {
+   "id": "s120",
+   "scene": "ruang-tamu-misi",
+   "set": "ruang-tamu-sore",
+   "camera": "tumpangan-luas",
+   "motion": [
+    "tumpangan"
+   ],
+   "intent": "The vacuum carries Arsy across the room toward the kitchen door",
+   "durationFrames": 102,
+   "leadFrames": 8,
+   "tailFrames": 14,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "vacuum"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s110",
+    "action": "She rides toward the glowing door while the cat watches",
+    "camera": {
+     "reason": "ikuti",
+     "on": "kuas-arsy",
+     "why": "Wide tracking re-reads the whole room as she crosses it",
+     "move": "Camera tracks the vacuum ride across the whole room"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: surfing the vacuum to the door",
+     "kacamata": "taruhan: still raised, almost delivered",
+     "vacuum": "petunjuk: heading exactly where she needs to go"
+    }
+   },
+   "line": "l12",
+   "link": {
+    "kind": "cause",
+    "why": "Riding the vacuum turns into transport to the kitchen"
+   }
+  },
+  {
+   "id": "s130",
+   "scene": "dapur-nenek-misi",
+   "set": "dapur-sore",
+   "camera": "sup-sedang",
+   "motion": [
+    "sup"
+   ],
+   "intent": "Into the kitchen: Arsy wobbles over the soup pot and the glasses slip",
+   "durationFrames": 90,
+   "leadFrames": 10,
+   "tailFrames": 14,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "vacuum",
+    "kuas-nenek"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s120",
+    "action": "She catches the falling glasses above the steaming soup",
+    "camera": {
+     "reason": "tekan",
+     "on": "kacamata",
+     "why": "Tracking past the soup pot keeps pot, glasses and catch in one line",
+     "move": "Camera tracks her wobble past the soup pot into the kitchen"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: catching the glasses mid-wobble",
+     "kacamata": "taruhan: falling toward the soup, then caught",
+     "vacuum": "petunjuk: the ride that brought her here",
+     "kuas-nenek": "petunjuk: Grandma waiting at the tea table"
+    },
+    "set": "The kitchen holds Grandma, her tea and the soup that threatens the glasses"
+   },
+   "line": "l13",
+   "link": {
+    "kind": "place",
+    "why": "The vacuum ride crosses from living room into the kitchen"
+   },
+   "events": [
+    {
+     "at": "sup.lepas",
+     "sound": "percik"
+    },
+    {
+     "at": "sup.tangkap",
+     "sound": "tangkap"
+    }
+   ],
+   "transition": {
+    "type": "kuas",
+    "direction": "kanan",
+    "frames": 12
+   }
+  },
+  {
+   "id": "s140",
+   "scene": "dapur-nenek-misi",
+   "set": "dapur-sore",
+   "camera": "embun-dekat",
+   "motion": [
+    "embun"
+   ],
+   "intent": "One lens fogged, tea still steaming beside Grandma",
+   "durationFrames": 108,
+   "leadFrames": 8,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "kuas-nenek",
+    "cangkir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s130",
+    "action": "She lifts the fogged glasses and checks the tea is still warm",
+    "camera": {
+     "reason": "detail",
+     "on": "kacamata",
+     "why": "Close frame proves the fogged lens and steaming tea together"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: presenting the survived glasses",
+     "kacamata": "bayar: one lens fogged from the soup steam",
+     "kuas-nenek": "petunjuk: Grandma waiting for her glasses",
+     "cangkir": "tanam: tea still steaming, the deadline she had to beat"
+    }
+   },
+   "line": "l14",
+   "link": {
+    "kind": "cause",
+    "why": "The soup catch fogs one lens but saves the delivery"
+   }
+  },
+  {
+   "id": "s150",
+   "scene": "dapur-nenek-misi",
+   "set": "dapur-sore",
+   "camera": "serah-sedang",
+   "motion": [
+    "serah"
+   ],
+   "intent": "Arsy hands the glasses to Grandma",
+   "durationFrames": 78,
+   "leadFrames": 6,
+   "tailFrames": 6,
+   "assets": [
+    "kuas-arsy",
+    "kacamata",
+    "kuas-nenek"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s140",
+    "action": "She walks to the table and passes the glasses hand to hand",
+    "camera": {
+     "reason": "detail",
+     "on": "kacamata",
+     "why": "Medium frame keeps both hands and the glasses in the exchange"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: delivering the glasses at last",
+     "kacamata": "bayar: changing hands to their owner",
+     "kuas-nenek": "pelaku: receiving her glasses"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "The fogged glasses are ready to hand over"
+   }
+  },
+  {
+   "id": "s160",
+   "scene": "dapur-nenek-misi",
+   "set": "dapur-sore",
+   "camera": "pakai-dekat",
+   "motion": [
+    "pakai"
+   ],
+   "intent": "Grandma wears the fogged glasses and declares the mission complete",
+   "durationFrames": 102,
+   "leadFrames": 10,
+   "tailFrames": 14,
+   "assets": [
+    "kuas-nenek",
+    "kacamata",
+    "kuas-arsy",
+    "cangkir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s150",
+    "action": "Grandma smiles through one fogged lens and honours the agent",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-nenek",
+     "why": "Close frame reads Grandma's smile behind the fogged lens"
+    },
+    "elements": {
+     "kuas-nenek": "pelaku: declaring the mission complete",
+     "kacamata": "bayar: worn again, one lens still fogged",
+     "kuas-arsy": "petunjuk: the agent receiving her honour",
+     "cangkir": "petunjuk: warm tea beside her"
+    }
+   },
+   "line": "l15",
+   "link": {
+    "kind": "cause",
+    "why": "Receiving the glasses lets Grandma wear and judge them"
+   }
+  },
+  {
+   "id": "s170",
+   "scene": "dapur-nenek-misi",
+   "set": "dapur-sore",
+   "camera": "hormat-sedang",
+   "motion": [
+    "hormat"
+   ],
+   "intent": "Arsy salutes while Grandma lifts her warm tea",
+   "durationFrames": 66,
+   "leadFrames": 8,
+   "tailFrames": 14,
+   "assets": [
+    "kuas-arsy",
+    "kuas-nenek",
+    "kacamata",
+    "cangkir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s160",
+    "action": "She salutes and thanks Grandma like a real agent",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-arsy",
+     "why": "Medium two-shot holds salute and raised tea together"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: saluting her commander",
+     "kuas-nenek": "pelaku: lifting the still-warm tea",
+     "kacamata": "bayar: back where they belong",
+     "cangkir": "bayar: warm tea raised in toast"
+    }
+   },
+   "line": "l16",
+   "link": {
+    "kind": "cause",
+    "why": "Grandma's verdict earns the salute"
+   }
+  },
+  {
+   "id": "s180",
+   "scene": "dapur-nenek-misi",
+   "set": "dapur-sore",
+   "camera": "pergi-sedang",
+   "motion": [
+    "pergi"
+   ],
+   "intent": "The vacuum bumps Arsy and carries her away backwards",
+   "durationFrames": 88,
+   "leadFrames": 10,
+   "tailFrames": 6,
+   "assets": [
+    "kuas-arsy",
+    "vacuum",
+    "kuas-nenek",
+    "kacamata"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s170",
+    "action": "She is collected by the vacuum exactly as planned, allegedly",
+    "camera": {
+     "reason": "ikuti",
+     "on": "kuas-arsy",
+     "why": "Tracking follows her backwards exit past the tea table",
+     "move": "Camera follows her backwards exit so the table and Grandma pass by"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: departing on the vacuum",
+     "vacuum": "lawan: collecting the agent without asking",
+     "kuas-nenek": "petunjuk: Grandma watching her go",
+     "kacamata": "bayar: safe on Grandma's face"
+    }
+   },
+   "line": "l17",
+   "link": {
+    "kind": "cause",
+    "why": "The salute leaves her standing in the vacuum's path"
+   },
+   "events": [
+    {
+     "at": "pergi.senggol",
+     "sound": "gedebuk"
+    }
+   ]
+  },
+  {
+   "id": "s190",
+   "scene": "dapur-nenek-misi",
+   "set": "dapur-sore",
+   "camera": "pergi-dekat",
+   "motion": [
+    "pergi"
+   ],
+   "intent": "Arsy waves from the vacuum: totally planned",
+   "durationFrames": 50,
+   "leadFrames": 2,
+   "tailFrames": 18,
+   "assets": [
+    "kuas-arsy",
+    "vacuum",
+    "kuas-nenek",
+    "kacamata"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s180",
+    "action": "She waves proudly while being carried out of the kitchen",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Closer frame lands the final proud denial on her face"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: waving like this was the plan",
+     "vacuum": "petunjuk: carrying her out of frame",
+     "kuas-nenek": "petunjuk: waving back from the table",
+     "kacamata": "bayar: mission object delivered and worn"
+    }
+   },
+   "line": "l18",
+   "link": {
+    "kind": "action",
+    "why": "Her backwards ride continues into the wave"
+   },
+   "from": "continue"
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "vacuum-dengung",
+   "gainDb": -8,
+   "fromShot": "s100",
+   "toShot": "s130"
+  },
+  {
+   "sound": "vacuum-dengung",
+   "gainDb": -8,
+   "fromShot": "s180",
+   "toShot": "s190"
+  }
+ ],
+ "score": {
+  "key": "D",
+  "gainDb": -3,
+  "sections": [
+   {
+    "from": "s010",
+    "mood": "riang",
+    "energy": [
+     0.35,
+     0.5
+    ],
+    "theme": "buka",
+    "why": "Arsy believes her first mission is completely under control"
+   },
+   {
+    "from": "s040",
+    "mood": "penasaran",
+    "energy": [
+     0.45,
+     0.55
+    ],
+    "theme": "tanya",
+    "why": "The sunbeam laser turns a hallway into a security system"
+   },
+   {
+    "from": "s060",
+    "mood": "jahil",
+    "energy": [
+     0.5,
+     0.6
+    ],
+    "theme": "tanya",
+    "why": "Negotiating with a cat guard is the joke and the obstacle"
+   },
+   {
+    "from": "s100",
+    "mood": "kejar",
+    "energy": [
+     0.6,
+     0.72
+    ],
+    "theme": "tanya",
+    "why": "The vacuum ride speeds the mission beyond her control"
+   },
+   {
+    "from": "s130",
+    "mood": "tegang",
+    "energy": [
+     0.55,
+     0.4
+    ],
+    "theme": "tidak",
+    "why": "Glasses over soup: music steps back for the catch"
+   },
+   {
+    "from": "s140",
+    "mood": "hangat",
+    "energy": [
+     0.35,
+     0.5
+    ],
+    "theme": "jawab",
+    "why": "Fogged lens and warm tea prove the mission mattered"
+   },
+   {
+    "from": "s170",
+    "mood": "lega",
+    "energy": [
+     0.45,
+     0.4
+    ],
+    "theme": "utuh",
+    "why": "Salute and tea toast close the mission warmly"
+   },
+   {
+    "from": "s180",
+    "mood": "jahil",
+    "energy": [
+     0.5,
+     0.62
+    ],
+    "theme": "potong",
+    "why": "The vacuum collects the agent for the final gag"
+   }
+  ],
+  "hits": [
+   {
+    "shot": "s080",
+    "at": "cakar.sapu",
+    "do": "henti",
+    "lengthFrames": 18,
+    "power": 0.8,
+    "why": "Music stops when the guard attacks"
+   },
+   {
+    "shot": "s130",
+    "at": "sup.tangkap",
+    "do": "lega",
+    "lengthFrames": 24,
+    "power": 0.7,
+    "why": "Relief lands on the catch above the soup"
+   }
+  ]
+ },
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ }
+}

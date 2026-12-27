@@ -1,0 +1,15 @@
+// Perkiraan biaya render di GitHub Actions dan jumlah shard. Tidak menjalankan apa pun.
+// node tools/biaya.mjs --total 90 --sampel 20 [--tunggu 10]   |   node tools/biaya.mjs --timeline episodes/x/timeline.json
+import fs from 'node:fs'; import { arg, slug } from './_umum.mjs'; import { batas, bobotEpisode, saring, daftarShot, mutu } from '../engine/render/bagi.js';
+// Detik. Terukur pada run 51013397619 (90 frame 720x1280, 20 sampel, 40 shard, malam, SwiftShader). "sampel" adalah rata-rata; p90 = 5,2 karena mesin runner berbeda-beda.
+// lanjut: biaya tetap frame ke-2 dan seterusnya dalam satu shard. Lama 9,5 (halaman dibangun ulang tiap frame). Kini satu halaman dipakai bersama; 1,8 adalah PERKIRAAN, belum diukur di Actions.
+export const K = { siapRunner: 16.8, pertama: 17.3, lanjut: 1.8, sampel: 3.71, sampelP90: 5.2, lain: 66 };
+export function biaya(B, n, k = K) { let menit = 0, detik = 0, lama = 0; for (let i = 0; i < n; i++) { const a = batas(i, n, B.length, B), b = batas(i + 1, n, B.length, B), s = B.slice(a, b).reduce((x, y) => x + y, 0), d = (c) => k.siapRunner + k.pertama + (b - a - 1) * k.lanjut + s * c; menit += Math.ceil(d(k.sampel) / 60); detik += d(k.sampel); lama = Math.max(lama, d(k.sampelP90)); } return { shard: n, menitTagihan: menit + 2, menitHitung: +(detik / 60).toFixed(1), tungguMenit: +((lama + k.lain) / 60).toFixed(1) }; }
+export function anjuran(B, tunggu = 10, maks = 40) { const s = []; for (let n = 1; n <= Math.min(maks, B.length, 256); n++) s.push(biaya(B, n)); const cepat = s.filter((x) => x.tungguMenit <= tunggu), C = cepat.length ? cepat : [s.reduce((a, b) => (b.tungguMenit < a.tungguMenit ? b : a))]; return C.reduce((a, b) => (b.menitTagihan < a.menitTagihan ? b : a)); }
+if (process.argv[1]?.replaceAll('\\', '/').endsWith('tools/biaya.mjs')) {
+  const E = process.env, ci = arg('ci'), ep = ci ? E.EPISODE : null; if (ep) slug(ep, 'episode'); if (ci) slug(E.ADEGAN || 'uji-mesin', 'adegan');
+  const tl = ep ? `episodes/${ep}/timeline.json` : arg('timeline'), T = tl ? mutu(saring(JSON.parse(fs.readFileSync(tl, 'utf8')), daftarShot((ci ? E.SHOT : arg('shot')) ?? '')), ci ? E.MUTU : arg('mutu')) : null, total = T ? T.totalFrames : +(ci ? E.TOTAL : arg('total', '90')), sampel = +(ci ? E.SAMPEL : arg('sampel', '20'));
+  if (!(Number.isInteger(total) && total > 0 && Number.isInteger(sampel) && sampel > 0)) throw new Error('total/sampel tidak sah'); const B = T ? bobotEpisode(T) : Array(total).fill(sampel), A = anjuran(B, +arg('tunggu', '10'));
+  if (ci) { const n = E.SHARD === 'auto' ? A.shard : +E.SHARD; if (!(Number.isInteger(n) && n > 0 && n <= 256)) throw new Error('shard/total tidak sah'); console.log('daftar=' + JSON.stringify([...Array(Math.min(n, total)).keys()])); console.log('total=' + total); }
+  else { console.table([1, 2, 4, 6, 8, 10, 12, 15, 18, 20, 24, 30, 40, 60, 90].filter((n) => n <= total).map((n) => biaya(B, n))); console.log(`${total} frame, ${B.reduce((a, b) => a + b, 0)} sampel. Anjuran untuk selesai dalam ${arg('tunggu', '10')} menit: ${A.shard} shard, sekitar ${A.menitTagihan} menit tagihan. Bawaan tetap 40.`); }
+}

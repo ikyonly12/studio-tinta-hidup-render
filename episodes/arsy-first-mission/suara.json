@@ -1,0 +1,146 @@
+{
+ "l01": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Agent Arsy. First mission.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l01-arsy.mp3",
+  "durationSec": 2.458
+ },
+ "l02": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "Grandma's glasses were in the living room. Grandma, and her tea, were in the kitchen.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l02-narrator.mp3",
+  "durationSec": 5.32
+ },
+ "l03": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Deliver them before the tea goes cold. Easy.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l03-arsy.mp3",
+  "durationSec": 2.866
+ },
+ "l04": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "Then the hallway deployed... a laser.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l04-narrator.mp3",
+  "durationSec": 3.04
+ },
+ "l05": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Sunbeam. Classic.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l05-arsy.mp3",
+  "durationSec": 1.866
+ },
+ "l06": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "The sofa had a guard.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l06-narrator.mp3",
+  "durationSec": 1.68
+ },
+ "l07": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Nice kitty. Official business.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l07-arsy.mp3",
+  "durationSec": 2.347
+ },
+ "l08": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "The guard disagreed.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l08-narrator.mp3",
+  "durationSec": 1.76
+ },
+ "l09": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Okay. Plan B!",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l09-arsy.mp3",
+  "durationSec": 1.977
+ },
+ "l10": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "Plan B woke the vacuum.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l10-narrator.mp3",
+  "durationSec": 2.12
+ },
+ "l11": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Hey! This is not a taxi!",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l11-arsy.mp3",
+  "durationSec": 2.347
+ },
+ "l12": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "It was, however, going to the kitchen.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l12-narrator.mp3",
+  "durationSec": 2.64
+ },
+ "l13": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "No, no, no, not the soup!",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l13-arsy.mp3",
+  "durationSec": 2.162
+ },
+ "l14": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "One lens fogged. The tea was still warm.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l14-narrator.mp3",
+  "durationSec": 3.36
+ },
+ "l15": {
+  "speaker": "grandma",
+  "speed": 92,
+  "text": "Mission complete, Agent Arsy.",
+  "voice": "avocado_v2:myrtle",
+  "file": "l15-grandma.mp3",
+  "durationSec": 3.097
+ },
+ "l16": {
+  "speaker": "arsy",
+  "speed": 104,
+  "text": "Thank you, Grandma.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l16-arsy.mp3",
+  "durationSec": 1.667
+ },
+ "l17": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "The agent departed exactly as planned.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l17-narrator.mp3",
+  "durationSec": 2.96
+ },
+ "l18": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Totally planned!",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l18-arsy.mp3",
+  "durationSec": 1.162
+ }
+}

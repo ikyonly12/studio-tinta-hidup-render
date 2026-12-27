@@ -1,0 +1,444 @@
+{
+ "id": "dapur-nenek-misi",
+ "keterangan": "Dapur nenek: Arsy tiba naik vacuum, kacamata hampir jatuh ke sup, diserahkan ke nenek, hormat, lalu vacuum membawanya pergi.",
+ "untuk": "arsy-first-mission",
+ "stage": "scenes/dapur-nenek-misi/stage.js",
+ "varian": "scenes/dapur-nenek-misi/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-nenek"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kacamata",
+  "vacuum",
+  "kuas-nenek",
+  "cangkir"
+ ],
+ "posisi": {
+  "kacamata": [
+   -1.5,
+   1.45,
+   0.7
+  ],
+  "vacuum": [
+   -1.55,
+   0.05,
+   0.35
+  ],
+  "cangkir": [
+   1.24,
+   0.81,
+   -0.3
+  ]
+ },
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-nenek": {
+   "sebutan": "Grandma",
+   "gender": "perempuan",
+   "umur": "tua"
+  }
+ },
+ "kamera": {
+  "sup-sedang": {
+   "pos": [
+    -0.35,
+    1.5,
+    3.55
+   ],
+   "target": [
+    -1.75,
+    0.95,
+    0.35
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0.8,
+    "ukuran": "sedang"
+   }
+  },
+  "sup-luas": {
+   "pos": [
+    0.4,
+    1.85,
+    5.8
+   ],
+   "target": [
+    -0.2,
+    1,
+    -0.6
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "embun-dekat": {
+   "pos": [
+    0.55,
+    1.42,
+    2.35
+   ],
+   "target": [
+    -0.3,
+    1.12,
+    0.45
+   ],
+   "fov": 33,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "embun-sedang": {
+   "pos": [
+    1.15,
+    1.55,
+    3.6
+   ],
+   "target": [
+    0.1,
+    1,
+    -0.2
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "serah-sedang": {
+   "pos": [
+    -0.15,
+    1.55,
+    3.8
+   ],
+   "target": [
+    0.95,
+    1.05,
+    -0.2
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "serah-dekat": {
+   "pos": [
+    -0.5,
+    1.35,
+    2.2
+   ],
+   "target": [
+    0.8,
+    1.05,
+    -0.3
+   ],
+   "fov": 33,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "pakai-dekat": {
+   "pos": [
+    0.62,
+    1.52,
+    2.35
+   ],
+   "target": [
+    1.5,
+    1.15,
+    -0.45
+   ],
+   "fov": 33,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "pakai-sedang": {
+   "pos": [
+    -0.25,
+    1.55,
+    3.4
+   ],
+   "target": [
+    0.85,
+    1.05,
+    -0.3
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "hormat-sedang": {
+   "pos": [
+    -0.55,
+    1.6,
+    3.55
+   ],
+   "target": [
+    0.9,
+    1.02,
+    -0.3
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "hormat-dekat": {
+   "pos": [
+    0.1,
+    1.42,
+    2.25
+   ],
+   "target": [
+    0.75,
+    1.1,
+    -0.25
+   ],
+   "fov": 33,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "pergi-sedang": {
+   "pos": [
+    1.5,
+    1.55,
+    3.7
+   ],
+   "target": [
+    0.75,
+    1,
+    0.15
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 1.297,
+    "ukuran": "sedang"
+   }
+  },
+  "pergi-dekat": {
+   "pos": [
+    1.35,
+    1.4,
+    2.6
+   ],
+   "target": [
+    0.1,
+    1.05,
+    0.35
+   ],
+   "fov": 33,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  }
+ },
+ "aksi": {
+  "sup": {
+   "rig": "kuas-arsy",
+   "benda": "kacamata",
+   "durasi": 3.75,
+   "titik": {
+    "oleng": 1,
+    "lepas": 1.55,
+    "tangkap": 2.15
+   }
+  },
+  "embun": {
+   "rig": "kuas-arsy",
+   "benda": "kacamata",
+   "durasi": 4.5,
+   "titik": {
+    "angkat": 1.2,
+    "teh": 2.6
+   }
+  },
+  "serah": {
+   "rig": "kuas-arsy",
+   "benda": "kacamata",
+   "durasi": 3.25,
+   "titik": {
+    "oper": 2,
+    "terima": 2.5
+   }
+  },
+  "pakai": {
+   "rig": "kuas-nenek",
+   "benda": "kacamata",
+   "durasi": 4.25,
+   "titik": {
+    "senyum": 1.4
+   }
+  },
+  "hormat": {
+   "rig": "kuas-arsy",
+   "benda": "cangkir",
+   "durasi": 2.75,
+   "titik": {
+    "hormat": 0.7,
+    "teguk": 1.8
+   }
+  },
+  "pergi": {
+   "rig": "kuas-arsy",
+   "benda": "vacuum",
+   "durasi": 5.75,
+   "titik": {
+    "senggol": 1.15,
+    "lambai": 3.85
+   }
+  }
+ },
+ "tampilan": {
+  "sup-sedang": {
+   "set": "dapur-sore",
+   "camera": "sup-sedang",
+   "aksi": "sup",
+   "aset": [
+    "kuas-arsy",
+    "kacamata",
+    "vacuum",
+    "kuas-nenek"
+   ]
+  },
+  "sup-luas": {
+   "set": "dapur-sore",
+   "camera": "sup-luas",
+   "aksi": "sup",
+   "aset": [
+    "kuas-arsy",
+    "kacamata",
+    "vacuum",
+    "kuas-nenek"
+   ]
+  },
+  "embun-dekat": {
+   "set": "dapur-sore",
+   "camera": "embun-dekat",
+   "aksi": "embun",
+   "aset": [
+    "kuas-arsy",
+    "kacamata",
+    "kuas-nenek",
+    "cangkir"
+   ]
+  },
+  "embun-sedang": {
+   "set": "dapur-sore",
+   "camera": "embun-sedang",
+   "aksi": "embun",
+   "aset": [
+    "kuas-arsy",
+    "kacamata",
+    "kuas-nenek",
+    "cangkir"
+   ]
+  },
+  "serah-sedang": {
+   "set": "dapur-sore",
+   "camera": "serah-sedang",
+   "aksi": "serah",
+   "aset": [
+    "kuas-arsy",
+    "kacamata",
+    "kuas-nenek"
+   ]
+  },
+  "serah-dekat": {
+   "set": "dapur-sore",
+   "camera": "serah-dekat",
+   "aksi": "serah",
+   "aset": [
+    "kuas-arsy",
+    "kacamata",
+    "kuas-nenek"
+   ]
+  },
+  "pakai-dekat": {
+   "set": "dapur-sore",
+   "camera": "pakai-dekat",
+   "aksi": "pakai",
+   "aset": [
+    "kuas-nenek",
+    "kacamata",
+    "kuas-arsy",
+    "cangkir"
+   ]
+  },
+  "pakai-sedang": {
+   "set": "dapur-sore",
+   "camera": "pakai-sedang",
+   "aksi": "pakai",
+   "aset": [
+    "kuas-nenek",
+    "kacamata",
+    "kuas-arsy",
+    "cangkir"
+   ]
+  },
+  "hormat-sedang": {
+   "set": "dapur-sore",
+   "camera": "hormat-sedang",
+   "aksi": "hormat",
+   "aset": [
+    "kuas-arsy",
+    "kuas-nenek",
+    "kacamata",
+    "cangkir"
+   ]
+  },
+  "hormat-dekat": {
+   "set": "dapur-sore",
+   "camera": "hormat-dekat",
+   "aksi": "hormat",
+   "aset": [
+    "kuas-arsy",
+    "kuas-nenek",
+    "kacamata",
+    "cangkir"
+   ]
+  },
+  "pergi-sedang": {
+   "set": "dapur-sore",
+   "camera": "pergi-sedang",
+   "aksi": "pergi",
+   "aset": [
+    "kuas-arsy",
+    "vacuum",
+    "kuas-nenek",
+    "kacamata"
+   ]
+  },
+  "pergi-dekat": {
+   "set": "dapur-sore",
+   "camera": "pergi-dekat",
+   "aksi": "pergi",
+   "aset": [
+    "kuas-arsy",
+    "vacuum",
+    "kuas-nenek",
+    "kacamata"
+   ]
+  }
+ }
+}
