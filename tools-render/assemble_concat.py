@@ -30,7 +30,7 @@ def commands(plan, directory, audio, subtitle, out):
             cmd += ["-map", "1:a:0", "-c:a", "aac", "-b:a", "192k", "-ar", "48000"]
         if subtitle:
             cmd += ["-map", f"{2 if audio else 1}:s:0", "-c:s", "mov_text"]
-        cmd += ["-c:v", "copy", "-movflags", "+faststart", out]  # tanpa -shortest: terbukti memotong video bila audio lebih pendek
+        cmd += ["-c:v", "copy", "-movflags", "+faststart", out]  # tanpa opsi potong-terpendek: terbukti memotong video bila audio lebih pendek
         cmds.append(cmd)
     return lst, "\n".join(lines) + "\n", cmds
 

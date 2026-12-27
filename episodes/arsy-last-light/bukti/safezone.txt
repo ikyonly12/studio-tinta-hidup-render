@@ -1,0 +1,5 @@
+GERBANG SAFE-ZONE + DUKUNGAN [arsy]: 0 TOLAK, 4 PERINGATAN, 1617 sampel frame @24fps, 26 permukaan terdaftar, 180 ms
+PERINGATAN [AR-032] shot s050 (1 frame): benda fokus "arsy" tidak ada posisi terparse; framing benda tidak diperiksa mesin.
+PERINGATAN [AR-032] shot s080 (1 frame): benda fokus "jubahSeprai" tidak ada posisi terparse; framing benda tidak diperiksa mesin.
+PERINGATAN [AR-032] shot s090 (1 frame): benda fokus "arsy" tidak ada posisi terparse; framing benda tidak diperiksa mesin.
+PERINGATAN [AR-032] shot s130 (1 frame): aksi "malam-pertama" tidak terparse di scenes/halaman-senja-misi/adegan.js; framing tidak diperiksa mesin.

@@ -1,0 +1,1419 @@
+{
+ "episode": "arsy-last-light",
+ "label": "ARSY AND THE LAST LIGHT",
+ "style": "style-03",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 271228,
+ "samples": 12,
+ "captions": {
+  "mode": "phrase",
+  "y": 0.76
+ },
+ "cast": [
+  {
+   "id": "narrator",
+   "role": "narrator",
+   "voiceGender": "perempuan",
+   "language": "en"
+  },
+  {
+   "id": "arsy",
+   "rig": "kuas-arsy",
+   "engine": "muse-tts",
+   "preset": "boisterous-rosette",
+   "voiceGender": "perempuan",
+   "language": "en"
+  },
+  {
+   "id": "bimo",
+   "rig": "kuas-bimo",
+   "engine": "muse-tts",
+   "preset": "affable-sled",
+   "voiceGender": "laki-laki",
+   "language": "en"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "arsy",
+   "text": "One flame. Two lanterns. Easy.",
+   "durationSec": 2.68,
+   "intent": "overconfident, one flame is plenty"
+  },
+  {
+   "id": "l02",
+   "speaker": "arsy",
+   "text": "Mission: light Bimo's lantern. Alone.",
+   "durationSec": 3.014,
+   "intent": "declaring the mission, alone"
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "text": "The wind had other plans.",
+   "durationSec": 2.28,
+   "intent": "dry irony, the wind disagrees"
+  },
+  {
+   "id": "l04",
+   "speaker": "bimo",
+   "text": "Mine's still dark.",
+   "durationSec": 1.636,
+   "intent": "small, hopeful, still dark"
+  },
+  {
+   "id": "l05",
+   "speaker": "arsy",
+   "text": "Then we run.",
+   "durationSec": 1.643,
+   "intent": "instant plan, run"
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "text": "Running makes its own wind.",
+   "durationSec": 2.32,
+   "intent": "deadpan physics lesson"
+  },
+  {
+   "id": "l07",
+   "speaker": "arsy",
+   "text": "Fine. Backwards. Like a professional.",
+   "durationSec": 2.977,
+   "intent": "smug professional backwards walk"
+  },
+  {
+   "id": "l08",
+   "speaker": "bimo",
+   "text": "Sheet!",
+   "durationSec": 0.705,
+   "intent": "warning shout, too late"
+  },
+  {
+   "id": "l09",
+   "speaker": "arsy",
+   "text": "I meant to wear that.",
+   "durationSec": 1.903,
+   "intent": "proud denial, sheet as fashion"
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "text": "The cat had waited all day for that tassel.",
+   "durationSec": 3.04,
+   "intent": "deadpan cat patience"
+  },
+  {
+   "id": "l11",
+   "speaker": "arsy",
+   "text": "Hey! Not a toy!",
+   "durationSec": 1.8,
+   "intent": "indignant, not a toy"
+  },
+  {
+   "id": "l12",
+   "speaker": "bimo",
+   "text": "It's my first night here.",
+   "durationSec": 1.96,
+   "intent": "quiet truth, first night"
+  },
+  {
+   "id": "l13",
+   "speaker": "arsy",
+   "text": "Please stay.",
+   "durationSec": 1.474,
+   "intent": "whispered plea to the flame"
+  },
+  {
+   "id": "l14",
+   "speaker": "arsy",
+   "text": "Bimo... I can't do this alone.",
+   "durationSec": 2.551,
+   "intent": "the hard admission, alone fails"
+  },
+  {
+   "id": "l15",
+   "speaker": "bimo",
+   "text": "What do I do?",
+   "durationSec": 1.485,
+   "intent": "eager, ready to help"
+  },
+  {
+   "id": "l16",
+   "speaker": "arsy",
+   "text": "Stand there. Be a wall.",
+   "durationSec": 2.236,
+   "intent": "directing, be a wall"
+  },
+  {
+   "id": "l17",
+   "speaker": "bimo",
+   "text": "It caught!",
+   "durationSec": 1.014,
+   "intent": "delighted, it caught"
+  },
+  {
+   "id": "l18",
+   "speaker": "arsy",
+   "text": "One flame. Two lanterns. Easy.",
+   "durationSec": 2.744,
+   "intent": "warm, same words, new meaning"
+  },
+  {
+   "id": "l19",
+   "speaker": "arsy",
+   "text": "Tomorrow: the sleepy shoe, the missing salt, or the blanket thief? You pick.",
+   "durationSec": 5.162,
+   "intent": "to camera, pick tomorrow's mission"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "nyala-dekat",
+   "motion": [
+    "nyala"
+   ],
+   "intent": "Hook: Arsy holds the only lit lantern, flame leaning in the wind; Bimo beside her holds his dark lantern with both hands, moving boxes behind",
+   "durationFrames": 84,
+   "leadFrames": 6,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "awal",
+    "action": "She lifts her lit lantern like the answer is already obvious",
+    "camera": {
+     "reason": "detail",
+     "on": "lenteraApi",
+     "why": "Medium frame at child chest height holds lit flame, dark lantern, both faces and the boxes in the first three seconds"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: overconfident keeper of the only flame",
+     "kuas-bimo": "pelaku: new neighbour waiting with his dark lantern",
+     "lenteraApi": "taruhan: the one lit flame, already leaning in the wind",
+     "lenteraApiBimo": "tanam: identical lantern, completely dark, beside his moving boxes",
+     "sobekan": "petunjuk: blank torn scrap waiting on the bench for her mission",
+     "ikatKuncir": "petunjuk: neat ponytail tie before the wind ruins everything"
+    },
+    "set": "Dusk yard, wind rising: sheet on the line at frame edge, unlit lantern string and dark house behind"
+   },
+   "line": "l01",
+   "events": [
+    {
+     "at": "nyala.easy",
+     "sound": "lentera-klik"
+    },
+    {
+     "at": "shot.start",
+     "sound": "angin-hembus"
+    }
+   ]
+  },
+  {
+   "id": "s020",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "tulis-dekat",
+   "motion": [
+    "tulis"
+   ],
+   "intent": "Arsy fixes her ponytail, writes the mission on a torn paper scrap on the bench and pats it onto the fence",
+   "durationFrames": 96,
+   "leadFrames": 10,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s010",
+    "action": "She writes LIGHT BIMO'S LANTERN. ALONE. and pins it up like a contract",
+    "camera": {
+     "reason": "detail",
+     "on": "sobekan",
+     "why": "Close frame makes the written mission readable as she says it"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: writing her solo mission down",
+     "kuas-bimo": "petunjuk: waiting off to the side while she writes alone",
+     "lenteraApi": "taruhan: lit lantern waiting beside the bench",
+     "lenteraApiBimo": "taruhan: dark lantern still waiting for the promised light",
+     "sobekan": "tanam: torn paper that will be crossed out at the end",
+     "ikatKuncir": "petunjuk: ponytail she has just fixed before writing"
+    }
+   },
+   "line": "l02",
+   "link": {
+    "kind": "cause",
+    "why": "Declaring it easy makes her write the mission and the word ALONE"
+   },
+   "events": [
+    {
+     "at": "tulis.tulis",
+     "sound": "kertas-sobek"
+    },
+    {
+     "at": "tulis.tepuk",
+     "sound": "tangkap"
+    }
+   ]
+  },
+  {
+   "id": "s030",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "peta-luas",
+   "motion": [
+    "peta"
+   ],
+   "intent": "Whole yard: laundry sheet, fence with cat on the rail, porch with moving boxes, unlit lantern string, sky darkening",
+   "durationFrames": 96,
+   "leadFrames": 8,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s020",
+    "action": "She surveys the yard she must cross while everything leans one way in the wind",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Wide high frame reads the depth geography: laundry front-left, fence centre, porch and dark house behind"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: small keeper measuring a windy yard",
+     "kuas-bimo": "petunjuk: small figure by the dark house and moving boxes",
+     "lenteraApi": "taruhan: flame leaning the same way as sheet and leaves",
+     "lenteraApiBimo": "taruhan: unlit lantern dwarfed by the windy yard",
+     "sobekan": "petunjuk: mission paper pinned on the fence rail",
+     "ikatKuncir": "petunjuk: ponytail already leaning with the wind direction"
+    }
+   },
+   "line": "l03",
+   "link": {
+    "kind": "cause",
+    "why": "The written mission sends her across a yard the wind already owns"
+   },
+   "events": [
+    {
+     "at": "peta.angin",
+     "sound": "angin-hembus"
+    },
+    {
+     "at": "peta.angin",
+     "sound": "kain-kibas",
+     "offsetFrames": 18
+    }
+   ]
+  },
+  {
+   "id": "s040",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "gelap-dekat",
+   "motion": [
+    "gelap"
+   ],
+   "intent": "Bimo lifts his dark lantern; his house windows are dark behind him; Arsy steps in staring at her flame",
+   "durationFrames": 96,
+   "leadFrames": 10,
+   "tailFrames": 14,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s030",
+    "action": "Bimo shows the dark lantern and waits for Arsy's plan",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-bimo",
+     "why": "Close frame pairs the dark lantern with the dark house behind his shoulder"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: studying her flame for an answer",
+     "kuas-bimo": "pelaku: asking without begging, lantern raised",
+     "lenteraApi": "petunjuk: the only light either of them has",
+     "lenteraApiBimo": "taruhan: still dark, held with both hands",
+     "sobekan": "petunjuk: written promise waiting on the fence behind them",
+     "ikatKuncir": "petunjuk: tidy tie while she still feels in control"
+    }
+   },
+   "line": "l04",
+   "link": {
+    "kind": "cause",
+    "why": "The wind map leaves Bimo's lantern dark, so he shows her the problem"
+   }
+  },
+  {
+   "id": "s050",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "lari-sedang",
+   "motion": [
+    "lari"
+   ],
+   "intent": "Arsy runs toward the porch, lantern swinging, Bimo left behind",
+   "durationFrames": 84,
+   "leadFrames": 6,
+   "tailFrames": 10,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s040",
+    "action": "She solves it with speed and takes off",
+    "camera": {
+     "reason": "ikuti",
+     "on": "kuas-arsy",
+     "why": "Sideways tracking keeps the run, swinging lantern and abandoned Bimo readable",
+     "move": "Camera tracks sideways with her run so the lantern swing and Bimo left behind read"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: running the flame to safety, she thinks",
+     "kuas-bimo": "petunjuk: left behind, still holding his dark lantern",
+     "lenteraApi": "taruhan: swinging hard at the end of her arm",
+     "lenteraApiBimo": "taruhan: dark lantern abandoned with Bimo behind her",
+     "sobekan": "petunjuk: mission paper shrinking behind the running start",
+     "ikatKuncir": "petunjuk: ponytail streaming backward as she sprints"
+    }
+   },
+   "line": "l05",
+   "link": {
+    "kind": "cause",
+    "why": "His dark lantern triggers her fastest, worst idea"
+   },
+   "events": [
+    {
+     "at": "lari.run",
+     "sound": "tapak-batu"
+    }
+   ]
+  },
+  {
+   "id": "s060",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "lari-dekat",
+   "motion": [
+    "lari"
+   ],
+   "intent": "The flame lies flat backwards, nearly out; Arsy brakes hard and cups it",
+   "durationFrames": 84,
+   "leadFrames": 2,
+   "tailFrames": 14,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s050",
+    "action": "She skids to a stop and shields the flame she almost blew out herself",
+    "camera": {
+     "reason": "tekan",
+     "on": "lenteraApi",
+     "why": "Closer tracking shows the flame flattened against the run direction",
+     "move": "Camera keeps tracking as she brakes and cups the flame laid back by her own wind"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: braking and cupping the flame",
+     "kuas-bimo": "petunjuk: distant witness to the braking disaster ahead",
+     "lenteraApi": "taruhan: flame laid flat by her own running wind",
+     "lenteraApiBimo": "taruhan: dark lantern still far from the flame",
+     "sobekan": "petunjuk: fence paper marking where the run began",
+     "ikatKuncir": "petunjuk: hair tie shaken loose by the sudden stop"
+    }
+   },
+   "line": "l06",
+   "link": {
+    "kind": "action",
+    "why": "The same run continues closer as the flame gives up"
+   },
+   "events": [
+    {
+     "at": "lari.rem",
+     "sound": "tapak-batu"
+    },
+    {
+     "at": "lari.tangkup",
+     "sound": "kain-kibas"
+    }
+   ],
+   "from": "continue"
+  },
+  {
+   "id": "s070",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "mundur-sedang",
+   "motion": [
+    "mundur"
+   ],
+   "intent": "Arsy walks backwards slowly, body as a shield, flame small and upright; Bimo follows, unsure",
+   "durationFrames": 96,
+   "leadFrames": 8,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s060",
+    "action": "She becomes the windbreak and shuffles backwards like a professional",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Medium frame proves the method works: upright flame behind her body",
+     "move": "Camera drifts with her backwards shuffle so the upright flame stays framed behind her body"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: backwards-walking shield, very professional",
+     "kuas-bimo": "petunjuk: following at a distance, not invited to help",
+     "lenteraApi": "taruhan: small upright flame, protected for now",
+     "lenteraApiBimo": "taruhan: unlit lantern following behind the backwards shield",
+     "sobekan": "petunjuk: mission scrap watching the professional backwards walk",
+     "ikatKuncir": "petunjuk: ponytail bobbing with each careful backwards step"
+    }
+   },
+   "line": "l07",
+   "link": {
+    "kind": "cause",
+    "why": "Her own wind teaches her to walk backwards as the shield"
+   },
+   "events": [
+    {
+     "at": "mundur.mundur",
+     "sound": "tapak-batu"
+    }
+   ]
+  },
+  {
+   "id": "s080",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "seprai-sedang",
+   "motion": [
+    "seprai"
+   ],
+   "intent": "Arsy's back touches the laundry sheet; it wraps her shoulders and the lantern swings out",
+   "durationFrames": 84,
+   "leadFrames": 36,
+   "tailFrames": 16,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s070",
+    "action": "She backs straight into the sheet she never looked at",
+    "camera": {
+     "reason": "tekan",
+     "on": "jubahSeprai",
+     "why": "Medium frame catches the sheet swallowing her shoulders as Bimo shouts"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: backing blind into the laundry",
+     "kuas-bimo": "pelaku: shouting the warning one second late",
+     "lenteraApi": "taruhan: swung out, flame shrinking",
+     "lenteraApiBimo": "taruhan: dark lantern swinging near Bimo's warning shout",
+     "sobekan": "petunjuk: paper promise fluttering on the fence rail nearby",
+     "ikatKuncir": "petunjuk: ponytail about to be swallowed by laundry",
+     "jubahSeprai": "lawan: sheet wraps her shoulders and swings the lantern"
+    }
+   },
+   "line": "l08",
+   "link": {
+    "kind": "cause",
+    "why": "Walking backwards means never seeing the laundry line"
+   },
+   "events": [
+    {
+     "at": "seprai.sentuh",
+     "sound": "kain-kibas"
+    }
+   ]
+  },
+  {
+   "id": "s090",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "seprai-dekat",
+   "motion": [
+    "seprai"
+   ],
+   "intent": "Arsy emerges from the sheet wearing it like a cape, flame smaller, face proudly unbothered",
+   "durationFrames": 84,
+   "leadFrames": 2,
+   "tailFrames": 14,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s080",
+    "action": "She poses in her accidental cape and denies everything",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Closer frame lands the cape, the proud face and the smaller flame together"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: wearing the sheet on purpose, allegedly",
+     "kuas-bimo": "pelaku: staring at the accidental cape in disbelief",
+     "lenteraApi": "taruhan: flame smaller after the wrap",
+     "lenteraApiBimo": "taruhan: still-dark lantern waiting through her pose",
+     "sobekan": "petunjuk: mission paper witnessing the cape denial scene",
+     "ikatKuncir": "petunjuk: ponytail poking out above the sheet cape",
+     "jubahSeprai": "petunjuk: cape that proves the collision happened"
+    }
+   },
+   "line": "l09",
+   "link": {
+    "kind": "action",
+    "why": "Emerging from the sheet continues in a closer frame"
+   },
+   "from": "continue"
+  },
+  {
+   "id": "s100",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "kucing-sedang",
+   "motion": [
+    "kucing"
+   ],
+   "intent": "The cat sits on the fence rail, paws on the rail, eyes locked on the swinging lantern tassel",
+   "durationFrames": 96,
+   "leadFrames": 8,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s090",
+    "action": "The cat tracks the tassel, not the flame, tail still",
+    "camera": {
+     "reason": "ungkap",
+     "on": "lenteraApi",
+     "why": "Medium frame holds cat on rail, tassel swinging near it, Arsy below"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: unaware, still posing in her cape",
+     "kuas-bimo": "petunjuk: watching the cat watch the tassel",
+     "lenteraApi": "taruhan: tassel swinging into paw range",
+     "lenteraApiBimo": "taruhan: dark lantern ignored by the hunting cat",
+     "sobekan": "petunjuk: fence paper beside the cat's rail perch",
+     "ikatKuncir": "petunjuk: ponytail swaying under the cat's stare",
+     "jubahSeprai": "petunjuk: sheet cape making her pose impossible to miss"
+    }
+   },
+   "line": "l10",
+   "link": {
+    "kind": "cause",
+    "why": "The sheet collision set the tassel swinging in front of the cat"
+   },
+   "events": [
+    {
+     "at": "kucing.tatap",
+     "sound": "kucing-meong"
+    }
+   ]
+  },
+  {
+   "id": "s110",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "kucing-dekat",
+   "motion": [
+    "kucing"
+   ],
+   "intent": "The cat bats the tassel; the lantern spins; Arsy freezes cupping it; the cat leaps fence to bench",
+   "durationFrames": 72,
+   "leadFrames": 18,
+   "tailFrames": 10,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s100",
+    "action": "She freezes around the spinning lantern and protests",
+    "camera": {
+     "reason": "tekan",
+     "on": "lenteraApi",
+     "why": "Closer frame shows paw on tassel as the cause of the spin"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: frozen, cupping, protesting",
+     "kuas-bimo": "pelaku: flinching as the lantern starts spinning wildly",
+     "lenteraApi": "taruhan: spinning lantern, flame whipped around",
+     "lenteraApiBimo": "taruhan: unlit lantern steady beside the spinning one",
+     "sobekan": "petunjuk: mission scrap rattling on the fence rail",
+     "ikatKuncir": "petunjuk: hair tie bouncing while she freezes stiff",
+     "jubahSeprai": "petunjuk: cape settling after the cat's bat"
+    }
+   },
+   "line": "l11",
+   "link": {
+    "kind": "action",
+    "why": "The cat's stare continues into the bat and the spin"
+   },
+   "events": [
+    {
+     "at": "kucing.tepuk",
+     "sound": "kucing-kaget"
+    },
+    {
+     "at": "kucing.lompat",
+     "sound": "desir-lompat"
+    }
+   ],
+   "from": "continue"
+  },
+  {
+   "id": "s120",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "percik-dekat",
+   "motion": [
+    "percik"
+   ],
+   "intent": "Silence: the flame is a pulsing spark between the two lanterns; two faces lean close, music thins",
+   "durationFrames": 96,
+   "leadFrames": 0,
+   "tailFrames": 0,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s110",
+    "action": "Both children lean toward the last spark and nobody speaks",
+    "camera": {
+     "reason": "tekan",
+     "on": "lenteraApi",
+     "why": "Close still frame makes the tiny spark the whole stake"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: holding still, afraid to breathe on it",
+     "kuas-bimo": "pelaku: leaning in, holding his lantern steady",
+     "lenteraApi": "taruhan: one pulsing spark left of the flame",
+     "lenteraApiBimo": "taruhan: dark lantern waiting beside the spark",
+     "sobekan": "petunjuk: solo promise waiting silently on the fence",
+     "ikatKuncir": "petunjuk: loosening tie as her confidence drains away",
+     "jubahSeprai": "petunjuk: cape hanging still around the tiny spark"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Run, sheet and cat spent the flame down to a spark"
+   },
+   "events": [
+    {
+     "at": "percik.percik",
+     "sound": "angin-hembus"
+    }
+   ]
+  },
+  {
+   "id": "s130",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "malam-pertama-dekat",
+   "motion": [
+    "malam-pertama"
+   ],
+   "intent": "Bimo grips his dark lantern; moving boxes and his dark house behind his shoulder",
+   "durationFrames": 84,
+   "leadFrames": 12,
+   "tailFrames": 18,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s120",
+    "action": "Bimo tells the truth quietly while holding the dark lantern tight",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-bimo",
+     "why": "Close frame proves first night with boxes and dark windows behind him"
+    },
+    "elements": {
+     "kuas-arsy": "petunjuk: listening, spark cupped between them",
+     "kuas-bimo": "pelaku: admitting why the dark matters",
+     "lenteraApi": "taruhan: spark cupped beside his dark lantern tonight",
+     "lenteraApiBimo": "taruhan: dark lantern gripped with both hands",
+     "sobekan": "petunjuk: written promise now heavier than the paper",
+     "ikatKuncir": "petunjuk: her tie slipping while she listens quietly",
+     "jubahSeprai": "petunjuk: sheet cape drooping in the sad silence"
+    }
+   },
+   "line": "l12",
+   "link": {
+    "kind": "cause",
+    "why": "The dying spark forces out why tonight matters to Bimo"
+   }
+  },
+  {
+   "id": "s140",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "diam-dekat",
+   "motion": [
+    "diam"
+   ],
+   "intent": "Arsy cups the spark with both hands and whispers; her ponytail tie slides off onto the bench",
+   "durationFrames": 96,
+   "leadFrames": 14,
+   "tailFrames": 24,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s130",
+    "action": "She begs the spark to stay and does not cry",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Close still frame reads the whisper, cupped hands and falling hair tie"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: whispering to the spark, holding back tears",
+     "kuas-bimo": "petunjuk: waiting nearby without interrupting her whisper",
+     "lenteraApi": "taruhan: spark cupped in both hands",
+     "lenteraApiBimo": "taruhan: dark lantern hoping the spark survives",
+     "sobekan": "petunjuk: ALONE on the fence judging her whisper",
+     "ikatKuncir": "petunjuk: hair tie falling means she is truly sad",
+     "jubahSeprai": "petunjuk: cape wrapped close against the cold yard"
+    }
+   },
+   "line": "l13",
+   "link": {
+    "kind": "cause",
+    "why": "His first night makes losing the spark unbearable"
+   },
+   "events": [
+    {
+     "at": "diam.ikatJatuh",
+     "sound": "tangkap"
+    }
+   ]
+  },
+  {
+   "id": "s150",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "diam-luas",
+   "motion": [
+    "diam"
+   ],
+   "intent": "Silence: yard nearly dark, one spark; Bimo steps closer; Arsy turns to him",
+   "durationFrames": 96,
+   "leadFrames": 0,
+   "tailFrames": 0,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s140",
+    "action": "She stops trying alone and looks at Bimo; the decision is visible",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Wide still frame shows one spark in a dark yard and the turn toward help"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: turning from the spark to Bimo",
+     "kuas-bimo": "pelaku: stepping closer, ready",
+     "lenteraApi": "taruhan: the last spark in a nearly dark yard",
+     "lenteraApiBimo": "taruhan: unlit lantern in the nearly dark yard",
+     "sobekan": "petunjuk: mission paper barely visible on the fence",
+     "ikatKuncir": "petunjuk: fallen tie left behind on the bench",
+     "jubahSeprai": "petunjuk: cape silhouette around the last spark"
+    }
+   },
+   "link": {
+    "kind": "action",
+    "why": "The same stillness continues wider as she turns to Bimo"
+   },
+   "from": "continue"
+  },
+  {
+   "id": "s160",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "tolong-sedang",
+   "motion": [
+    "tolong"
+   ],
+   "intent": "Arsy faces Bimo, shoulders down, admits it; Bimo straightens, ready, steps into centre frame",
+   "durationFrames": 124,
+   "leadFrames": 8,
+   "tailFrames": 10,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s150",
+    "action": "She asks for help herself and Bimo answers at once",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Medium two-shot holds the admission and Bimo stepping in"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: admitting she cannot do it alone",
+     "kuas-bimo": "pelaku: stepping into centre frame, ready to help",
+     "lenteraApi": "taruhan: spark waiting between them",
+     "lenteraApiBimo": "petunjuk: dark lantern he still carries",
+     "sobekan": "petunjuk: solo contract waiting to be proven wrong",
+     "ikatKuncir": "petunjuk: bench tie marking how far she fell",
+     "jubahSeprai": "petunjuk: cape still on while she admits defeat"
+    }
+   },
+   "lines": [
+    "l14",
+    "l15"
+   ],
+   "gapFrames": 8,
+   "link": {
+    "kind": "cause",
+    "why": "Turning to Bimo becomes asking him out loud"
+   }
+  },
+  {
+   "id": "s170",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "tembok-sedang",
+   "motion": [
+    "tembok"
+   ],
+   "intent": "Bimo stands arms spread as a wall; Arsy behind him; they shuffle sideways together, flame upright and growing; cat follows on the bench",
+   "durationFrames": 96,
+   "leadFrames": 8,
+   "tailFrames": 18,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s160",
+    "action": "She directs Bimo into a wind wall and they move as one",
+    "camera": {
+     "reason": "ikuti",
+     "on": "lenteraApi",
+     "why": "Slow tracking shows the upright flame exactly behind Bimo's body: the calm pocket",
+     "move": "Camera tracks slowly beside the pair shuffling together behind Bimo the wall"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: directing and carrying the flame behind him",
+     "kuas-bimo": "pelaku: the wall, arms spread against the wind",
+     "lenteraApi": "taruhan: flame upright and growing in the calm pocket",
+     "lenteraApiBimo": "taruhan: dark lantern carried toward the calm pocket",
+     "sobekan": "petunjuk: fence paper fluttering outside Bimo's wind wall",
+     "ikatKuncir": "petunjuk: fallen tie waiting on the bench behind",
+     "jubahSeprai": "petunjuk: cape flapping beyond the sheltered flame"
+    }
+   },
+   "line": "l16",
+   "link": {
+    "kind": "cause",
+    "why": "Bimo's readiness lets Arsy aim him at the wind"
+   },
+   "events": [
+    {
+     "at": "tembok.tembok",
+     "sound": "tapak-batu"
+    },
+    {
+     "at": "tembok.tegak",
+     "sound": "kain-kibas"
+    }
+   ]
+  },
+  {
+   "id": "s180",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "sambung-dekat",
+   "motion": [
+    "sambung"
+   ],
+   "intent": "The two lanterns meet; a held silence; the flame catches across and Bimo's lantern lights",
+   "durationFrames": 101,
+   "leadFrames": 64,
+   "tailFrames": 12,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s170",
+    "action": "She brings the lanterns together and the light jumps",
+    "camera": {
+     "reason": "detail",
+     "on": "lenteraApiBimo",
+     "why": "Close still frame holds the silence before the catch so the transfer is seen, not announced"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: holding both flames steady together",
+     "kuas-bimo": "pelaku: watching his lantern light up",
+     "lenteraApi": "taruhan: flame reaching across to its twin",
+     "lenteraApiBimo": "bayar: dark lantern catching light at last",
+     "sobekan": "petunjuk: ALONE still written while the flame jumps",
+     "ikatKuncir": "petunjuk: bench tie forgotten in the catching moment",
+     "jubahSeprai": "petunjuk: cape framing the two lanterns meeting"
+    }
+   },
+   "line": "l17",
+   "link": {
+    "kind": "cause",
+    "why": "The calm pocket lets the flame grow tall enough to jump"
+   },
+   "events": [
+    {
+     "at": "sambung.sambung",
+     "sound": "api-nyala"
+    },
+    {
+     "at": "sambung.temu",
+     "sound": "lentera-klik"
+    }
+   ]
+  },
+  {
+   "id": "s190",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "gantung-luas",
+   "motion": [
+    "gantung"
+   ],
+   "intent": "Both lanterns hang; the lantern string lights one by one; sheet-cape flaps; the paper scrap is crossed out: WE CARRIED IT.",
+   "durationFrames": 96,
+   "leadFrames": 10,
+   "tailFrames": 18,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s180",
+    "action": "They hang the lanterns and Arsy corrects the mission paper",
+    "camera": {
+     "reason": "ungkap",
+     "on": "lenteraApiBimo",
+     "why": "Wide frame holds two lit lanterns, lighting string, cape and crossed-out paper in one payoff"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: looking up at what they carried together",
+     "kuas-bimo": "pelaku: face lit by his own lantern",
+     "lenteraApi": "taruhan: first flame, now shared on the string",
+     "lenteraApiBimo": "bayar: Bimo's lantern lit on his first night",
+     "sobekan": "bayar: ALONE crossed out, WE CARRIED IT. written",
+     "ikatKuncir": "petunjuk: fallen tie resting under the lit string",
+     "jubahSeprai": "petunjuk: cape flapping beneath the lighting lanterns"
+    }
+   },
+   "line": "l18",
+   "link": {
+    "kind": "cause",
+    "why": "The caught flame lights the string and rewrites the mission"
+   },
+   "events": [
+    {
+     "at": "gantung.taliNyala",
+     "sound": "lentera-klik"
+    },
+    {
+     "at": "gantung.coret",
+     "sound": "kertas-kibar"
+    }
+   ]
+  },
+  {
+   "id": "s200",
+   "scene": "halaman-senja-misi",
+   "set": "halaman-senja",
+   "camera": "pilih-sedang",
+   "motion": [
+    "pilih"
+   ],
+   "intent": "Three mission cards clipped to the lit string; Arsy glances to camera and invites the pick; Bimo beside her holds his lit lantern",
+   "durationFrames": 192,
+   "leadFrames": 12,
+   "tailFrames": 24,
+   "assets": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ],
+   "samples": 12,
+   "motivation": {
+    "because": "s190",
+    "action": "She presents tomorrow's three missions and asks the audience to pick",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Medium frame keeps cards readable in the upper third, faces centre, captions clear below"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: glancing to camera, offering the choice",
+     "kuas-bimo": "pelaku: beside her with his lit lantern, unaware of camera",
+     "lenteraApi": "taruhan: her lantern burning beside tomorrow's three cards",
+     "lenteraApiBimo": "bayar: first-night light still burning",
+     "sobekan": "petunjuk: corrected paper WE CARRIED IT on the fence",
+     "ikatKuncir": "petunjuk: bench tie left from the sad moment",
+     "jubahSeprai": "petunjuk: cape she still wears for the invitation"
+    }
+   },
+   "line": "l19",
+   "link": {
+    "kind": "cause",
+    "why": "Tonight's mission done, tomorrow's three cards go up"
+   },
+   "events": [
+    {
+     "at": "pilih.kartu1",
+     "sound": "kertas-kibar"
+    },
+    {
+     "at": "pilih.kartu2",
+     "sound": "kertas-kibar"
+    },
+    {
+     "at": "pilih.kartu3",
+     "sound": "kertas-kibar"
+    }
+   ]
+  }
+ ],
+ "ambience": [
+  {
+   "sound": "angin",
+   "gainDb": -2,
+   "fromShot": "s010",
+   "toShot": "s200"
+  },
+  {
+   "sound": "angin-ribut",
+   "gainDb": -10,
+   "fromShot": "s100",
+   "toShot": "s150"
+  }
+ ],
+ "score": {
+  "key": "D",
+  "gainDb": -3,
+  "sections": [
+   {
+    "from": "s010",
+    "mood": "riang",
+    "energy": [
+     0.35,
+     0.5
+    ],
+    "theme": "buka",
+    "why": "Arsy believes one flame and no help is a complete plan"
+   },
+   {
+    "from": "s030",
+    "mood": "penasaran",
+    "energy": [
+     0.45,
+     0.55
+    ],
+    "theme": "tanya",
+    "why": "The wind owns the yard and the map proves it"
+   },
+   {
+    "from": "s050",
+    "mood": "kejar",
+    "energy": [
+     0.6,
+     0.7
+    ],
+    "theme": "tanya",
+    "why": "Running at the problem makes her own wind"
+   },
+   {
+    "from": "s070",
+    "mood": "jahil",
+    "energy": [
+     0.5,
+     0.6
+    ],
+    "theme": "tanya",
+    "why": "Backwards professional, sheet cape, cat: failures get funnier"
+   },
+   {
+    "from": "s110",
+    "mood": "tegang",
+    "energy": [
+     0.55,
+     0.35
+    ],
+    "theme": "tidak",
+    "why": "The spinning lantern spends the flame down to a spark"
+   },
+   {
+    "from": "s120",
+    "mood": "sepi",
+    "energy": [
+     0.18,
+     0.12
+    ],
+    "theme": "tidak",
+    "why": "Sad section: narrator silent, music thins to almost nothing"
+   },
+   {
+    "from": "s160",
+    "mood": "cemas",
+    "energy": [
+     0.25,
+     0.4
+    ],
+    "theme": "tidak",
+    "why": "Asking for help is the hardest move she makes"
+   },
+   {
+    "from": "s170",
+    "mood": "hangat",
+    "energy": [
+     0.4,
+     0.55
+    ],
+    "theme": "tidak",
+    "why": "Two children shuffling together behind one upright flame"
+   },
+   {
+    "from": "s180",
+    "mood": "haru",
+    "energy": [
+     0.3,
+     0.6
+    ],
+    "theme": "jawab",
+    "why": "Held silence, then the flame catches across"
+   },
+   {
+    "from": "s190",
+    "mood": "lega",
+    "energy": [
+     0.5,
+     0.45
+    ],
+    "theme": "utuh",
+    "why": "String lighting one by one, paper corrected"
+   },
+   {
+    "from": "s200",
+    "mood": "jahil",
+    "energy": [
+     0.5,
+     0.62
+    ],
+    "theme": "potong",
+    "why": "Three tomorrow cards, audience picks"
+   }
+  ],
+  "hits": [
+   {
+    "shot": "s080",
+    "at": "seprai.sentuh",
+    "do": "henti",
+    "lengthFrames": 18,
+    "power": 0.8,
+    "why": "Music stops when the sheet swallows her"
+   },
+   {
+    "shot": "s120",
+    "at": "percik.percik",
+    "do": "henti",
+    "lengthFrames": 24,
+    "power": 0.7,
+    "why": "Near silence on the last spark"
+   },
+   {
+    "shot": "s180",
+    "at": "sambung.sambung",
+    "do": "lega",
+    "lengthFrames": 30,
+    "power": 1.0,
+    "why": "The one strongest hit: the flame catches across"
+   }
+  ]
+ },
+ "kartuMisi": {
+  "mulaiFrame": 1761,
+  "tali": {
+   "y": 210,
+   "lengkung": 46
+  },
+  "skala": 0.62,
+  "pilih": [
+   {
+    "cap": "CAN WAIT",
+    "judul": "THE SLEEPY SHOE",
+    "ikon": "tidur",
+    "tingkat": "wait",
+    "x": 130,
+    "skala": 0.62,
+    "t": 1.6
+   },
+   {
+    "cap": "SOON",
+    "judul": "NO SALT AT ALL",
+    "ikon": "sup",
+    "tingkat": "soon",
+    "x": 360,
+    "skala": 0.62,
+    "t": 3.4
+   },
+   {
+    "cap": "NOW!!!",
+    "judul": "THE BLANKET THIEF",
+    "ikon": "pencuri",
+    "tingkat": "now",
+    "x": 590,
+    "skala": 0.62,
+    "t": 5.2
+   }
+  ]
+ },
+ "mix": {
+  "lufs": -16,
+  "truePeakDb": -1
+ }
+}

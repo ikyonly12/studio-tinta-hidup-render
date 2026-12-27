@@ -1,0 +1,276 @@
+{
+ "pembuat": "pembuat-episode-arsy-last-light",
+ "catatan": "penilai menilai dari rencana still/pembedahan; pratinjau lokal dihentikan >3 menit tanpa lembar, lembar semua-shot di CI job siap; UM-043/UM-050 jujur belum lulus telinga Bimo",
+ "bukti": {
+  "UM-043": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "bukti/casting-bimo.md",
+    "suara.json"
+   ],
+   "sha256": {
+    "bukti/casting-bimo.md": "ab6284329bc0cf584659644d665a977669087f106a860cf605c1e683ea4fd6a5",
+    "suara.json": "cab853d20c3d0d414373ac0a122e4f7f4ded2ef0b33f08031e271d8ee1de925d"
+   },
+   "nilai": {
+    "sudahDidengar": false,
+    "keputusan": "Arsy Boisterous Rosette + narrator Aria terkunci user 2026-12-25; Bimo Affable Sled avocado_v2:qvd_01522 pilihan metadata, sampel siap, vonis telinga user belum tercatat",
+    "tanggalKeputusan": "2026-12-27"
+   }
+  },
+  "UM-045": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "suara.json",
+    "timeline.json"
+   ],
+   "sha256": {
+    "suara.json": "cab853d20c3d0d414373ac0a122e4f7f4ded2ef0b33f08031e271d8ee1de925d",
+    "timeline.json": "a568ab8d57b00198d47de072d6ac27cf9149102814100ddbf52440012fd37491"
+   },
+   "nilai": {
+    "jumlahBeat": 4,
+    "variasiSpeedPersen": 12,
+    "jedaReaksiDetik": 0.333
+   }
+  },
+  "UM-047": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "pembedahan.json",
+    "episode.json"
+   ],
+   "sha256": {
+    "pembedahan.json": "265832bea71d24523f8c2a124104b9a659cb0787563b25740979043acc0a4702",
+    "episode.json": "dc29899cbad4b884d6a460b39cd3df8b3c8574cc7327e2ca1bd4544a24e38483"
+   },
+   "nilai": {
+    "kemiripanContohPersen": 30,
+    "setBaru": true,
+    "blockingBaru": true,
+    "kameraBaru": true
+   }
+  },
+  "UM-049": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "pembedahan.json",
+    "penilai.json"
+   ],
+   "sha256": {
+    "pembedahan.json": "265832bea71d24523f8c2a124104b9a659cb0787563b25740979043acc0a4702",
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c"
+   },
+   "nilai": {
+    "cahaya": "senja ke malam 0,55-0,85, api lentera meter taruhan yang menyusut jadi percik lalu tegak",
+    "kamera": "dekat/sedang/luas berganti per beat, tracking lari-mundur-tembok, diam untuk percik",
+    "ritme": "gagal lucu cepat, dua shot bisu percik/diam, sambung api dengan diam sebelum bunyi",
+    "buktiVisual": "lentera gelap Bimo, seprai jadi jubah, kucing menepuk rumbai, tembok angin, dua lentera menyala",
+    "genreTerbacaSkor": 4
+   }
+  },
+  "UM-050": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "bukti/casting-bimo.md"
+   ],
+   "sha256": {
+    "bukti/casting-bimo.md": "ab6284329bc0cf584659644d665a977669087f106a860cf605c1e683ea4fd6a5"
+   },
+   "nilai": {
+    "umurTerdengarTahun": 12,
+    "editPitchDariDewasa": false,
+    "jumlahPendengar": 1
+   }
+  },
+  "UM-053": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json",
+    "bukti/kejelasan.txt"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c",
+    "bukti/kejelasan.txt": "8b342990b256568bcd1ba605391b5cb6a3eec34dae05d49d09df66c976eb2a35"
+   },
+   "nilai": {
+    "sebabTerlihatDiGambar": true,
+    "ceritaUlangSebabSkor": 4
+   }
+  },
+  "UM-054": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "naskah.txt"
+   ],
+   "sha256": {
+    "naskah.txt": "d1df81398e18c9898b932b2d5394c2c207a6249970524978539b377cd2ae01af"
+   },
+   "nilai": {
+    "nativeSkor": 4
+   }
+  },
+  "UM-061": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "episode.json"
+   ],
+   "sha256": {
+    "episode.json": "dc29899cbad4b884d6a460b39cd3df8b3c8574cc7327e2ca1bd4544a24e38483"
+   },
+   "nilai": {
+    "koordinatorTunggal": "koordinator produksi Arsy arsy-last-light (satu folder episode, satu scene halaman-senja-misi)",
+    "workerLainSentuhFolder": false
+   }
+  },
+  "UM-065": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c"
+   },
+   "nilai": {
+    "tidakUpload": true
+   }
+  },
+  "UM-066": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c"
+   },
+   "nilai": {
+    "tidakUpload": true
+   }
+  },
+  "UM-067": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c"
+   },
+   "nilai": {
+    "tidakUpload": true
+   }
+  },
+  "UM-068": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c"
+   },
+   "nilai": {
+    "tidakUpload": true
+   }
+  },
+  "UM-069": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c"
+   },
+   "nilai": {
+    "tidakUpload": true
+   }
+  },
+  "UM-077": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "bukti/safezone.txt"
+   ],
+   "sha256": {
+    "bukti/safezone.txt": "9669fa493c1e214a566e87394273fad4eac1e061a5ca2edde42beda9ce4e80fa"
+   },
+   "nilai": {
+    "tolakanSafezone": 0
+   }
+  },
+  "AR-002": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "bukti/safezone.txt",
+    "pembedahan.json"
+   ],
+   "sha256": {
+    "bukti/safezone.txt": "9669fa493c1e214a566e87394273fad4eac1e061a5ca2edde42beda9ce4e80fa",
+    "pembedahan.json": "265832bea71d24523f8c2a124104b9a659cb0787563b25740979043acc0a4702"
+   },
+   "nilai": {
+    "persenTerlihatMin": 70
+   }
+  },
+  "AR-011": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json",
+    "pembedahan.json"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c",
+    "pembedahan.json": "265832bea71d24523f8c2a124104b9a659cb0787563b25740979043acc0a4702"
+   },
+   "nilai": {
+    "hookSkor": 4,
+    "payoffSkor": 4
+   }
+  },
+  "AR-027": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json",
+    "bukti/kejelasan.txt"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c",
+    "bukti/kejelasan.txt": "8b342990b256568bcd1ba605391b5cb6a3eec34dae05d49d09df66c976eb2a35"
+   },
+   "nilai": {
+    "bisuCeritaUlangSkor": 5,
+    "moralDiucapkan": false
+   }
+  },
+  "AR-028": {
+   "penilai": "penilai-bisu-arsy-last-light (bukan pembuat scene/episode)",
+   "tanggal": "2026-12-27",
+   "berkas": [
+    "penilai.json",
+    "pembedahan.json"
+   ],
+   "sha256": {
+    "penilai.json": "498b98bb67e75c2b463a552f5564d537a590af5a76e6982940d48713cd4a7b2c",
+    "pembedahan.json": "265832bea71d24523f8c2a124104b9a659cb0787563b25740979043acc0a4702"
+   },
+   "nilai": {
+    "penandaOrientasiAda": true,
+    "orientasiSkor": 4
+   }
+  }
+ }
+}

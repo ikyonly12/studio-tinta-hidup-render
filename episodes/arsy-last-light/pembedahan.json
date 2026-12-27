@@ -1,0 +1,395 @@
+{
+ "episode": "arsy-last-light",
+ "premis": "On a windy dusk yard Arsy swears to light new neighbour Bimo's lantern alone with the only flame, and the wind, a laundry sheet and a cat nearly spend it before she asks for help.",
+ "sebabAkibat": "Running makes her own wind, walking backwards wraps her in the sheet, the swinging tassel draws the cat's bat, and the flame falls to a spark; because Bimo's first night matters, Arsy admits she cannot do it alone, aims him as a wind wall, and the sheltered flame grows and catches across.",
+ "imbalanVisual": "Two children in a dark yard under a lantern string lighting one by one, both lanterns lit, the sheet flapping like a cape on Arsy's back and the crossed-out mission paper on the fence.",
+ "persetujuan": {
+  "cerita": {
+   "tanggal": "2026-12-27",
+   "kutipan": "sekarang lu reproduksi video untuk gaya paper sama arsy"
+  },
+  "naskah": {
+   "tanggal": "2026-12-27",
+   "kutipan": "sekarang lu reproduksi video untuk gaya paper sama arsy + koreksi series: Arsy adalah series perjalanan dengan misi setiap hari dan ending menawarkan pilihan misi (CERITA.md); episode baru arsy-last-light mengikuti struktur itu, bukan recreate First Mission"
+  },
+  "still": null,
+  "animatic": null
+ },
+ "kebutuhanBaru": {
+  "tempat": [
+   "halaman senja berangin satu set: jemuran+seprai depan-kiri, pagar diagonal+bangku tengah, teras bertangga+kardus pindahan+dinding rumah berjendela gelap belakang, tali lentera padam melintang di atas, pohon+semak+pot kanan; malam naik 0,55 ke 0,85"
+  ],
+  "tokoh": [
+   "Arsy (anak, terkunci)",
+   "Bimo (anak tetangga baru, bocah warna ulang, rig kuas-bimo)",
+   "kucing bersyal mustar di rel pagar lalu bangku"
+  ],
+  "benda": [
+   "lenteraApi x2 satu pemilik S.gestur.bawa cara jinjing, api meter taruhan fungsi murni t, rumbai sasaran kucing",
+   "sobekan kertas misi LIGHT BIMO'S LANTERN. ALONE. dicoret WE CARRIED IT.",
+   "jubahSeprai dipakai mulai s090 sesudah potongan",
+   "ikatKuncir jatuh ke bangku s140",
+   "kardus pindahan",
+   "tali lentera menyala satu-satu"
+  ],
+  "gerak": [
+   "jinjing lentera api miring",
+   "betulkan kuncir + tulis sobekan",
+   "lari + rem + tangkup api",
+   "jalan mundur perisai badan",
+   "seprai membungkus bahu",
+   "kucing menepuk rumbai + lompat pagar ke bangku",
+   "tangkup percik dua tangan",
+   "tembok angin dua tangan menyebar + geser beriringan",
+   "pertemukan lentera, api menyambar",
+   "gantung lentera + coret sobekan",
+   "lirik kamera pilih misi"
+  ],
+  "kamera": [
+   "sedang diam hook setinggi dada anak",
+   "dekat tulis",
+   "luas diam tinggi peta halaman",
+   "tracking menyamping lari lalu dekat continue",
+   "sedang mundur/seprai/kucing lalu dekat continue",
+   "dekat diam percik/malam-pertama/diam",
+   "luas diam hampir gelap",
+   "sedang tolong",
+   "tracking pelan tembok",
+   "dekat diam sambung",
+   "luas diam gantung",
+   "sedang diam pilih"
+  ],
+  "kemampuanMesin": [
+   "scene halaman-senja-misi terintegrasi: aset episode dipetakan ke aset sah registry (lenteraApi/lenteraApiBimo/ikatKuncir/jubahSeprai), kardus/kucing/tali-lentera unsur set bukan aset, elemen motivasi menutup seluruh aset tampilan tiap lakon",
+   "kartuMisi format tools/kartu_episode.py (pilih tepat tiga kartu, mulaiFrame frame masuk s200, t titik kartu lakon pilih); overlay kartu sesudah render panggung sebelum mux, bunyi kertas-kibar di titik kartu yang sama; balas/sobekan/harga/catatan internal di catatanKartuMisi pembedahan ini",
+   "teks sobekan kertas lewat jalur overlay kartu/kertas, bukan teks bebas panggung",
+   "suara Bimo Affable Sled avocado_v2:qvd_01522 dipilih dari metadata katalog; contoh di your_files/voice-samples-2026-12-27/bimo/, telinga user final sebelum dikunci"
+  ]
+ },
+ "baris": [
+  {
+   "id": "l01",
+   "pengucap": "arsy",
+   "teks": "One flame. Two lanterns. Easy.",
+   "informasiBaru": "One lit lantern with leaning flame in Arsy's hand, Bimo centre-right holding the identical dark lantern with both hands, moving boxes behind",
+   "shot": "s010",
+   "tampak": "One lit lantern with leaning flame in Arsy's hand, Bimo centre-right holding the identical dark lantern with both hands, moving boxes behind",
+   "motion": "nyala.easy",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Chin high, certain one flame is plenty"
+   }
+  },
+  {
+   "id": "l02",
+   "pengucap": "arsy",
+   "teks": "Mission: light Bimo's lantern. Alone.",
+   "informasiBaru": "Torn paper on the bench reads LIGHT BIMO'S LANTERN. ALONE. with a small flame drawing, patted onto the fence",
+   "shot": "s020",
+   "tampak": "Torn paper on the bench reads LIGHT BIMO'S LANTERN. ALONE. with a small flame drawing, patted onto the fence",
+   "motion": "tulis.tepuk",
+   "benda": "sobekan",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "She fixes her ponytail and seals the solo contract"
+   }
+  },
+  {
+   "id": "l03",
+   "pengucap": "narrator",
+   "teks": "The wind had other plans.",
+   "informasiBaru": "Whole yard",
+   "shot": "s030",
+   "tampak": "Whole yard: sheet, leaves and flame all leaning one way, cat on fence rail, unlit string overhead, sky darkening",
+   "motion": "peta.angin",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "She reads the windy yard like a map she owns"
+   }
+  },
+  {
+   "id": "l04",
+   "pengucap": "bimo",
+   "teks": "Mine's still dark.",
+   "informasiBaru": "Bimo lifts his dark lantern, his house windows dark behind him, Arsy staring at her flame",
+   "shot": "s040",
+   "tampak": "Bimo lifts his dark lantern, his house windows dark behind him, Arsy staring at her flame",
+   "motion": "gelap.angkat",
+   "benda": "lenteraApiBimo",
+   "reaksi": {
+    "siapa": "kuas-bimo",
+    "apa": "Hopeful and patient, waiting for her plan"
+   }
+  },
+  {
+   "id": "l05",
+   "pengucap": "arsy",
+   "teks": "Then we run.",
+   "informasiBaru": "First running step toward the porch, lantern swinging, Bimo left behind",
+   "shot": "s050",
+   "tampak": "First running step toward the porch, lantern swinging, Bimo left behind",
+   "motion": "lari.run",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Instant certainty: speed will fix it"
+   }
+  },
+  {
+   "id": "l06",
+   "pengucap": "narrator",
+   "teks": "Running makes its own wind.",
+   "informasiBaru": "Flame laid flat backwards against the run direction",
+   "shot": "s060",
+   "tampak": "Flame laid flat backwards against the run direction; Arsy brakes and cups it",
+   "motion": "lari.rem",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Shock that her own wind nearly killed it"
+   }
+  },
+  {
+   "id": "l07",
+   "pengucap": "arsy",
+   "teks": "Fine. Backwards. Like a professional.",
+   "informasiBaru": "Arsy walks backwards, body shielding a small upright flame, Bimo following unsure",
+   "shot": "s070",
+   "tampak": "Arsy walks backwards, body shielding a small upright flame, Bimo following unsure",
+   "motion": "mundur.mundur",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Smug professional pride in the method"
+   }
+  },
+  {
+   "id": "l08",
+   "pengucap": "bimo",
+   "teks": "Sheet!",
+   "informasiBaru": "Laundry sheet wraps Arsy's shoulders the instant Bimo shouts, lantern swung out",
+   "shot": "s080",
+   "tampak": "Laundry sheet wraps Arsy's shoulders the instant Bimo shouts, lantern swung out",
+   "motion": "seprai.sentuh",
+   "benda": "jubahSeprai",
+   "reaksi": {
+    "siapa": "kuas-bimo",
+    "apa": "Bimo warns one second too late"
+   }
+  },
+  {
+   "id": "l09",
+   "pengucap": "arsy",
+   "teks": "I meant to wear that.",
+   "informasiBaru": "Arsy emerges wearing the sheet like a cape, proud face, flame smaller",
+   "shot": "s090",
+   "tampak": "Arsy emerges wearing the sheet like a cape, proud face, flame smaller",
+   "motion": "seprai.bangga",
+   "benda": "jubahSeprai",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Denial as fashion statement"
+   }
+  },
+  {
+   "id": "l10",
+   "pengucap": "narrator",
+   "teks": "The cat had waited all day for that tassel.",
+   "informasiBaru": "Cat on the fence rail, paws on the rail, head and eyes tracking the swinging tassel, not the flame",
+   "shot": "s100",
+   "tampak": "Cat on the fence rail, paws on the rail, head and eyes tracking the swinging tassel, not the flame",
+   "motion": "kucing.tatap",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Poses unaware while the cat locks onto her tassel"
+   }
+  },
+  {
+   "id": "l11",
+   "pengucap": "arsy",
+   "teks": "Hey! Not a toy!",
+   "informasiBaru": "Cat paw bats the tassel and the lantern spins",
+   "shot": "s110",
+   "tampak": "Cat paw bats the tassel and the lantern spins; Arsy freezes cupping it; cat leaps fence to bench",
+   "motion": "kucing.tepuk",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Indignant freeze around the spinning lantern"
+   }
+  },
+  {
+   "id": "l12",
+   "pengucap": "bimo",
+   "teks": "It's my first night here.",
+   "informasiBaru": "Bimo grips his dark lantern with both hands, moving boxes and dark house behind his shoulder",
+   "shot": "s130",
+   "tampak": "Bimo grips his dark lantern with both hands, moving boxes and dark house behind his shoulder",
+   "motion": "malam-pertama.firstNight",
+   "benda": "lenteraApiBimo",
+   "reaksi": {
+    "siapa": "kuas-bimo",
+    "apa": "Quiet truth, no begging"
+   }
+  },
+  {
+   "id": "l13",
+   "pengucap": "arsy",
+   "teks": "Please stay.",
+   "informasiBaru": "Arsy cups the spark with both hands and whispers to it",
+   "shot": "s140",
+   "tampak": "Arsy cups the spark with both hands and whispers to it; her hair tie slides off onto the bench",
+   "motion": "diam.bisik",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Holding back tears, begging the spark"
+   }
+  },
+  {
+   "id": "l14",
+   "pengucap": "arsy",
+   "teks": "Bimo... I can't do this alone.",
+   "informasiBaru": "Arsy faces Bimo with shoulders down, spark between them, admitting she cannot do it alone",
+   "shot": "s160",
+   "tampak": "Arsy faces Bimo with shoulders down, spark between them, admitting she cannot do it alone",
+   "motion": "tolong.mengaku",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "The hardest sentence, said anyway"
+   }
+  },
+  {
+   "id": "l15",
+   "pengucap": "bimo",
+   "teks": "What do I do?",
+   "informasiBaru": "Bimo straightens and steps into centre frame, ready",
+   "shot": "s160",
+   "tampak": "Bimo straightens and steps into centre frame, ready",
+   "motion": "tolong.siap",
+   "benda": "lenteraApiBimo",
+   "reaksi": {
+    "siapa": "kuas-bimo",
+    "apa": "Eager relief at being asked"
+   }
+  },
+  {
+   "id": "l16",
+   "pengucap": "arsy",
+   "teks": "Stand there. Be a wall.",
+   "informasiBaru": "Bimo stands arms spread as a wall, Arsy behind him, flame upright exactly behind his body",
+   "shot": "s170",
+   "tampak": "Bimo stands arms spread as a wall, Arsy behind him, flame upright exactly behind his body",
+   "motion": "tembok.tembok",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Directing again, but together now"
+   }
+  },
+  {
+   "id": "l17",
+   "pengucap": "bimo",
+   "teks": "It caught!",
+   "informasiBaru": "Two lanterns meet after held silence",
+   "shot": "s180",
+   "tampak": "Two lanterns meet after held silence; the flame catches across and Bimo's lantern lights before he speaks",
+   "motion": "sambung.sambung",
+   "benda": "lenteraApiBimo",
+   "reaksi": {
+    "siapa": "kuas-bimo",
+    "apa": "Delight as his lantern lights"
+   }
+  },
+  {
+   "id": "l18",
+   "pengucap": "arsy",
+   "teks": "One flame. Two lanterns. Easy.",
+   "informasiBaru": "Two lit lanterns hung, string lighting one by one, sheet-cape flapping, paper crossed out WE CARRIED IT.",
+   "shot": "s190",
+   "tampak": "Two lit lanterns hung, string lighting one by one, sheet-cape flapping, paper crossed out WE CARRIED IT.",
+   "motion": "gantung.taliNyala",
+   "benda": "lenteraApiBimo",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Warm pride, same words, new meaning"
+   }
+  },
+  {
+   "id": "l19",
+   "pengucap": "arsy",
+   "teks": "Tomorrow: the sleepy shoe, the missing salt, or the blanket thief? You pick.",
+   "informasiBaru": "Three mission cards clipped to the lit string, caps and icons readable as each is named",
+   "shot": "s200",
+   "tampak": "Three mission cards clipped to the lit string, caps and icons readable as each is named; Arsy glances to camera, Bimo beside her with lit lantern",
+   "motion": "pilih.ajak",
+   "benda": "lenteraApiBimo",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Inviting the audience to pick tomorrow"
+   }
+  }
+ ],
+ "shotTanpaUcapan": [
+  {
+   "shot": "s120",
+   "kejadian": "Api tinggal percik berdenyut di antara dua lentera; dua wajah mendekat, tanpa ucapan",
+   "sesudah": "l11",
+   "tampak": "Pulsing spark between the lit and dark lanterns, two faces leaning close, wind audible, music thinned",
+   "motion": "percik.percik",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "holds still, afraid to breathe on the last spark"
+   }
+  },
+  {
+   "shot": "s150",
+   "kejadian": "halaman hampir gelap, satu percik; Bimo selangkah mendekat, Arsy menoleh padanya, tanpa ucapan",
+   "sesudah": "l13",
+   "tampak": "Nearly dark yard, one spark; Bimo steps closer and Arsy turns to him: the decision to stop trying alone",
+   "motion": "diam.menoleh",
+   "benda": "lenteraApi",
+   "reaksi": {
+    "siapa": "kuas-bimo",
+    "apa": "steps closer, ready before being asked"
+   }
+  }
+ ],
+ "pakaiUlang": [],
+ "catatanKartuMisi": {
+  "berikutnya": "now",
+  "harga": {
+   "wait": "Sepatu besar hilang semalaman",
+   "soon": "Sup besok hambar total",
+   "now": "Selimut hilang malam ini juga"
+  },
+  "balas": [
+   {
+    "tingkat": "soon",
+    "judul": "NO SALT AT ALL",
+    "ikon": "sup",
+    "coret": "NOT PICKED",
+    "akibat": "lucu: Arsy menabur garam yang tidak ada ke sup, membeku, lirik kamera, kartu jatuh ber cap NOT PICKED + satu kalimat ajakan memeriksa kartu yang tak dipilih"
+   },
+   {
+    "tingkat": "wait",
+    "judul": "THE SLEEPY SHOE",
+    "ikon": "tidur",
+    "coret": "NOT PICKED",
+    "akibat": "menyentuh: sepatu kecil sendirian di bangku pagi hari, kartu + lirikan, tanpa kata"
+   }
+  ],
+  "sobekan": {
+   "shotTulis": "s020",
+   "isi": "LIGHT BIMO'S LANTERN. ALONE.",
+   "shotCoret": "s190",
+   "isiBaru": "WE CARRIED IT."
+  },
+  "catatan": "Internal: episode berikutnya NOW!!! THE BLANKET THIEF sudah ditentukan; jangan mengaku komentar yang menentukan."
+ }
+}

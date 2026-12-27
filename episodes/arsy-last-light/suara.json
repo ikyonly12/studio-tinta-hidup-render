@@ -1,0 +1,154 @@
+{
+ "l01": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "One flame. Two lanterns. Easy.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l01-arsy.mp3",
+  "durationSec": 2.68
+ },
+ "l02": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Mission: light Bimo's lantern. Alone.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l02-arsy.mp3",
+  "durationSec": 3.014
+ },
+ "l03": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "The wind had other plans.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l03-narrator.mp3",
+  "durationSec": 2.28
+ },
+ "l04": {
+  "speaker": "bimo",
+  "speed": 106,
+  "text": "Mine's still dark.",
+  "voice": "avocado_v2:qvd_01522",
+  "file": "l04-bimo.mp3",
+  "durationSec": 1.636
+ },
+ "l05": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Then we run.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l05-arsy.mp3",
+  "durationSec": 1.643
+ },
+ "l06": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "Running makes its own wind.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l06-narrator.mp3",
+  "durationSec": 2.32
+ },
+ "l07": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Fine. Backwards. Like a professional.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l07-arsy.mp3",
+  "durationSec": 2.977
+ },
+ "l08": {
+  "speaker": "bimo",
+  "speed": 110,
+  "text": "Sheet!",
+  "voice": "avocado_v2:qvd_01522",
+  "file": "l08-bimo.mp3",
+  "durationSec": 0.705
+ },
+ "l09": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "I meant to wear that.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l09-arsy.mp3",
+  "durationSec": 1.903
+ },
+ "l10": {
+  "speaker": "narrator",
+  "speed": 100,
+  "text": "The cat had waited all day for that tassel.",
+  "voice": "avocado_v2:MAI_01",
+  "file": "l10-narrator.mp3",
+  "durationSec": 3.04
+ },
+ "l11": {
+  "speaker": "arsy",
+  "speed": 112,
+  "text": "Hey! Not a toy!",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l11-arsy.mp3",
+  "durationSec": 1.8
+ },
+ "l12": {
+  "speaker": "bimo",
+  "speed": 100,
+  "text": "It's my first night here.",
+  "voice": "avocado_v2:qvd_01522",
+  "file": "l12-bimo.mp3",
+  "durationSec": 1.96
+ },
+ "l13": {
+  "speaker": "arsy",
+  "speed": 104,
+  "text": "Please stay.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l13-arsy.mp3",
+  "durationSec": 1.474
+ },
+ "l14": {
+  "speaker": "arsy",
+  "speed": 104,
+  "text": "Bimo... I can't do this alone.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l14-arsy.mp3",
+  "durationSec": 2.551
+ },
+ "l15": {
+  "speaker": "bimo",
+  "speed": 106,
+  "text": "What do I do?",
+  "voice": "avocado_v2:qvd_01522",
+  "file": "l15-bimo.mp3",
+  "durationSec": 1.485
+ },
+ "l16": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Stand there. Be a wall.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l16-arsy.mp3",
+  "durationSec": 2.236
+ },
+ "l17": {
+  "speaker": "bimo",
+  "speed": 108,
+  "text": "It caught!",
+  "voice": "avocado_v2:qvd_01522",
+  "file": "l17-bimo.mp3",
+  "durationSec": 1.014
+ },
+ "l18": {
+  "speaker": "arsy",
+  "speed": 104,
+  "text": "One flame. Two lanterns. Easy.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l18-arsy.mp3",
+  "durationSec": 2.744
+ },
+ "l19": {
+  "speaker": "arsy",
+  "speed": 108,
+  "text": "Tomorrow: the sleepy shoe, the missing salt, or the blanket thief? You pick.",
+  "voice": "avocado_v2:vd2_r8_rep1k_a128_v068_28k_g5k",
+  "file": "l19-arsy.mp3",
+  "durationSec": 5.162
+ }
+}

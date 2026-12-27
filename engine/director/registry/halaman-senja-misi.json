@@ -1,0 +1,816 @@
+{
+ "id": "halaman-senja-misi",
+ "keterangan": "Halaman senja berangin: Arsy menyalakan lentera Bimo, tetangga baru, dengan satu-satunya api; lari, jalan mundur, seprai jemuran, dan kucing hampir memadamkannya sampai Arsy meminta tolong dan Bimo menjadi tembok angin.",
+ "untuk": "arsy-last-light",
+ "stage": "scenes/halaman-senja-misi/stage.js",
+ "varian": "scenes/halaman-senja-misi/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-bimo"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kuas-bimo",
+  "lenteraApi",
+  "lenteraApiBimo",
+  "sobekan",
+  "ikatKuncir",
+  "jubahSeprai"
+ ],
+ "posisi": {
+  "lenteraApi": [
+   -0.15,
+   1.05,
+   0.75
+  ],
+  "lenteraApiBimo": [
+   0.3,
+   1,
+   0.55
+  ],
+  "sobekan": [
+   -0.24,
+   0.435,
+   -0.06
+  ]
+ },
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-bimo": {
+   "sebutan": "Bimo",
+   "gender": "laki-laki",
+   "umur": "anak"
+  }
+ },
+ "kamera": {
+  "nyala-dekat": {
+   "pos": [
+    0.05,
+    1.36,
+    3.85
+   ],
+   "target": [
+    0.02,
+    0.82,
+    0.1
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "tulis-dekat": {
+   "pos": [
+    -0.12,
+    1.32,
+    3.65
+   ],
+   "target": [
+    -0.08,
+    0.82,
+    0.05
+   ],
+   "fov": 39,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "peta-luas": {
+   "pos": [
+    0.2,
+    2.35,
+    6.5
+   ],
+   "target": [
+    0,
+    1.05,
+    -0.7
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "gelap-dekat": {
+   "pos": [
+    -0.55,
+    1.42,
+    4.55
+   ],
+   "target": [
+    0.08,
+    0.85,
+    0.15
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "lari-sedang": {
+   "pos": [
+    -0.6,
+    1.42,
+    4.15
+   ],
+   "target": [
+    -0.8,
+    0.82,
+    0.45
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 1.3,
+    "ukuran": "sedang"
+   }
+  },
+  "lari-dekat": {
+   "pos": [
+    0.65,
+    1.34,
+    4.45
+   ],
+   "target": [
+    0.55,
+    0.84,
+    0.45
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "dekat"
+   }
+  },
+  "mundur-sedang": {
+   "pos": [
+    0.35,
+    1.44,
+    4.9
+   ],
+   "target": [
+    0.35,
+    0.82,
+    0.4
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0.8,
+    "ukuran": "sedang"
+   }
+  },
+  "seprai-sedang": {
+   "pos": [
+    -0.5,
+    1.42,
+    4.6
+   ],
+   "target": [
+    -0.55,
+    0.84,
+    0.4
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "seprai-dekat": {
+   "pos": [
+    -0.32,
+    1.34,
+    3.8
+   ],
+   "target": [
+    -0.28,
+    0.84,
+    0.4
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "kucing-sedang": {
+   "pos": [
+    -0.12,
+    1.46,
+    4.35
+   ],
+   "target": [
+    -0.14,
+    0.86,
+    0.05
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "kucing-dekat": {
+   "pos": [
+    -0.3,
+    1.38,
+    3.85
+   ],
+   "target": [
+    -0.28,
+    0.86,
+    0.08
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "percik-dekat": {
+   "pos": [
+    0.04,
+    1.32,
+    3.65
+   ],
+   "target": [
+    0,
+    0.86,
+    0.25
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "malam-pertama-dekat": {
+   "pos": [
+    -0.52,
+    1.38,
+    3.8
+   ],
+   "target": [
+    -0.04,
+    0.86,
+    0.15
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "diam-dekat": {
+   "pos": [
+    -0.2,
+    1.34,
+    4.45
+   ],
+   "target": [
+    -0.15,
+    0.84,
+    0.15
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "diam-luas": {
+   "pos": [
+    0.15,
+    2.2,
+    6.3
+   ],
+   "target": [
+    0.05,
+    0.98,
+    -0.5
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "tolong-sedang": {
+   "pos": [
+    0.02,
+    1.44,
+    4.95
+   ],
+   "target": [
+    0,
+    0.84,
+    0.25
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "tembok-sedang": {
+   "pos": [
+    0,
+    1.44,
+    5
+   ],
+   "target": [
+    0,
+    0.84,
+    0.3
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   }
+  },
+  "sambung-dekat": {
+   "pos": [
+    0.02,
+    1.34,
+    3.7
+   ],
+   "target": [
+    0,
+    0.86,
+    0.3
+   ],
+   "fov": 38,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "gantung-luas": {
+   "pos": [
+    0.1,
+    1.98,
+    6.2
+   ],
+   "target": [
+    0.02,
+    1.02,
+    -0.6
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "pilih-sedang": {
+   "pos": [
+    0.05,
+    1.52,
+    5.35
+   ],
+   "target": [
+    0.03,
+    0.9,
+    0.1
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  }
+ },
+ "aksi": {
+  "nyala": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 3.5,
+   "titik": {
+    "easy": 1.2
+   }
+  },
+  "tulis": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 3.5,
+   "titik": {
+    "tulis": 0.9,
+    "tepuk": 2.9
+   }
+  },
+  "peta": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 4,
+   "titik": {
+    "angin": 1.4
+   }
+  },
+  "gelap": {
+   "rig": "kuas-bimo",
+   "benda": "lenteraApi",
+   "durasi": 4,
+   "titik": {
+    "angkat": 1.2
+   }
+  },
+  "lari": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 7,
+   "titik": {
+    "run": 0.35,
+    "rem": 4.2,
+    "tangkup": 5.1
+   }
+  },
+  "mundur": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 4,
+   "titik": {
+    "mundur": 0.6
+   }
+  },
+  "seprai": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 7,
+   "titik": {
+    "sentuh": 1.5,
+    "teriak": 1.7,
+    "bangga": 4.4
+   }
+  },
+  "kucing": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 6.5,
+   "titik": {
+    "tatap": 1,
+    "tepuk": 4.7,
+    "lompat": 5.35,
+    "mendarat": 6.05
+   }
+  },
+  "percik": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 4,
+   "titik": {
+    "percik": 1.6
+   }
+  },
+  "malam-pertama": {
+   "rig": "kuas-bimo",
+   "benda": "lenteraApi",
+   "durasi": 3.5,
+   "titik": {
+    "firstNight": 1.4
+   }
+  },
+  "diam": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 8,
+   "titik": {
+    "bisik": 1.2,
+    "ikatJatuh": 1.7,
+    "menoleh": 6.6
+   }
+  },
+  "tolong": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 4,
+   "titik": {
+    "mengaku": 1.5,
+    "siap": 2.8
+   }
+  },
+  "tembok": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 4,
+   "titik": {
+    "tembok": 0.9,
+    "tegak": 2.4
+   }
+  },
+  "sambung": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 4,
+   "titik": {
+    "temu": 1.4,
+    "sambung": 2.6
+   }
+  },
+  "gantung": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 4,
+   "titik": {
+    "taliNyala": 1.2,
+    "coret": 2.8
+   }
+  },
+  "pilih": {
+   "rig": "kuas-arsy",
+   "benda": "lenteraApi",
+   "durasi": 8,
+   "titik": {
+    "kartu1": 1.6,
+    "kartu2": 3.4,
+    "kartu3": 5.2,
+    "ajak": 6.6
+   }
+  }
+ },
+ "tampilan": {
+  "nyala-dekat": {
+   "set": "halaman-senja",
+   "camera": "nyala-dekat",
+   "aksi": "nyala",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ]
+  },
+  "tulis-dekat": {
+   "set": "halaman-senja",
+   "camera": "tulis-dekat",
+   "aksi": "tulis",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ]
+  },
+  "peta-luas": {
+   "set": "halaman-senja",
+   "camera": "peta-luas",
+   "aksi": "peta",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ]
+  },
+  "gelap-dekat": {
+   "set": "halaman-senja",
+   "camera": "gelap-dekat",
+   "aksi": "gelap",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ]
+  },
+  "lari-sedang": {
+   "set": "halaman-senja",
+   "camera": "lari-sedang",
+   "aksi": "lari",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ]
+  },
+  "lari-dekat": {
+   "set": "halaman-senja",
+   "camera": "lari-dekat",
+   "aksi": "lari",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ]
+  },
+  "mundur-sedang": {
+   "set": "halaman-senja",
+   "camera": "mundur-sedang",
+   "aksi": "mundur",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir"
+   ]
+  },
+  "seprai-sedang": {
+   "set": "halaman-senja",
+   "camera": "seprai-sedang",
+   "aksi": "seprai",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "seprai-dekat": {
+   "set": "halaman-senja",
+   "camera": "seprai-dekat",
+   "aksi": "seprai",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "kucing-sedang": {
+   "set": "halaman-senja",
+   "camera": "kucing-sedang",
+   "aksi": "kucing",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "kucing-dekat": {
+   "set": "halaman-senja",
+   "camera": "kucing-dekat",
+   "aksi": "kucing",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "percik-dekat": {
+   "set": "halaman-senja",
+   "camera": "percik-dekat",
+   "aksi": "percik",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "malam-pertama-dekat": {
+   "set": "halaman-senja",
+   "camera": "malam-pertama-dekat",
+   "aksi": "malam-pertama",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "diam-dekat": {
+   "set": "halaman-senja",
+   "camera": "diam-dekat",
+   "aksi": "diam",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "diam-luas": {
+   "set": "halaman-senja",
+   "camera": "diam-luas",
+   "aksi": "diam",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "tolong-sedang": {
+   "set": "halaman-senja",
+   "camera": "tolong-sedang",
+   "aksi": "tolong",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "tembok-sedang": {
+   "set": "halaman-senja",
+   "camera": "tembok-sedang",
+   "aksi": "tembok",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "sambung-dekat": {
+   "set": "halaman-senja",
+   "camera": "sambung-dekat",
+   "aksi": "sambung",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "gantung-luas": {
+   "set": "halaman-senja",
+   "camera": "gantung-luas",
+   "aksi": "gantung",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  },
+  "pilih-sedang": {
+   "set": "halaman-senja",
+   "camera": "pilih-sedang",
+   "aksi": "pilih",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "lenteraApi",
+    "lenteraApiBimo",
+    "sobekan",
+    "ikatKuncir",
+    "jubahSeprai"
+   ]
+  }
+ }
+}

@@ -9,7 +9,8 @@ export const SR = 48000;
 export class GalatEpisode extends Error { constructor(daftar) { super(daftar.map((g) => `[${g.kode}] ${g.jalur}: ${g.pesan}`).join('\n')); this.daftar = daftar; } }
 export const slug = /^[a-z0-9][a-z0-9-]*$/;
 export const BIDANG = {
-  episode: ['episode', 'label', 'style', 'revision', 'fps', 'size', 'seed', 'cast', 'lines', 'shots', 'ambience', 'music', 'score', 'mix', 'samples', 'format', 'channel', 'captions'], captions: ['mode', 'y'],
+  episode: ['episode', 'label', 'style', 'revision', 'fps', 'size', 'seed', 'cast', 'lines', 'shots', 'ambience', 'music', 'score', 'mix', 'samples', 'format', 'channel', 'captions', 'kartuMisi'], captions: ['mode', 'y'],
+  kartuMisi: ['pilih', 'mulaiFrame', 'tali', 'skala'], kartuPilih: ['cap', 'judul', 'ikon', 'tingkat', 'x', 'skala', 't'], kartuTali: ['y', 'lengkung'],
   cast: ['id', 'role', 'rig', 'engine', 'preset', 'voiceGender', 'language', 'temperature', 'seed'], lines: ['id', 'speaker', 'text', 'intent', 'stress', 'take', 'durationSec', 'gainDb', 'pan', 'voiceOver'],
   shots: ['id', 'scene', 'set', 'camera', 'intent', 'assets', 'motion', 'expressions', 'line', 'lines', 'leadFrames', 'tailFrames', 'gapFrames', 'durationFrames', 'endAt', 'events', 'lockIn', 'samples', 'transition', 'link', 'from', 'allowCut', 'note', 'motivation'],
   transition: ['type', 'frames', 'direction', 'at', 'to', 'radius', 'toRadius', 'color', 'sound', 'seed'], link: ['kind', 'why', 'flip'], from: ['at', 'offsetFrames'],
@@ -35,6 +36,14 @@ export function validasi(ep, reg) {
   if (!(Array.isArray(ep.size) && ep.size.length === 2 && ep.size.every((v) => bulat(v) && v > 0 && v % 2 === 0))) salah('SATUAN', 'size', 'harus [lebar, tinggi] bilangan bulat genap');
   if (ep.format !== undefined && !FORMAT[ep.format]) salah('FORMAT_TAK_DIKENAL', 'format', `"${ep.format}". ${usul(ep.format, Object.keys(FORMAT))}`); if (ep.channel !== undefined && !slug.test(ep.channel)) salah('ID_TIDAK_SAH', 'channel', `"${ep.channel}" harus slug huruf kecil`);
   if (ep.captions !== undefined) { if (!ep.captions || typeof ep.captions !== 'object' || Array.isArray(ep.captions)) salah('BENTUK_SALAH', 'captions', 'harus objek, misalnya { "mode": "phrase" }'); else { asing(ep.captions, 'captions', 'captions'); angka(ep.captions, 'captions', { y: [0.08, 0.8] }); if (ep.captions.mode !== undefined && !['phrase', 'off'].includes(ep.captions.mode)) salah('SATUAN', 'captions.mode', 'harus phrase atau off'); } }
+  if (ep.kartuMisi !== undefined) { // kartu tiga misi akhir; digambar tools/kartu_episode.py di rakitan akhir, timeline tidak berubah
+    const km = ep.kartuMisi;
+    if (!km || typeof km !== 'object' || Array.isArray(km)) salah('BENTUK_SALAH', 'kartuMisi', 'harus objek { pilih: [{cap, judul, ikon, tingkat} x3], mulaiFrame }');
+    else { asing(km, 'kartuMisi', 'kartuMisi'); if (km.tali !== undefined) asing(km.tali, 'kartuTali', 'kartuMisi.tali');
+      if (!bulat(km.mulaiFrame) || km.mulaiFrame < 0) salah('SATUAN', 'kartuMisi.mulaiFrame', `${JSON.stringify(km.mulaiFrame)} harus frame absolut bilangan bulat >= 0 (frame masuk shot pilih-misi terakhir)`);
+      if (!Array.isArray(km.pilih) || km.pilih.length !== 3) salah('BENTUK_SALAH', 'kartuMisi.pilih', 'harus tepat tiga kartu CAN WAIT / SOON / NOW!!!');
+      else { km.pilih.forEach((c, i) => { asing(c, 'kartuPilih', `kartuMisi.pilih[${i}]`); if (!['wait', 'soon', 'now'].includes(c.tingkat)) salah('SATUAN', `kartuMisi.pilih[${i}].tingkat`, `${JSON.stringify(c.tingkat)} harus wait, soon, atau now`); if (typeof c.judul !== 'string' || !c.judul.trim()) salah('BENTUK_SALAH', `kartuMisi.pilih[${i}].judul`, 'judul kartu kosong'); if (typeof c.ikon !== 'string' || !c.ikon) salah('BENTUK_SALAH', `kartuMisi.pilih[${i}].ikon`, 'ikon kartu kosong (terdaftar di tools/kartu.py IKON)'); });
+        if (km.pilih.map((c) => c.tingkat).sort().join() !== 'now,soon,wait') salah('BENTUK_SALAH', 'kartuMisi.pilih', 'tingkat harus wait, soon, dan now masing-masing satu'); } } }
   if (!bulat(ep.seed)) salah('SATUAN', 'seed', 'harus bilangan bulat');
   const gaya = [...new Set(Object.values(reg.adegan).flatMap((a) => a.gaya))]; if (!gaya.includes(ep.style)) salah('GAYA_TAK_DIKENAL', 'style', `"${ep.style}". ${usul(ep.style, gaya)}`);
   ganda(ep.cast, 'cast'); ganda(ep.lines, 'lines'); ganda(ep.shots, 'shots');
