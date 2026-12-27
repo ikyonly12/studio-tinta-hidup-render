@@ -6729,18 +6729,18 @@
    "camera": {
     "id": "tembok-sedang",
     "pos": [
-     0,
+     -0.18,
      1.44,
-     5
+     5.5
     ],
     "target": [
-     0,
+     -0.18,
      0.84,
-     0.3
+     0.32
     ],
-    "fov": 36,
+    "fov": 37,
     "ciri": {
-     "gerak": 0.25,
+     "gerak": 0.26,
      "ukuran": "sedang"
     }
    },
@@ -6765,7 +6765,7 @@
     }
    },
    "ciri": {
-    "gerak": 0.25,
+    "gerak": 0.26,
     "ukuran": "sedang"
    },
    "assets": [
@@ -9190,7 +9190,7 @@
    "inSampel": 2952000,
    "outSampel": 3059324,
    "gainDb": 0,
-   "pan": 0,
+   "pan": 0.087,
    "take": {
     "berkas": "audio/selected/l16.wav",
     "sha256": "5ba587512c6ad44e6b76e6c9927f391a99168ea16d18b6c73fed639494007ab5",
@@ -9746,7 +9746,7 @@
    "stem": "foley",
    "atSampel": 2979200,
    "frame": 1489,
-   "pan": -0.135,
+   "pan": 0.023,
    "gainDb": 0,
    "seed": 272828,
    "acuan": "tembok.tembok",
@@ -9760,7 +9760,7 @@
    "stem": "foley",
    "atSampel": 3051200,
    "frame": 1525,
-   "pan": -0.135,
+   "pan": 0.023,
    "gainDb": 0,
    "seed": 272838,
    "acuan": "tembok.tegak",

@@ -446,14 +446,14 @@ episode = {
 
 BUKTI = {
  "l01": ("s010", "nyala.easy", "lenteraApi", "One lit lantern with leaning flame in Arsy's hand, Bimo centre-right holding the identical dark lantern with both hands, moving boxes behind", "Chin high, certain one flame is plenty", "kuas-arsy"),
- "l02": ("s020", "tulis.tepuk", "sobekan", "Torn paper on the bench reads LIGHT BIMO'S LANTERN. ALONE. with a small flame drawing, patted onto the fence", "She fixes her ponytail and seals the solo contract", "kuas-arsy"),
+ "l02": ("s020", "tulis.tulis", "sobekan", "Torn paper on the bench reads LIGHT BIMO'S LANTERN. ALONE. with a small flame drawing, patted onto the fence", "She fixes her ponytail and seals the solo contract", "kuas-arsy"),
  "l03": ("s030", "peta.angin", "lenteraApi", "Whole yard: sheet, leaves and flame all leaning one way, cat on fence rail, unlit string overhead, sky darkening", "She reads the windy yard like a map she owns", "kuas-arsy"),
  "l04": ("s040", "gelap.angkat", "lenteraApiBimo", "Bimo lifts his dark lantern, his house windows dark behind him, Arsy staring at her flame", "Hopeful and patient, waiting for her plan", "kuas-bimo"),
  "l05": ("s050", "lari.run", "lenteraApi", "First running step toward the porch, lantern swinging, Bimo left behind", "Instant certainty: speed will fix it", "kuas-arsy"),
  "l06": ("s060", "lari.rem", "lenteraApi", "Flame laid flat backwards against the run direction; Arsy brakes and cups it", "Shock that her own wind nearly killed it", "kuas-arsy"),
  "l07": ("s070", "mundur.mundur", "lenteraApi", "Arsy walks backwards, body shielding a small upright flame, Bimo following unsure", "Smug professional pride in the method", "kuas-arsy"),
- "l08": ("s080", "seprai.sentuh", "jubahSeprai", "Laundry sheet wraps Arsy's shoulders the instant Bimo shouts, lantern swung out", "Bimo warns one second too late", "kuas-bimo"),
- "l09": ("s090", "seprai.bangga", "jubahSeprai", "Arsy emerges wearing the sheet like a cape, proud face, flame smaller", "Denial as fashion statement", "kuas-arsy"),
+ "l08": ("s080", "seprai.sentuh", "lenteraApi", "Laundry sheet wraps Arsy's shoulders the instant Bimo shouts, lantern swung out", "Bimo warns one second too late", "kuas-bimo"),
+ "l09": ("s090", "seprai.bangga", "lenteraApi", "Arsy emerges wearing the sheet like a cape, proud face, flame smaller", "Denial as fashion statement", "kuas-arsy"),
  "l10": ("s100", "kucing.tatap", "lenteraApi", "Cat on the fence rail, paws on the rail, head and eyes tracking the swinging tassel, not the flame", "Poses unaware while the cat locks onto her tassel", "kuas-arsy"),
  "l11": ("s110", "kucing.tepuk", "lenteraApi", "Cat paw bats the tassel and the lantern spins; Arsy freezes cupping it; cat leaps fence to bench", "Indignant freeze around the spinning lantern", "kuas-arsy"),
  "l12": ("s130", "malam-pertama.firstNight", "lenteraApiBimo", "Bimo grips his dark lantern with both hands, moving boxes and dark house behind his shoulder", "Quiet truth, no begging", "kuas-bimo"),

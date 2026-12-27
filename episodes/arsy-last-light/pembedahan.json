@@ -88,7 +88,7 @@
    "informasiBaru": "Torn paper on the bench reads LIGHT BIMO'S LANTERN. ALONE. with a small flame drawing, patted onto the fence",
    "shot": "s020",
    "tampak": "Torn paper on the bench reads LIGHT BIMO'S LANTERN. ALONE. with a small flame drawing, patted onto the fence",
-   "motion": "tulis.tepuk",
+   "motion": "tulis.tulis",
    "benda": "sobekan",
    "reaksi": {
     "siapa": "kuas-arsy",
@@ -173,7 +173,7 @@
    "shot": "s080",
    "tampak": "Laundry sheet wraps Arsy's shoulders the instant Bimo shouts, lantern swung out",
    "motion": "seprai.sentuh",
-   "benda": "jubahSeprai",
+   "benda": "lenteraApi",
    "reaksi": {
     "siapa": "kuas-bimo",
     "apa": "Bimo warns one second too late"
@@ -187,7 +187,7 @@
    "shot": "s090",
    "tampak": "Arsy emerges wearing the sheet like a cape, proud face, flame smaller",
    "motion": "seprai.bangga",
-   "benda": "jubahSeprai",
+   "benda": "lenteraApi",
    "reaksi": {
     "siapa": "kuas-arsy",
     "apa": "Denial as fashion statement"
