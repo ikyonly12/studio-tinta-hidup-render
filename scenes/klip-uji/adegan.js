@@ -12,10 +12,10 @@ import { halus } from '../../engine/motion/membal.js';
 import { jejakan, berdiri, susunLangkah } from '../../engine/motion/jalan.js';
 import { lantai, meja, papan, pohon, rumah, taruh, kejauhan, rumput } from '../../engine/world/perangkat.js';
 
-const W = { jalan: 0.6, raih: 4.25, pegang: 4.6, angkat: 5.2, puncak: 6.2, tahan: 8.0 }, lama = 10, kanan = Math.PI / 2;
-const titikJalan = [-1.75, -1.5, -1.25, -1.0, -0.78, -0.52, -0.38, -0.38];
+const W = { jalan: 0.25, raih: 2.65, pegang: 3.05, angkat: 3.5, puncak: 4.9, tahan: 5.8 }, lama = 10, kanan = Math.PI / 2;
+const titikJalan = [-1.68, -1.4, -1.12, -0.84, -0.58, -0.42, -0.36, -0.36];
 const LANGKAH = [...berdiri(V(-1.95, 0, 0.15), kanan),
-  ...susunLangkah(W.jalan, [{ dt: 0.42, angkat: 0.07, ayun: 0.22,
+  ...susunLangkah(W.jalan, [{ dt: 0.3, angkat: 0.09, ayun: 0.3,
     titik: titikJalan.map((x) => ({ c: V(x, 0, 0.15), a: kanan })) }])];
 
 export default adegan({
@@ -27,7 +27,7 @@ export default adegan({
       aset: ['arsy', 'kotak-misi', 'meja'],
       titik: { pegang: W.pegang, angkat: W.angkat, puncak: W.puncak },
       langkah: LANGKAH.slice(2),
-      posisi: { 'kotak-misi': [-0.02, 0.62, 0.15], meja: [0.3, 0.55, 0.15] },
+      posisi: { 'kotak-misi': [0.08, 0.6, 0.15], meja: [0.28, 0.55, 0.15] },
       bangun(S) {
         const { pal } = S;
         S.set((k) => {
@@ -36,17 +36,17 @@ export default adegan({
           pohon(k, { p: [2.6, 0, -1.4], tinggi: 3.8, w: pal.mustar, daun: pal.daun, bentuk: 'payung', benih: 5 });
           rumput(k, { dari: [-2.6, 1.7], ke: [2.6, 1.7], daun: pal.daun });
           kejauhan(k, { jenis: 'kampung', pal, benih: 12, z0: -10, y: 0.9 });
-          meja(k, { p: [0.3, 0, 0.15], u: [0.55, 0.55, 0.7], w: pal.mustar, w2: pal.toska });
+          meja(k, { p: [0.28, 0, 0.15], u: [0.55, 0.55, 0.7], w: pal.mustar, w2: pal.toska });
         });
         S.langit();
-        const kotak = S.benda((k) => papan(k, { p: [0, 0, 0], u: [0.15, 0.12, 0.15], w: pal.koral }), { jari: 0.12, nama: 'kotak-misi' });
+        const kotak = S.benda((k) => papan(k, { p: [0, 0, 0], u: [0.13, 0.1, 0.11], w: pal.koral }), { jari: 0.12, nama: 'kotak-misi' });
         const jl = jejakan(LANGKAH, { jarak: 0.07, angkat: 0.07 });
         const O = S.aktor('arsy', { jalan: jl,
           emosi: [[0, 'senang'], [W.raih, 'curiga'], [W.pegang, 'kaget'], [W.puncak, 'senang']],
-          kunci: [[3.4, 0.4, { gy: -0.45, pitch: 0.16 }], [W.angkat, 0.5, { gy: 0.05, pitch: -0.02 }], [W.tahan, 0.6, { gy: 0.1, pitch: -0.05 }]] });
-        S.gestur.bawa(kotak, { letak: [-0.02, 0.625, 0.15], langkah: [
-          { t: W.pegang, mulai: W.raih, ambil: [O, 1], cara: 'telapak' },
-          { t: W.puncak, dari: W.angkat, ke: { badan: [0, 0.3, 0.48] } }] });
+          kunci: [[2.2, 0.35, { gy: -0.45, pitch: 0.16 }], [W.angkat, 0.5, { gy: 0.05, pitch: -0.02 }], [W.tahan, 0.6, { gy: 0.1, pitch: -0.05 }]] });
+        S.gestur.bawa(kotak, { letak: [0.08, 0.6, 0.15], langkah: [
+          { t: W.pegang, mulai: W.raih, ambil: [O], cara: 'apit' },
+          { t: W.puncak, dari: W.angkat, ke: { badan: [0, 0.44, 0.62] } }] });
         S.hidupkan({ burung: { p: V(-2, 2.6, -3), arah: 1, n: 4 }, serpih: { x0: -3, x1: 3, y1: 2.2, z0: -2, z1: 1.5, jumlah: 24 } });
         return (t) => { S.info.angin = V(0.25, 0, 0.08); S.T.sorot(V(-0.2, 0.8, 0.15)); };
       },
