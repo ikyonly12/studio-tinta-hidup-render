@@ -4,7 +4,7 @@ export function halusi(g) { const p = g.attributes.position, n = g.attributes.no
   const o = new Float32Array(p.count * 3); for (let i = 0; i < p.count; i++) { const a = M.get(K[i]), l = Math.hypot(a[0], a[1], a[2]) || 1; o.set([a[0] / l, a[1] / l, a[2] / l], i * 3); } g.setAttribute('halus', new THREE.BufferAttribute(o, 3)); return g; }
 // Warna boleh sepasang { a: siang, b: malam }. duo() menggabungkan dua palet yang bentuknya sama menjadi satu palet berpasangan.
 export const duo = (a, b) => (typeof a === 'string' ? { a, b: b ?? a } : Array.isArray(a) && typeof a[0] === 'string' ? a.map((x, i) => duo(x, b[i % b.length])) : a && typeof a === 'object' && !Array.isArray(a) ? Object.fromEntries(Object.keys(a).map((k) => [k, duo(a[k], b[k])])) : a);
-export const JENIS = { biasa: 0, kulit: 1, kain: 2, logam: 3, kayu: 4, daun: 5, batu: 6, nyala: 9, api: 10 };
+export const JENIS = { biasa: 0, kulit: 1, kain: 2, logam: 3, kayu: 4, daun: 5, batu: 6, jalan: 7, genting: 8, nyala: 9, api: 10, rumput: 11, tanah: 12 };
 export function beri(g, w, tebal = 6, jenis = 0) { const n = g.attributes.position.count, c = warna(w.a ?? w), d = warna(w.b ?? w), W = new Float32Array(n * 3), X = new Float32Array(n * 3), T = new Float32Array(n).fill(tebal); for (let i = 0; i < n; i++) { W.set([c.r, c.g, c.b], i * 3); X.set([d.r, d.g, d.b], i * 3); } g.setAttribute('warna', new THREE.BufferAttribute(W, 3)); g.setAttribute('warna2', new THREE.BufferAttribute(X, 3)); g.setAttribute('jenis', new THREE.BufferAttribute(new Float32Array(n).fill(JENIS[jenis] ?? jenis), 1)); g.setAttribute('tebal', new THREE.BufferAttribute(T, 1)); if (!g.attributes.halus) halusi(g); return g; }
 // Satukan banyak bentuk jadi satu panggilan gambar
 export class Rakit { constructor() { this.L = []; }

@@ -47,11 +47,14 @@ def sebar(teks, bagian, kamus=None):
         t = p
         for b in k: u = t + (q - p) * bobot([b]) / bobot(k); P.append((b, float(t), float(min(u, q)))); t = u
     return P
-def pasang(berkas, teks, tujuan, bahasa='id', fps=24, kamus=None):
+def pasang(berkas, teks, tujuan, bahasa='id', fps=24, kamus=None, terima_rendah=False):
     berkas, tujuan = Path(berkas), Path(tujuan); samping = tujuan.with_suffix('.json')
     if not berkas.is_file(): raise ValueError(f'{berkas} tidak ditemukan')
     for p in (tujuan, samping):
         if p.exists(): raise FileExistsError(f'{p} sudah ada. Pindahkan dulu bila ingin mengganti rekaman.')
+    r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'a:0', '-show_entries', 'stream=codec_name,bit_rate', '-of', 'csv=p=0', str(berkas)], capture_output=True, text=True).stdout.strip().split(','); laju = int(r[1]) if len(r) > 1 and r[1].isdigit() else None
+    batas = 24000 if r[0] == 'opus' else 64000 # opus tetap jernih di laju rendah
+    if laju and laju < batas and not r[0].startswith('pcm') and not terima_rendah: raise ValueError(f'{berkas.name} hanya {laju // 1000} kbit/dtk ({r[0]}). Pakai berkas asli dari mesin suara atau perekam (WAV, atau paling sedikit {batas // 1000} kbit/dtk); hasil kompresan berulang terdengar rusak sesudah dikeraskan. Bila memang hanya ini yang ada dan pengguna menerimanya: tambah --terima-rendah.')
     with tempfile.TemporaryDirectory() as d:
         w = Path(d) / 'a.wav'; r = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(berkas), '-vn', '-ac', '1', '-ar', str(SR), '-c:a', 'pcm_s24le', str(w)], capture_output=True, text=True, encoding='utf8', errors='replace')
         if r.returncode: raise ValueError(f'ffmpeg tidak bisa membaca {berkas.name}: {r.stderr.strip()[-300:]}')
@@ -62,11 +65,11 @@ def pasang(berkas, teks, tujuan, bahasa='id', fps=24, kamus=None):
     d = {'masukan': {'mesin': 'rekaman', 'berkas': berkas.name, 'teks': teks, 'bahasa': bahasa}, 'laju': SR, 'sampel': len(x), 'potongan': pot, 'sumberPotongan': m['mutu'], 'sha256': hashlib.sha256(isi).hexdigest(), 'mulut': m}
     samping.write_text(json.dumps(d, ensure_ascii=False, indent=1), 'utf8'); return d
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); [p.add_argument('--' + a, required=True) for a in ('episode', 'baris', 'berkas')]; p.add_argument('--bahasa', default='id'); p.add_argument('--kamus', help='JSON berisi { "kata": "KELAS KELAS" } atau { "kamus": {...} }'); a = p.parse_args(); f = AKAR / 'episodes' / a.episode; E = f / 'episode.json'
+    p = argparse.ArgumentParser(); [p.add_argument('--' + a, required=True) for a in ('episode', 'baris', 'berkas')]; p.add_argument('--bahasa', default='id'); p.add_argument('--terima-rendah', action='store_true'); p.add_argument('--kamus', help='JSON berisi { "kata": "KELAS KELAS" } atau { "kamus": {...} }'); a = p.parse_args(); f = AKAR / 'episodes' / a.episode; E = f / 'episode.json'
     if not re.fullmatch('[a-z0-9][a-z0-9-]*', a.episode) or not E.exists(): sys.exit(f'episode "{a.episode}" tidak ada')
     ep = baca_episode(E); L = {l['id']: l for l in ep.get('lines', [])}
     if a.baris not in L: sys.exit(f'baris "{a.baris}" tidak ada. Yang ada: {", ".join(L) or "(kosong)"}')
     k = json.loads(Path(a.kamus).read_text('utf8')) if a.kamus else None
-    try: d = pasang(a.berkas, L[a.baris]['text'], f / 'audio/selected' / f'{a.baris}.wav', a.bahasa, ep['fps'], k.get('kamus', k) if k else None)
+    try: d = pasang(a.berkas, L[a.baris]['text'], f / 'audio/selected' / f'{a.baris}.wav', a.bahasa, ep['fps'], k.get('kamus', k) if k else None, a.terima_rendah)
     except (ValueError, FileExistsError) as e: sys.exit(str(e))
     print(f'{a.baris}: {d["sampel"] / SR:.2f} dtk, gerak mulut {d["mulut"]["mutu"]}. Berikutnya: node tools/direct.mjs --episode {a.episode}')

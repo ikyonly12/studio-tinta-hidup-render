@@ -1,4 +1,167 @@
 {
  "tokoh": {},
- "suara": {}
+ "suara": {
+  "elevenlabs/George": {
+   "gender": "laki-laki",
+   "umur": "dewasa",
+   "bahasa": "en",
+   "id": "JBFqnCBsd6RMkjVDRZzb"
+  },
+  "elevenlabs/Jessica": {
+   "gender": "perempuan",
+   "umur": "muda",
+   "bahasa": "en",
+   "id": "cgSgspJ2msm6clMCkdW9"
+  },
+  "elevenlabs/Harry": {
+   "gender": "laki-laki",
+   "umur": "muda",
+   "bahasa": "en",
+   "id": "SOYHLrjzK2X1ezoPC6cr"
+  },
+  "elevenlabs/Bill": {
+   "gender": "laki-laki",
+   "umur": "tua",
+   "bahasa": "en",
+   "id": "pqHfZKP75CvOlQylNhV4"
+  },
+  "elevenlabs/Liam": {
+   "gender": "laki-laki",
+   "umur": "muda",
+   "bahasa": "en",
+   "id": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "elevenlabs/Will": {
+   "gender": "laki-laki",
+   "umur": "muda",
+   "bahasa": "en",
+   "id": "bIHbv24MWmeRgasZH58o"
+  },
+  "elevenlabs/Lily": {
+   "gender": "perempuan",
+   "umur": "dewasa",
+   "bahasa": "en",
+   "id": "pFZP5JQG7iQjIQuC4Bku"
+  },
+  "elevenlabs/Matilda": {
+   "gender": "perempuan",
+   "umur": "dewasa",
+   "bahasa": "en",
+   "id": "XrExE9yKIg1WjnnlVkGX"
+  },
+  "elevenlabs/Valf": {
+   "gender": "laki-laki",
+   "umur": "muda",
+   "bahasa": "en",
+   "id": "loY1uopAz31XyhAEhNSa"
+  },
+  "elevenlabs/Chutki": {
+   "gender": "perempuan",
+   "umur": "anak",
+   "bahasa": "en",
+   "id": "Jr72SE8p9OcJmr8hyX0D"
+  },
+  "elevenlabs/Gudiya": {
+   "gender": "perempuan",
+   "umur": "anak",
+   "bahasa": "en",
+   "id": "e3FEEanj39p8QCSMe8iV"
+  },
+  "elevenlabs/Clara": {
+   "gender": "perempuan",
+   "umur": "muda",
+   "bahasa": "en",
+   "id": "Gm4V1CcdBcNIc6ixcwHO"
+  },
+  "elevenlabs/Alul": {
+   "gender": "laki-laki",
+   "umur": "dewasa",
+   "bahasa": "id",
+   "id": "4hS23Muwz8lyRmm6e832"
+  },
+  "elevenlabs/Anjani": {
+   "gender": "perempuan",
+   "umur": "muda",
+   "bahasa": "id",
+   "id": "52LXmmR0nGnIcDs1TL3f"
+  },
+  "elevenlabs/Arirang": {
+   "gender": "perempuan",
+   "umur": "dewasa",
+   "bahasa": "id",
+   "id": "GUayVlRERCW3lAyesWtW"
+  },
+  "elevenlabs/Arsal": {
+   "gender": "laki-laki",
+   "umur": "dewasa",
+   "bahasa": "id",
+   "id": "iosIJW5fLfXgUX0A76C9"
+  },
+  "elevenlabs/Baron": {
+   "gender": "laki-laki",
+   "umur": "dewasa",
+   "bahasa": "id",
+   "id": "gQQvBatMocMgEreeSqHb"
+  },
+  "elevenlabs/Tirta": {
+   "gender": "laki-laki",
+   "umur": "dewasa",
+   "bahasa": "id",
+   "id": "dgTSn4AlkvZkqa3gYPpC"
+  },
+  "elevenlabs/Mini": {
+   "gender": "perempuan",
+   "umur": "tua",
+   "bahasa": "id",
+   "id": "37ZTcFBU288KqDf2Y681"
+  },
+  "elevenlabs/Meraki": {
+   "gender": "perempuan",
+   "umur": "dewasa",
+   "bahasa": "id",
+   "id": "OKanSStS6li6xyU1WdXa"
+  },
+  "elevenlabs/Dhawa": {
+   "gender": "perempuan",
+   "umur": "muda",
+   "bahasa": "id",
+   "id": "XfCZjUv5sDvo6hkmjV6d"
+  },
+  "elevenlabs/Raihan": {
+   "gender": "laki-laki",
+   "umur": "muda",
+   "bahasa": "id",
+   "id": "c2RkS6PiHQTOV2e57rF5"
+  },
+  "elevenlabs/Ryan": {
+   "gender": "laki-laki",
+   "umur": "muda",
+   "bahasa": "id",
+   "id": "iFV5nnQxbIfbR6ypzV7J"
+  },
+  "elevenlabs/Samsul": {
+   "gender": "laki-laki",
+   "umur": "muda",
+   "bahasa": "id",
+   "id": "AfkBqzsATOuueGnLAvJi"
+  },
+  "elevenlabs/Cocol": {
+   "gender": "laki-laki",
+   "umur": "muda",
+   "bahasa": "id",
+   "id": "R86jddkroI9bJwXFfjsr"
+  },
+  "elevenlabs/Tigor": {
+   "gender": "laki-laki",
+   "umur": "dewasa",
+   "bahasa": "id",
+   "id": "sxYRUJ3RFLJ2dEsIEqsa"
+  },
+  "elevenlabs/Fikri": {
+   "gender": "laki-laki",
+   "umur": "dewasa",
+   "bahasa": "id",
+   "id": "uzkxbhFCx9Ni2LANf1zB"
+  }
+ }
 }

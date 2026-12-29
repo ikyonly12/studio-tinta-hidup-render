@@ -9,7 +9,9 @@ class MesinBelumAda(RuntimeError): pass
 class Mesin:
     """Kontrak adaptor. sintesis() -> (gelombang mono float, laju, potongan [(bunyi, mulai, akhir)] atau None)."""
     nama = versi = ''; bahasa = (); preset = ()
+    berbayar, sumber = False, 'penyelaras'
     def bobot(self): return {'model': None, 'suara': None}  # sha256 berkas bobot dan embedding
+    def bobot_untuk(self, preset): return self.bobot()
     def setelan(self): return {}
     def sintesis(self, teks, preset, seed, suhu, bahasa): raise NotImplementedError
 class PengisiUji(Mesin):
@@ -36,6 +38,10 @@ class Phonon(Mesin):
     nama, versi, bahasa = 'phonon-31m-en', 'belum-terpasang', ('en',)
     def sintesis(self, *a): raise MesinBelumAda('Phonon belum terpasang. Yang perlu diunduh: runtime github.com/gradium-ai/xn-ptts, model huggingface.co/gradium/phonon-31m-en (hanya bahasa Inggris), dan suara huggingface.co/gradium/phonon-voices. Sesudah itu isi kelas Phonon di engine/audio/suara.py.')
 MESIN = {m.nama: m for m in (PengisiUji, Phonon)}
+def mesin_bernama(n):
+    if n == 'elevenlabs': from .elevenlabs import ElevenLabs; return ElevenLabs()
+    if n not in MESIN: raise ValueError(f'mesin "{n}" tidak dikenal. Yang ada: {", ".join([*MESIN, "elevenlabs"])}')
+    return MESIN[n]()
 def baca_episode(p):
     """Sama dengan engine/director/baca.js: menerima BOM, UTF-16, dan pagar kode."""
     b = Path(p).read_bytes(); t = b.decode('utf-16' if b[:2] in (b'\xff\xfe', b'\xfe\xff') else 'utf-8-sig').strip()
@@ -43,12 +49,11 @@ def baca_episode(p):
     try: return json.loads(t)
     except json.JSONDecodeError as e: raise SystemExit(f'{Path(p).name} bukan JSON yang sah, periksa baris {e.lineno}. Jalankan tools/direct.mjs untuk penjelasannya.')
 def kunci(m, teks, preset, seed, suhu, bahasa):
-    isi = {'mesin': m.nama, 'versi': m.versi, 'bobot': m.bobot(), 'preset': preset, 'teks': teks, 'bahasa': bahasa, 'seed': seed, 'suhu': suhu, 'setelan': m.setelan(), 'olah': VERSI_OLAH, 'format': 'wav-pcm24-48000-mono'}
+    isi = {'mesin': m.nama, 'versi': m.versi, 'bobot': m.bobot_untuk(preset), 'preset': preset, 'teks': teks, 'bahasa': bahasa, 'seed': seed, 'suhu': suhu, 'setelan': m.setelan(), 'olah': VERSI_OLAH, 'format': 'wav-pcm24-48000-mono'}
     return hashlib.sha256(json.dumps(isi, sort_keys=True, ensure_ascii=False).encode('utf8')).hexdigest(), isi
-def buat(teks, tujuan, mesin='uji', preset='netral', seed=1, suhu=0.3, bahasa='*', fps=24, cache=None):
+def buat(teks, tujuan, mesin='uji', preset='netral', seed=1, suhu=0.3, bahasa='*', fps=24, cache=None, izin_kredit=False):
     """Hasilkan satu take. `tujuan` harus belum ada."""
-    if mesin not in MESIN: raise ValueError(f'mesin "{mesin}" tidak dikenal. Yang ada: {", ".join(MESIN)}')
-    m = MESIN[mesin](); tujuan = Path(tujuan); cache = Path(cache or AKAR / 'cache/suara')
+    m = mesin_bernama(mesin); tujuan = Path(tujuan); cache = Path(cache or AKAR / 'cache/suara')
     if '*' not in m.bahasa and bahasa not in m.bahasa: raise ValueError(f'mesin "{mesin}" tidak mendukung bahasa "{bahasa}". Yang didukung: {", ".join(m.bahasa)}')
     if m.preset and preset not in m.preset: raise ValueError(f'preset "{preset}" tidak dikenal. Yang ada: {", ".join(m.preset)}')
     samping = tujuan.with_suffix('.json')
@@ -56,11 +61,12 @@ def buat(teks, tujuan, mesin='uji', preset='netral', seed=1, suhu=0.3, bahasa='*
         if p.exists(): raise FileExistsError(f'{p} sudah ada; take tidak pernah ditimpa. Pakai nama lain.')
     k, isi = kunci(m, teks, preset, seed, suhu, bahasa); simpan = cache / f'{k}.wav'; meta = cache / f'{k}.json'; kena = simpan.exists() and meta.exists()
     if not kena:
+        if m.berbayar and not izin_kredit: raise ValueError(f'{mesin} memakai kredit ({len(teks)} huruf). Pakai python -m engine.audio.{mesin} dengan --pakai-kredit sesudah pengguna setuju.')
         y, sr, pot = m.sintesis(teks, preset, seed, suhu, bahasa)
         if sr != S.SR: y = S.resample(y, sr)
         cache.mkdir(parents=True, exist_ok=True); s = cache / f'{k}.{os.getpid()}.tmp.wav'; sf.write(s, y, S.SR, 'PCM_24'); os.replace(s, simpan)
-        meta.write_text(json.dumps({'kunci': k, 'masukan': isi, 'laju': S.SR, 'sampel': len(y), 'potongan': pot, 'sumberPotongan': 'pasti-sintetis' if mesin == 'uji' else ('penyelaras' if pot else None), 'sha256': hashlib.sha256(simpan.read_bytes()).hexdigest()}, ensure_ascii=False, indent=1), 'utf8')
-    d = json.loads(meta.read_text('utf8')); x, sr = sf.read(simpan); d['mulut'] = viseme.jejak(x, sr, fps, d['potongan']); tujuan.parent.mkdir(parents=True, exist_ok=True)
+        meta.write_text(json.dumps({'kunci': k, 'masukan': isi, 'laju': S.SR, 'sampel': len(y), 'potongan': pot, 'sumberPotongan': 'pasti-sintetis' if mesin == 'uji' else (m.sumber if pot else None), 'sha256': hashlib.sha256(simpan.read_bytes()).hexdigest()}, ensure_ascii=False, indent=1), 'utf8')
+    d = json.loads(meta.read_text('utf8')); x, sr = sf.read(simpan); d['mulut'] = viseme.jejak(x, sr, fps, d['potongan']); d['mulut']['mutu'] = 'huruf-berwaktu' if d['sumberPotongan'] == 'huruf-berwaktu' else d['mulut']['mutu']; tujuan.parent.mkdir(parents=True, exist_ok=True)
     with open(tujuan, 'xb') as f, open(simpan, 'rb') as g: shutil.copyfileobj(g, f)  # 'x' gagal bila proses lain mendahului
     with open(samping, 'x', encoding='utf8') as f: json.dump(d, f, ensure_ascii=False, indent=1)
     return {**d, 'dariCache': kena, 'berkas': str(tujuan)}

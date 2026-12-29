@@ -1,6 +1,6 @@
 {
  "paket": "studio-tinta-hidup",
- "versi": "1.0.0",
+ "versi": "1.6.0",
  "gaya": "style-03 \"Tinta Hidup\"",
  "aturan": "ZIP INI ADALAH PANDUAN, MESIN, DAN REFERENSI GAYA — BUKAN TEMPLATE SCENE.",
  "statusPakai": {
@@ -15,20 +15,20 @@
   {
    "p": ".github/workflows/render.yml",
    "jenis": "mesin",
-   "byte": 4095,
-   "sha256": "1dc8a5644dd995aca0de303470b22aabe35d15e334387d979bb4063a1890b08a"
+   "byte": 4311,
+   "sha256": "1950bd9341cc35694f09c3376d679be90cc0e09ce50ad676f06a3b4e30e56d90"
   },
   {
    "p": ".gitignore",
    "jenis": "mesin",
-   "byte": 62,
-   "sha256": "4f09cf9a9b985bcc96fd1419f7941c9e74e2398bde5a7a76a736b89a63ae48e5"
+   "byte": 69,
+   "sha256": "ed84ea1c2f4497fd494da4e21b07ec2b1952751cec7119e29b00eb0d79702125"
   },
   {
    "p": "CHANGELOG.md",
    "jenis": "panduan",
-   "byte": 534,
-   "sha256": "a62eda8d581ce838f72f8ca5728a35af66fa495a6662cb7688a1214cab6d94a3"
+   "byte": 6422,
+   "sha256": "cd52b9c5ffacb016eccc736fb43714351a38fb6b456343e03f6b35f028992f29"
   },
   {
    "p": "LICENSES.md",
@@ -39,32 +39,32 @@
   {
    "p": "PACKAGE-MAP.md",
    "jenis": "panduan",
-   "byte": 5226,
-   "sha256": "b1bcb14290bd857348635a199b2817a3636b08c88fc852d14f9df566bb6b6dc7"
+   "byte": 7158,
+   "sha256": "da101ab732a144180de514b522f1927d2cbc96d003a96cd78f904ba5ca56f6d4"
   },
   {
    "p": "PROMPT-MUSE.md",
    "jenis": "panduan",
-   "byte": 3363,
-   "sha256": "c7bed36a66da68c4c695980f5defd60c722d10c2056a80a3e556afdf00bbd7d5"
+   "byte": 2568,
+   "sha256": "59a6c5711d8c39d969f49416230c54b2e57a4f8efc0067f4e2e6ccbefc219907"
   },
   {
    "p": "README.md",
    "jenis": "panduan",
-   "byte": 4149,
-   "sha256": "0f82607a48ded7071730366806c75a59d1bfbbcad61d0a8d71a37440b7422022"
+   "byte": 5357,
+   "sha256": "ee1a4887e7181449cd6c7b04a5bac1a64cbbdc749c620a36002d74c1afffe0b5"
   },
   {
    "p": "SKILL.md",
    "jenis": "panduan",
-   "byte": 4508,
-   "sha256": "94c54a3fda55f4007e60dc3231b177aa7f982137e1ed6ba65b3a0b239e33b63f"
+   "byte": 6181,
+   "sha256": "a2dd5dcca1891602f2074e5197a196302bd761a2e4854d0936f2bdb5d1eb29cd"
   },
   {
    "p": "VERSION",
    "jenis": "mesin",
    "byte": 6,
-   "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+   "sha256": "cb1d9a30bc4ab8a397f39b7d786bb82aca0b816077eefc35d7c822017d75f6a5"
   },
   {
    "p": "assets/licenses.csv",
@@ -1167,74 +1167,80 @@
   {
    "p": "docs/ADEGAN-DARI-NOL.md",
    "jenis": "panduan",
-   "byte": 9177,
-   "sha256": "7501c85fd2af0687bcdaccc84b1128f70f555af8094f1748f0445fe51387f5cf"
+   "byte": 16252,
+   "sha256": "9f48558c1e257f58e32e16a723f46e240b04c0b269633e500e32b09032b1d6ca"
   },
   {
    "p": "docs/API.md",
    "jenis": "panduan",
-   "byte": 7442,
-   "sha256": "f6e6d9bce171efdca979cf2ef6f62ce0c0d4fa6d6f46bfe9fd50b947c3f7f47d"
+   "byte": 11027,
+   "sha256": "7fb4caa8f3f7c53719a88edaf3e8fd5271e2a1dc154c071180af3364cc4ab615"
   },
   {
    "p": "docs/AUDIO.md",
    "jenis": "panduan",
-   "byte": 5627,
-   "sha256": "b0c4d16fe0438d025f81ae01075154ead007b7813374eea275c01bd849c49b24"
+   "byte": 8134,
+   "sha256": "ec4625ad68538bf348f014820010af1563aaa9bc6361ba12d48c122b17238bbe"
   },
   {
    "p": "docs/BATASAN.md",
    "jenis": "panduan",
-   "byte": 1319,
-   "sha256": "195b6d5155fdca61d5fbedf8de7e769c407a6b1ea993fed5b6558ab8ae2249e0"
+   "byte": 4145,
+   "sha256": "736cc773589d96e74864a7781a61637caa8d9036b6ce9d58ddb4c5d37479b035"
   },
   {
    "p": "docs/BEDAH-NASKAH.md",
    "jenis": "panduan",
-   "byte": 5485,
-   "sha256": "622cc4a9f31fa129018ae25bcc5615e58b10f1b9eee19620b841c3ace519b3b3"
+   "byte": 7790,
+   "sha256": "b8ff8da5c3ec550c8d4a480bb4a5d1462accbf4c43e782571cc390308dfa6b8e"
   },
   {
    "p": "docs/BENCHMARK.md",
    "jenis": "panduan",
-   "byte": 1820,
-   "sha256": "194d13914a5a65b5f48e6bc79f1804b59b9621dd01f527fcc6e813f545d05cee"
+   "byte": 5323,
+   "sha256": "ac7e01eb87aaa035f89afe14717109cd70ed33095a1c8caa8c74f629f0421d3a"
   },
   {
    "p": "docs/CERITA.md",
    "jenis": "panduan",
-   "byte": 5601,
-   "sha256": "498671fdb2a3e580fb4c87a5e4ec7097423a03006f23721d6fd20dabb6a4a167"
+   "byte": 6843,
+   "sha256": "6d6c0919e616a6c3c2187967ad241e6168049d798215889f455137d5d07d88c7"
   },
   {
    "p": "docs/GAYA.md",
    "jenis": "panduan",
-   "byte": 5563,
-   "sha256": "3ae81ea7570a4e19f8e653781d96ca8f032474c5b4ccdca8f586e67efe56cb93"
+   "byte": 6139,
+   "sha256": "0a9e5a001f8acd80a05790f47e4edbeb2b1d5288a39ba21e6cc95a654109eb15"
   },
   {
    "p": "docs/MASALAH.md",
    "jenis": "panduan",
-   "byte": 2611,
-   "sha256": "a74c543a741cf7b4c6fef60b090d484b4805f4f9553a330087cbccf69b7ff640"
+   "byte": 5616,
+   "sha256": "32fe0ac6199aad5394ab00943e6396058dd21d99e6fb4b8f785c8e44743fafda"
   },
   {
    "p": "docs/MUTU.md",
    "jenis": "panduan",
-   "byte": 2757,
-   "sha256": "42a3910b8dc84c3cb05942ed7ede3fa96366bd912371371d8d2c0f793e93f1e3"
+   "byte": 3876,
+   "sha256": "63cf8fb10d2dad0e1d7778f5a031e4e4de201ac85a07af5a6b6000943ac0790b"
+  },
+  {
+   "p": "docs/PRODUKSI-CEPAT.md",
+   "jenis": "panduan",
+   "byte": 6628,
+   "sha256": "526d854d62f454a556371036007ff71f8cfcb5a70917eb788e11875cba850b40"
   },
   {
    "p": "docs/RENDER.md",
    "jenis": "panduan",
-   "byte": 3630,
-   "sha256": "b65acc8c3e049f87b24550bd6daf748f1668a5b4f941c972d4428abca7c90738"
+   "byte": 7161,
+   "sha256": "af90bcb669fc278fc60fcdc55c33858183d47bef64cb5c3ab20b0120e3b8a8e0"
   },
   {
    "p": "docs/SUTRADARA.md",
    "jenis": "panduan",
-   "byte": 8937,
-   "sha256": "41a8c115b8882e1aa9660e3a4b5242a7239da63e8831e01f3dceb102a1c86be7"
+   "byte": 10651,
+   "sha256": "401b4dd60568184573c5423da0ba24beb8be4c648548ef602596548c71d39f81"
   },
   {
    "p": "docs/TOKOH.md",
@@ -1255,6 +1261,12 @@
    "sha256": "07c77541415e321add40296a1b5bfa6cb3aef5bf0f00fa911c6368517e92bd32"
   },
   {
+   "p": "engine/audio/elevenlabs.py",
+   "jenis": "mesin",
+   "byte": 8962,
+   "sha256": "9c7c6733b26a89860e49f6e2f9d526471d44f097798f01b7971ffc08e33bfc91"
+  },
+  {
    "p": "engine/audio/katalog.json",
    "jenis": "mesin",
    "byte": 5968,
@@ -1263,8 +1275,8 @@
   {
    "p": "engine/audio/mix.py",
    "jenis": "mesin",
-   "byte": 10396,
-   "sha256": "95b3a5aed001e3d2c24262dc8eb3ba795c53430c8da34306e9f7255f7c825648"
+   "byte": 11147,
+   "sha256": "bf5f6235aa50296d5b3a0df30c53eef21f0f521906103ced1831f202eadb7125"
   },
   {
    "p": "engine/audio/mulut.mjs",
@@ -1281,8 +1293,8 @@
   {
    "p": "engine/audio/rekaman.py",
    "jenis": "mesin",
-   "byte": 6216,
-   "sha256": "ae44fe18579848402931fbf062263fe8e6d053b73f4b392f9f2cef9c856e13e4"
+   "byte": 7067,
+   "sha256": "1fa7d782c10b939b2f24684cb9cc174fee9fb8c054c500ddd0dd874a284d6f4b"
   },
   {
    "p": "engine/audio/sintesis.py",
@@ -1299,8 +1311,8 @@
   {
    "p": "engine/audio/suara.py",
    "jenis": "mesin",
-   "byte": 7287,
-   "sha256": "babfe9e42e562ee8850e08142d4174e695f1229781af018ee6d6e8e17ee1322b"
+   "byte": 7851,
+   "sha256": "74efa1224f58477df461bb0f480b2cfbe77a922733f703c356e9d47aa17a98b7"
   },
   {
    "p": "engine/audio/viseme.py",
@@ -1311,14 +1323,20 @@
   {
    "p": "engine/camera/bidik.js",
    "jenis": "mesin",
-   "byte": 5086,
-   "sha256": "af01e256029a71d4fc1332f3e28468aee540ec08c8ec3d52a1449989d4497332"
+   "byte": 7652,
+   "sha256": "45db53c4f793aa787693c9a106c1c53977e0f3bc88772e315ffb20aa3dd08609"
   },
   {
    "p": "engine/camera/bingkai.js",
    "jenis": "mesin",
    "byte": 7617,
    "sha256": "081a2b847de03e12dc9be1532deb2f9dc16dce7f1479bb365a48f6a7ebdbd186"
+  },
+  {
+   "p": "engine/camera/cari.js",
+   "jenis": "mesin",
+   "byte": 3620,
+   "sha256": "614d773b63bae40616aba8033889eb602208423abfe05ad90097a5d1324a271c"
   },
   {
    "p": "engine/characters/aktor-aksi.js",
@@ -1329,8 +1347,8 @@
   {
    "p": "engine/characters/aktor.js",
    "jenis": "mesin",
-   "byte": 8441,
-   "sha256": "b0c9a261dcb160e542e91d829933c406613f3e2c52cd033497179b482c40ee66"
+   "byte": 9202,
+   "sha256": "c52a105adf262b9220d17032ba3e4eba97bcfbc2e8154a179489999a88f6db33"
   },
   {
    "p": "engine/characters/ekspresi-tinta.js",
@@ -1347,8 +1365,8 @@
   {
    "p": "engine/characters/kuas.js",
    "jenis": "mesin",
-   "byte": 37713,
-   "sha256": "00585c59067a6cb4f422a5956ec83ce77517b564b093c9e86568b6c6386888d5"
+   "byte": 42531,
+   "sha256": "e3f335d6a2b13f609fd8f9c23ad27b44c8324a399d4c936ee4e0a6854f70684b"
   },
   {
    "p": "engine/characters/pergelangan.js",
@@ -1359,14 +1377,14 @@
   {
    "p": "engine/characters/profil.json",
    "jenis": "mesin",
-   "byte": 31,
-   "sha256": "591a8e9e8e64dd46a938b6d29d7c934f13e0d7a2813aec7c13292b1ed3ccdccc"
+   "byte": 3432,
+   "sha256": "993b1e3b101f3a70130082ff4206fbffc418e1d94b7fba691ab24bd889b2b429"
   },
   {
    "p": "engine/characters/tangan.js",
    "jenis": "mesin",
-   "byte": 2295,
-   "sha256": "f9d292d95c9128ede7f65acc85840f64f7e2a5e46cc41af1439b0ce9fab92244"
+   "byte": 2984,
+   "sha256": "88f612a1ed42ebd1b500e9d8c24f92dcc3583b64d3a8f9cc134457b706be2503"
   },
   {
    "p": "engine/characters/tengkorak.js",
@@ -1377,8 +1395,8 @@
   {
    "p": "engine/core/bentuk.js",
    "jenis": "mesin",
-   "byte": 6288,
-   "sha256": "2b4ac5b75f5dad73a4f6a2b4193e40eba82e1a57b6439bfeb3f254d435bd4930"
+   "byte": 6333,
+   "sha256": "0c53d4211d2a9bd733ceb9a65859248385b7996a20998bf209fad127548e4089"
   },
   {
    "p": "engine/core/util.js",
@@ -1399,16 +1417,40 @@
    "sha256": "fb3330f5f9f5ff9d16ad329271ae08a3d92cc9147a4f244f0f682131699f373c"
   },
   {
+   "p": "engine/director/bagian.js",
+   "jenis": "mesin",
+   "byte": 2178,
+   "sha256": "c5bbbfdaf39b405912544ad1f515479baa955e217602ca984b3621cea8205625"
+  },
+  {
    "p": "engine/director/bunyi.js",
    "jenis": "mesin",
    "byte": 10621,
    "sha256": "a631901dbca7bf1cd7002f34bcbca23c797c01b74fb0404dd96d2d9aab16c46e"
   },
   {
+   "p": "engine/director/cerita.js",
+   "jenis": "mesin",
+   "byte": 8476,
+   "sha256": "6b87a70371bc0e6bc9581787b38515b37390212aaf3a3185ccacb204b5b52af5"
+  },
+  {
    "p": "engine/director/format.json",
    "jenis": "mesin",
    "byte": 1607,
    "sha256": "926b1289e81c25f53f2ae0e2dfc5943ee0859c2061f9c403a46c7612f057c6aa"
+  },
+  {
+   "p": "engine/director/interaksi.js",
+   "jenis": "mesin",
+   "byte": 2065,
+   "sha256": "0ae66c726fb32916dfafdd3711d8bd681ba0a4557b4f891e3408b8fc351eca61"
+  },
+  {
+   "p": "engine/director/kartu.js",
+   "jenis": "mesin",
+   "byte": 7236,
+   "sha256": "cb3a58f177484cc9989fe9cc74c1d05d4d744d209c025c3722ec5f450677af69"
   },
   {
    "p": "engine/director/kontak.js",
@@ -1425,14 +1467,14 @@
   {
    "p": "engine/director/naskah.js",
    "jenis": "mesin",
-   "byte": 6991,
-   "sha256": "07690263f027b63edb8021f06748cdb72a5130e199779d6bc1236836d5ff3e81"
+   "byte": 8032,
+   "sha256": "87869377c68655556f99983d48b9f8aeabeb2ea7759feb78e10e5f1637ce33bf"
   },
   {
    "p": "engine/director/pembedahan.js",
    "jenis": "mesin",
-   "byte": 7996,
-   "sha256": "5024f2ced98cc577199c3bfcc355495cc4efc6aadcd9dfcd2ca0c265b9789320"
+   "byte": 10459,
+   "sha256": "fde4349a0230d675c62c98c68fc167fdbb6ef31404a79fa17a2395ed2e26080c"
   },
   {
    "p": "engine/director/registry.js",
@@ -1441,10 +1483,16 @@
    "sha256": "7ac8f2c572b241640247a6232b4731f1379c3fce31961152219bacb77693ae28"
   },
   {
+   "p": "engine/director/registry/uji-benda.json",
+   "jenis": "mesin",
+   "byte": 7501,
+   "sha256": "8fcb728026b2cabeed58198d12e8cbef326bab36ee5cec447273a5833961d352"
+  },
+  {
    "p": "engine/director/registry/uji-mesin.json",
    "jenis": "mesin",
    "byte": 1791,
-   "sha256": "2955b17d8d93c7fb681128a02007812e08066a74b29b01123912ed1cade9cdff"
+   "sha256": "b3201a1678fe17745d90dbacb6f981d11a0e9f9158cbc6b65dfe69ed318b5e9d"
   },
   {
    "p": "engine/director/sambungan.js",
@@ -1461,8 +1509,8 @@
   {
    "p": "engine/director/sutradara.js",
    "jenis": "mesin",
-   "byte": 31522,
-   "sha256": "fe546d91967413d6ecbee6c87923af1f4f100adaa1ab8965536f6d7b1ae02760"
+   "byte": 33657,
+   "sha256": "34082ec77733ce818611d7f2ffa0a51c8dce4a27a17a1d324f22e40d4dd282ff"
   },
   {
    "p": "engine/director/transisi.js",
@@ -1555,10 +1603,40 @@
    "sha256": "cb730f41a53879ff78de3934f6a26a843848191b8f173a8bbf9219ec4ad42c92"
   },
   {
+   "p": "engine/panggung/gestur.js",
+   "jenis": "mesin",
+   "byte": 6318,
+   "sha256": "468a4cdaec680796d37417aee20c6509f56f904b8e016dddcacf1897718fbe6a"
+  },
+  {
+   "p": "engine/panggung/milik.js",
+   "jenis": "mesin",
+   "byte": 18984,
+   "sha256": "4e52b730ca31fd0bdeb5d3b4f04a4021c192f67f3baa92913fd7dece22db3725"
+  },
+  {
    "p": "engine/panggung/panggung.js",
    "jenis": "mesin",
-   "byte": 7711,
-   "sha256": "546259f3ce8ae8891c0156d03483c9316ccb7a4d5f9c04dd61ce0ad045d69aef"
+   "byte": 15337,
+   "sha256": "4db773006833dda724b883c4b09a264b91e304b6281a9e76135373e3c7ffc8eb"
+  },
+  {
+   "p": "engine/panggung/serpih.js",
+   "jenis": "mesin",
+   "byte": 1272,
+   "sha256": "5d551a583be5694255f356a43876c56b7ee03d149a816152bee738bfd70b9b49"
+  },
+  {
+   "p": "engine/panggung/suasana.js",
+   "jenis": "mesin",
+   "byte": 1666,
+   "sha256": "793faaac7666a536934c7956ed2e7491a4a486cf645e5b8faecd228942a5c7f1"
+  },
+  {
+   "p": "engine/panggung/tembus.js",
+   "jenis": "mesin",
+   "byte": 12086,
+   "sha256": "c6acb65394b408a63058afcf40e3853e3aa396ecae9c206663ad4b513aadb9ab"
   },
   {
    "p": "engine/render/Root.jsx",
@@ -1575,8 +1653,8 @@
   {
    "p": "engine/render/tinta.js",
    "jenis": "mesin",
-   "byte": 24638,
-   "sha256": "955a5ecb1159af97dede94989f86c1c85fa61c5c19d1e858a44a37801d188429"
+   "byte": 38876,
+   "sha256": "ff3e35c3e9d021657d5653b52c94efddfbaa6a5fdb5e465f15e17b6550e59c99"
   },
   {
    "p": "engine/world/kehidupan.js",
@@ -1591,22 +1669,28 @@
    "sha256": "f38e4e5c9fa4cfb31d4136a66d33b598b789d3f627fcd37b5abe5c937f838255"
   },
   {
+   "p": "engine/world/lingkungan.js",
+   "jenis": "mesin",
+   "byte": 25767,
+   "sha256": "8319261b47b6172f0e390439f223638817e9e7ddf5c92fac6067870fcb8c5cc1"
+  },
+  {
    "p": "engine/world/perangkat.js",
    "jenis": "mesin",
-   "byte": 8084,
-   "sha256": "f3b84b9dda58813a20377c0e9c9568716e522a5d15a91ecd2538821f5ddc797a"
+   "byte": 7525,
+   "sha256": "2cf087d791fe384e20f87f516cab710c5f7d52df3d152b3982fb0f69d787e5ce"
   },
   {
    "p": "package-lock.json",
    "jenis": "mesin",
    "byte": 138757,
-   "sha256": "bd57578978f4c5e6a85a587201b8d50542fd7a6b968423c675c1bc750b26c78f"
+   "sha256": "40c5279832596fd8a1d24dfe455e51da4a365e3a522fd59276b58a6de8837b39"
   },
   {
    "p": "package.json",
    "jenis": "mesin",
    "byte": 718,
-   "sha256": "7b163706f1391f42835f65a2ab60a7a2283a36cde6d42f43da147729e982f163"
+   "sha256": "9d455c77e3c2184f862d1123ecf7bf10a4d9a67ff8d6769fefd6c11bbc97c80e"
   },
   {
    "p": "requirements.txt",
@@ -1615,10 +1699,28 @@
    "sha256": "38358cfdacc278b9940c2c3a9fadb7683d01979f246739b830548968dc989ef5"
   },
   {
+   "p": "scenes/uji-benda/adegan.js",
+   "jenis": "acuan",
+   "byte": 6063,
+   "sha256": "66d8073118a75bd2b2eade82b9b26f4563cac0a3ae5996e8af7fadc6669737ec"
+  },
+  {
+   "p": "scenes/uji-benda/stage.js",
+   "jenis": "acuan",
+   "byte": 131,
+   "sha256": "d54fc63872779aa884f1990ee1be2f27633bd222da191fbc0ec2ec365b58e9eb"
+  },
+  {
+   "p": "scenes/uji-benda/varian.js",
+   "jenis": "acuan",
+   "byte": 185,
+   "sha256": "7b146f597da9a699fe6684ee7b13caf9c86779eb8704e8b15a05494617bdd65d"
+  },
+  {
    "p": "scenes/uji-mesin/adegan.js",
    "jenis": "acuan",
-   "byte": 3603,
-   "sha256": "14fce5ec18c928bd40922fae56f24bd45ec4ec4e1ae573cb5a340c4faa5d3858"
+   "byte": 3448,
+   "sha256": "21e4806945e5791fb74d53218d26eb7b40ca247b755de304e983859a275b8aec"
   },
   {
    "p": "scenes/uji-mesin/stage.js",
@@ -1645,6 +1747,12 @@
    "sha256": "0991557026c1ad8c243b348c707c3bc507e557dbf2b67e7cfb9462f4c0dedda7"
   },
   {
+   "p": "tests/fixtures/chrome-tiruan.mjs",
+   "jenis": "uji",
+   "byte": 1492,
+   "sha256": "daeaafaa00879ebdea4d922f11b2f4a9e4048b200c45b9b4b1c57c074d6d968b"
+  },
+  {
    "p": "tests/fixtures/dialog.json",
    "jenis": "uji",
    "byte": 2690,
@@ -1657,10 +1765,52 @@
    "sha256": "e6d651192fef32d834df9d8e0f46bc5f7919cd3c3fec4244c990983e477f9b52"
   },
   {
+   "p": "tests/unit/benda.test.mjs",
+   "jenis": "uji",
+   "byte": 9114,
+   "sha256": "8853cb7f9a48ec44e24d26dafce65971ee0e75d09286565187e2bbf8cbc1afa8"
+  },
+  {
+   "p": "tests/unit/cerita.test.mjs",
+   "jenis": "uji",
+   "byte": 9633,
+   "sha256": "afe5297464d04fb08ed959076211f39a8a9cd3319a9aba5f5a2ee2d5d5ad40d6"
+  },
+  {
+   "p": "tests/unit/gestur.test.mjs",
+   "jenis": "uji",
+   "byte": 9262,
+   "sha256": "04b63c3a073a242db4ca1f49186b9b84c72301105f69c38905f47bb0dc297e19"
+  },
+  {
+   "p": "tests/unit/halaman.test.mjs",
+   "jenis": "uji",
+   "byte": 6835,
+   "sha256": "4d52bf91bdcdaab1881308fba5c4f8db5119e83e33bcaba8b3dbb3d80308d467"
+  },
+  {
    "p": "tests/unit/kain.test.mjs",
    "jenis": "uji",
    "byte": 2460,
    "sha256": "ca88fa83a8870197d4e550bdeee9be5f4310104d91be8c7ab87d3732ea1a7dff"
+  },
+  {
+   "p": "tests/unit/kartu.test.mjs",
+   "jenis": "uji",
+   "byte": 4500,
+   "sha256": "3b4c54f9a90432454c9cf40867929e2e80ea06a4b39b542ec4f778934fd86d48"
+  },
+  {
+   "p": "tests/unit/kebocoran.test.mjs",
+   "jenis": "uji",
+   "byte": 3251,
+   "sha256": "092a700bb1e9553376e22e4bffff677a0b5db7c48a89344647ded4e4a4b6b0ea"
+  },
+  {
+   "p": "tests/unit/lingkungan.test.mjs",
+   "jenis": "uji",
+   "byte": 2736,
+   "sha256": "ad622176566e45e9101679b7ad8807f97c19b770ea4afd3f561111b2fc68487d"
   },
   {
    "p": "tests/unit/luwes.test.mjs",
@@ -1681,16 +1831,34 @@
    "sha256": "6b4e53fd0c741361cd006978f3f9a71a802f3c3f81e9186a7f0d78204b37a7af"
   },
   {
+   "p": "tests/unit/segar.test.mjs",
+   "jenis": "uji",
+   "byte": 3487,
+   "sha256": "da1d71664604bcf3407022b206102ef2fbab149b3c3267bff292571877d25e91"
+  },
+  {
    "p": "tests/unit/test_audio.py",
    "jenis": "uji",
    "byte": 5341,
    "sha256": "991d05212a7e74517b8ac920ce092f2b318bab1656d4ed02e3411b15b257fb41"
   },
   {
+   "p": "tests/unit/test_elevenlabs.py",
+   "jenis": "uji",
+   "byte": 4760,
+   "sha256": "19761a11c229d0a9d407a4fe27a29444f24f4a262d9d8be7c967dcb56932a1be"
+  },
+  {
    "p": "tests/unit/test_rekaman.py",
    "jenis": "uji",
-   "byte": 3494,
-   "sha256": "7a7da7366650042883e1e396b7994b177612a20f2ae98b601b85dfda52f68a36"
+   "byte": 4086,
+   "sha256": "0f967758c820094738472ab9046b90e197044d4a323658dfb2daf549c6aa5b7c"
+  },
+  {
+   "p": "tests/unit/test_sejajar.py",
+   "jenis": "uji",
+   "byte": 1059,
+   "sha256": "71bc84e0e357f45cb9e0094a5238956982f85fdcb3726e7297e16819a57f7137"
   },
   {
    "p": "tests/unit/test_skor.py",
@@ -1725,14 +1893,20 @@
   {
    "p": "tools/_antre.mjs",
    "jenis": "alat",
-   "byte": 1141,
-   "sha256": "36f5630f4cce24e387d74b5c5fee2560f8202d2a688d9575678a3fe3b816ead1"
+   "byte": 3789,
+   "sha256": "ffc5feab688f0998da1285c6225488b91872a7a6c0381f7dbace9229468e958e"
   },
   {
    "p": "tools/_bedah.mjs",
    "jenis": "alat",
-   "byte": 893,
-   "sha256": "bf356ff1a3b7dbbda010e388af0937b954ad30cffd0788f746073ed98eed7cc7"
+   "byte": 3050,
+   "sha256": "cde77b926be2d252401870d4e840b790960d3ea468e6f69e877ae3480d7171d8"
+  },
+  {
+   "p": "tools/_catat.mjs",
+   "jenis": "alat",
+   "byte": 1131,
+   "sha256": "a3af89e5173f585a7168b9c01b44e2e36c953968129ad34fef42d24009a73bdf"
   },
   {
    "p": "tools/_chrome.mjs",
@@ -1741,46 +1915,82 @@
    "sha256": "bbd7bae3926959ba97fcd5ffd1dbfe1ed4ad69de74896b30fef124837533a8e1"
   },
   {
+   "p": "tools/_gl_palsu.mjs",
+   "jenis": "alat",
+   "byte": 1687,
+   "sha256": "286b51a8b1d5a1c78beed8896bdaeb20bf9fa91ef9d0af697f23b5cf4fddb9f6"
+  },
+  {
+   "p": "tools/_halaman.mjs",
+   "jenis": "alat",
+   "byte": 8163,
+   "sha256": "1e725708dfe8bb69d6d267cf159713870ac7ad73687dd72ad346cfb4f66e9576"
+  },
+  {
+   "p": "tools/_kiriman.mjs",
+   "jenis": "alat",
+   "byte": 2712,
+   "sha256": "32b183c99d48fdd3a2820ed1eab9d49903848bae6fe36cb99e6a4d4a97ab4b3f"
+  },
+  {
+   "p": "tools/_segar.mjs",
+   "jenis": "alat",
+   "byte": 3269,
+   "sha256": "585dfa1dad57dc90cfaef5f9a9eb60cbe9152f20bd3276d02e568f7978a65f97"
+  },
+  {
    "p": "tools/_sidik.mjs",
    "jenis": "alat",
-   "byte": 7659,
-   "sha256": "808fe2ee0f86b30e1ddd723df0b858034b30acee3dac65bcdafcc196c84eadd3"
+   "byte": 7906,
+   "sha256": "f6064c403dfed2c2069bbde0937e87da9f30c133a8c61c6bbf5bf75d06e17ab5"
   },
   {
    "p": "tools/_ukur_node.mjs",
    "jenis": "alat",
-   "byte": 2965,
-   "sha256": "90ae2790a265b8f20b48cafe662d93807e751d3c2219d46ebffa558cf42c7058"
+   "byte": 1467,
+   "sha256": "5f2ba44ddc71f16422e257db269902f643a294ae06b110c4e5c4236dd9671336"
   },
   {
    "p": "tools/_umum.mjs",
    "jenis": "alat",
-   "byte": 1576,
-   "sha256": "a3576a25071fd73b6a77007ddaf27421235b0ac2c76394b8437aa3544a5febf0"
+   "byte": 3493,
+   "sha256": "55a4d1b6beebbbd3d4f0c125ee237b4ec684020991edab4e81eccc77623e797d"
   },
   {
    "p": "tools/adegan_baru.mjs",
    "jenis": "alat",
-   "byte": 1896,
-   "sha256": "19e111588c837022ef8a752e7699df147146daf3ac5e443f8871daca098f4030"
+   "byte": 2129,
+   "sha256": "ef6209476d69061eb1fdbf79f9310ca5484bd6a1ac328b45dcc5c3291808e31a"
   },
   {
    "p": "tools/animatic.mjs",
    "jenis": "alat",
-   "byte": 8139,
-   "sha256": "bb683b60610e5614f2dcca1de2b67e50601872762a9b77c61a209bf8f37339ea"
+   "byte": 9645,
+   "sha256": "118b8152765181e171820535cfd397d0c51be6157e10bf209981ce2e37f41679"
   },
   {
    "p": "tools/bedah_naskah.mjs",
    "jenis": "alat",
-   "byte": 2075,
-   "sha256": "7da9cbfcbb1a8e6ac12a57f17915371f790549cc641efcafe1959c0fbbfce790"
+   "byte": 2456,
+   "sha256": "a7e49fed76433d73fbbcaf358f10e54c5114b724905142df0923c47a92b3d0e2"
   },
   {
    "p": "tools/biaya.mjs",
    "jenis": "alat",
-   "byte": 3119,
-   "sha256": "6176e195c2a494fc5c402d9a07a649d7b98b8b159a16d15264e4e52c856362cb"
+   "byte": 3113,
+   "sha256": "a23dfaf70d532837270f15c7a62f03e45b96ba775b58a0dba62be30b057d928d"
+  },
+  {
+   "p": "tools/cari_kamera.mjs",
+   "jenis": "alat",
+   "byte": 5424,
+   "sha256": "599cbe439cce10ca0fe19ebce8ae2d054c835951f3bb9611a4a9e5e50010cbc9"
+  },
+  {
+   "p": "tools/cek_ci.mjs",
+   "jenis": "alat",
+   "byte": 2564,
+   "sha256": "7de07052adb2097507564d5e582298f24ab710805f688d62fbdcfefdd7a5a614"
   },
   {
    "p": "tools/clip.mjs",
@@ -1797,38 +2007,44 @@
   {
    "p": "tools/direct.mjs",
    "jenis": "alat",
-   "byte": 2368,
-   "sha256": "6d6e70e76a732185cdfc42c8eb9b732bbd4bfc197b171af5657e0fc13a8df5f2"
+   "byte": 4217,
+   "sha256": "0a2a9f15be2acf293b6f2f4a45a3f5fc13856ccf06cdae21f4b60be6257c5dc7"
   },
   {
    "p": "tools/doctor.mjs",
    "jenis": "alat",
-   "byte": 4801,
-   "sha256": "da596f9a33a2c6b4bd1d8f77afc746fb187d02dfefeb63e0866b1aee21b0de8b"
+   "byte": 5289,
+   "sha256": "9737a2e17365e17e2128052b17f47f0d99d74e1f3d7a813d16b6c556c52a8c30"
   },
   {
    "p": "tools/draft.mjs",
    "jenis": "alat",
-   "byte": 5629,
-   "sha256": "20d00bdf21d0101cb5bfe7419fd3c02832853ee27d10d359bb7a865b2ac90c1b"
+   "byte": 7117,
+   "sha256": "d77bbd6471911f499507713c96f3ab540dffe9745f6ca39a2d790b93886ab25e"
   },
   {
    "p": "tools/gabung.mjs",
    "jenis": "alat",
-   "byte": 2310,
-   "sha256": "c86eb04e0c9714e814e4e66882168c1f73c2401fdae20fd343dbb387fe40d2d0"
+   "byte": 2480,
+   "sha256": "9d121a16a36ddfeb58f2e6597c57fbc76c171f0b1564b3553f9ac6ab03f79c87"
   },
   {
    "p": "tools/kartu.py",
    "jenis": "alat",
-   "byte": 12031,
-   "sha256": "1119355c9ac96844c25abd3b54b75ef7f33eca10f2a340f507d6628eb0399b2d"
+   "byte": 14414,
+   "sha256": "9096643e20357ae6ccdd2de67488ddee32d8a8a0f8c5e34ce406c4359b4a6962"
   },
   {
    "p": "tools/kartu_klip.py",
    "jenis": "alat",
-   "byte": 4987,
-   "sha256": "441d3383e3a2fa0813b216171bb6f6d84f794272aa848383bca1007400868901"
+   "byte": 3747,
+   "sha256": "5348091ab4fd894e2e08725c5ea5379c9cbb2047babed0820adb788c2b4e8605"
+  },
+  {
+   "p": "tools/kartu_lapis.py",
+   "jenis": "alat",
+   "byte": 1926,
+   "sha256": "e26dfcf2a5cd5665b634ab8cc925fb952738903dae8df79e342dad86f9b4b701"
   },
   {
    "p": "tools/kecilkan.mjs",
@@ -1863,20 +2079,20 @@
   {
    "p": "tools/papan_gerak.mjs",
    "jenis": "alat",
-   "byte": 6276,
-   "sha256": "d5c08ff99ea44c4a89a4b79ee6072c3bc05485262a6924fdb54032d607665687"
+   "byte": 6277,
+   "sha256": "36f616bf600571e3da745cd45d13a4e6918e64364dada028bf6d85b8842b449d"
   },
   {
    "p": "tools/periksa_pembedahan.mjs",
    "jenis": "alat",
-   "byte": 1724,
-   "sha256": "b7cd10fe5ae4c807249acde272ecb8d81621f5b99711edcedf663cc8b3e12b16"
+   "byte": 2264,
+   "sha256": "17c4b0c9fa059a18cd90c23580872f0c2ee2116152035763f6d4e858358ca738"
   },
   {
    "p": "tools/pratinjau.mjs",
    "jenis": "alat",
-   "byte": 5773,
-   "sha256": "3c4430d20f816a4a287c994ba8875e4a9647b0e24e2160f15dbea9983818c2a2"
+   "byte": 10422,
+   "sha256": "ae9349bf85da7076bb636ab4e24b3a5a24712da3dae61468ebe26ab6a4e071b0"
   },
   {
    "p": "tools/pratinjau.py",
@@ -1899,8 +2115,14 @@
   {
    "p": "tools/render.mjs",
    "jenis": "alat",
-   "byte": 10958,
-   "sha256": "5fd94b8c990ab4af39d7bb6c7c98e399103800fb4327d9821f9fc0dfa9e1dae8"
+   "byte": 13866,
+   "sha256": "f95d58c3eb6b76083aa551279332b823bb3bad4968a821ef3acf14a9f98e2994"
+  },
+  {
+   "p": "tools/seri.mjs",
+   "jenis": "alat",
+   "byte": 2353,
+   "sha256": "0717603ec1e8dc31cb562aeee99f16ff849aef6d1b381edfbee292ae64242ded"
   },
   {
    "p": "tools/sheet.py",
@@ -1911,8 +2133,26 @@
   {
    "p": "tools/siap.mjs",
    "jenis": "alat",
-   "byte": 1946,
-   "sha256": "74287cee58be026bb64352ab5a95cc5ee1571a8d894112ba13311cb6c5d4f635"
+   "byte": 2603,
+   "sha256": "7935a8eebfd7309cc2aac15fa17251bc66448c3250d200bcf3933d32c6fd1428"
+  },
+  {
+   "p": "tools/sketsa.mjs",
+   "jenis": "alat",
+   "byte": 4165,
+   "sha256": "292ade10ef22182f6c9f28bffd0247471bc97254c7b71ce1fb86d4ccb6a7c9a5"
+  },
+  {
+   "p": "tools/sketsa.py",
+   "jenis": "alat",
+   "byte": 5208,
+   "sha256": "374da11ecc90cad2b0c2c49b127d69ced48b6bccb0447ce458ff7cd83c4c962b"
+  },
+  {
+   "p": "tools/status.mjs",
+   "jenis": "alat",
+   "byte": 9484,
+   "sha256": "20114459f42c637f1b58112172e98508a126cd5ed28c068b46c2d8b3503f7d74"
   },
   {
    "p": "tools/still.mjs",
@@ -1929,8 +2169,8 @@
   {
    "p": "tools/tata_teks.mjs",
    "jenis": "alat",
-   "byte": 2282,
-   "sha256": "3dcdeeebb55dca831ca1e296e58204e12951e7d0755e0bccc2584f60a7225ba9"
+   "byte": 3188,
+   "sha256": "9595079cd0081c93ed38a73eec61bfef1ed9387ad4ca4dc4e1d12593890d684f"
   },
   {
    "p": "tools/teks.py",
@@ -1945,6 +2185,12 @@
    "sha256": "fad288a1fcee7eb8f7ce03d5cf5a066823f1a81a35db12f45012f2296f47e650"
   },
   {
+   "p": "tools/uji_benda.mjs",
+   "jenis": "alat",
+   "byte": 7374,
+   "sha256": "54107dcf0a9964e32b3aba2f9661e419c4c30a4f8a8c5eb930b13b4acef321a6"
+  },
+  {
    "p": "tools/uji_sambungan.mjs",
    "jenis": "alat",
    "byte": 11626,
@@ -1955,6 +2201,12 @@
    "jenis": "alat",
    "byte": 2025,
    "sha256": "4b46c856c1c9a9fd19b6161b1db703770b67ceab0844e26246a60e74caa3701f"
+  },
+  {
+   "p": "tools/waktu.mjs",
+   "jenis": "alat",
+   "byte": 3747,
+   "sha256": "118b519bd493081a4f46e2b0e7eb9172df028aa5bdef4073a23cb9a194c96877"
   }
  ]
 }

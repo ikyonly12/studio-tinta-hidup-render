@@ -11,23 +11,8 @@ for _m in('pilih','balas'):
     for _c in R[_m]['kartu']: _c.update({k:round(_c[k]*FPS)/FPS for k in('t','tCoret') if k in _c})
 class Klip:
     def __init__(s,nama,W): s.P=R[nama]; s.k=W/720; s.W=W; s.L=[(kartu.kartu(c['judul'],c['tingkat'],c['ikon']),kartu.kartu(c['judul'],c['tingkat'],c['ikon'],c['coret']) if 'coret' in c else None) for c in s.P['kartu']]; s.teks=None
-    def tali(s,x,t):
-        """Tali melendut, ikut bergetar tiap kartu menempel, dan terus sedikit gemetar karena kartu NOW!!!"""
-        T=s.P['tali']; u=x/720; y=T['y']+T['lengkung']*4*u*(1-u)
-        for c in s.P['kartu']:
-            d=t-c['t']
-            if d>=0: b=math.exp(-((x-c['x'])/210)**2); y+=b*(6*(1-math.exp(-d*9))+13*math.exp(-d*4.5)*math.sin(d*24)); y+=b*.9*kartu.getar(round(t*FPS),31) if c['tingkat']=='now' and not('tCoret' in c and t>=c['tCoret']) else 0
-        return y
     def gambar(s,dasar,t):
-        c=dasar.convert('RGBA'); k=s.k; ImageDraw.Draw(c).line([(x*k,s.tali(x,t)*k) for x in range(0,721,8)],fill=kartu.TINTA+(255,),width=max(2,round(6*k)),joint='curve')
-        for C,(o,cap) in zip(s.P['kartu'],s.L):
-            d=t-C['t']; G=kartu.gerak(C['tingkat'],d,FPS); pakai=o
-            if not G: continue
-            if cap and t>=C['tCoret']-1e-9: G=kartu.lemas(t-C['tCoret']); pakai=cap
-            im,j=pakai; q=C['skala']*k; m=G['besar']; x,y=(C['x']+G['geser'][0])*k,(s.tali(C['x'],t)+G['geser'][1])*k
-            if G['kibar']: im=kartu.lengkungkan(im,j,G['kibar'],d)
-            kartu.tempel(c,(im,j),x,y,q*m,G['putar'])
-            if C['tingkat']=='now' and pakai is o: kartu.tetes(c,x,y,q*m,G['putar'],d,(C['x']*k,(s.P['tali']['y']+s.P['tali']['lengkung']*4*C['x']/720*(1-C['x']/720)+6)*k,3))
+        c=dasar.convert('RGBA'); k=s.k; kartu.papan(c,s.P,s.L,t,k,FPS)
         z=s.P['teks']; f=round((t-z['in'])*FPS)
         if f>=0:
             if s.teks is None: s.teks=kertas.lembar(z['isi'],'tokoh',s.W)

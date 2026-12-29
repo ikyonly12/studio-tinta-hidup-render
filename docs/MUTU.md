@@ -13,7 +13,10 @@ Tiga lapis: data, ukuran, mata. Lulus satu lapis tidak berarti lulus lapis berik
 
 | Perintah | Mengukur |
 |---|---|
-| `node tools/pratinjau.mjs --episode <id> --semua 1` | muka tertutup, terlalu gelap, atau keluar layar |
+| `node tools/uji_benda.mjs --episode <id>` | benda atau badan yang saling tembus; benda melayang, tergelincir, atau meloncat. Tiap frame; dijalankan sendiri oleh `pratinjau` |
+| `node tools/pratinjau.mjs --episode <id> --semua 1` | muka tertutup, terlalu gelap, atau keluar layar; benda bukti yang tidak terlihat atau tertutup tangan dan badan; bukti yang terjadi di luar shotnya |
+| `node tools/render.mjs --episode <id> --uji-rakit 1` | perakitan yang gagal: transisi, teks, suara, atau MP4 |
+| `node tools/cek_ci.mjs --episode <id>` | episode yang akan ditolak gerbang GitHub |
 | `node tools/uji_tinta.mjs --episode <id>` | sendi pergelangan, tangan tidak sampai, kaki bergeser. Jalankan sesudah `pratinjau --semua 1` |
 | `node tools/uji_sambungan.mjs --episode <id> --gambar 1` | tokoh meloncat, arah layar terbalik, titik mata berpindah jauh |
 | `node tools/tata_teks.mjs --episode <id>` | teks menutupi muka, tangan, atau benda |
@@ -33,7 +36,11 @@ Isi kolom terakhir dari gambar yang benar-benar dibuka, bukan dari kode. Jawaban
 
 - [ ] Tanpa suara: ceritanya bisa diceritakan ulang oleh orang yang belum membaca naskah
 - [ ] Lebar 180 piksel: tokoh dan kejadiannya masih terbaca
+- [ ] Gambar luas: landmark, tokoh, dan yang jauh terpisah nadanya, juga saat dibuat hitam putih
+- [ ] Tidak ada bidang kosong lebih dari sepertiga gambar kecuali langit atau dinding yang disengaja
+- [ ] Tiap benda besar bertumpu: kaki, umpak, atau tanah yang terlihat
 - [ ] 1,5 detik pertama memberi alasan untuk terus menonton
+- [ ] Tidak ada `boleh` tanpa alasan cerita yang sungguhan; rambut, kerah, dan kain di dekat benda dilihat sendiri karena mesin tidak mengukurnya
 - [ ] Kontak tangan, jatuh, dan serah terima diperiksa frame demi frame
 - [ ] Di tiap potongan: tokohnya tidak meloncat, benda tetap di tangan yang sama
 - [ ] Tidak ada tokoh kaku: yang diam pun bernapas, berkedip, dan menyimak
@@ -42,9 +49,11 @@ Isi kolom terakhir dari gambar yang benar-benar dibuka, bukan dari kode. Jawaban
 
 ## Tingkat temuan
 
-- **P0** menahan kiriman: kalimat tanpa bukti, tokoh berubah, tangan tidak menyentuh, benda melompat, suara rusak, aset tanpa hak.
+- **P0** menahan kiriman: kalimat tanpa bukti, tokoh berubah, benda atau badan yang tembus, benda melayang atau tertinggal, tangan tidak menyentuh, benda melompat, suara rusak, aset tanpa hak.
 - **P1** diperbaiki sebelum final: gerak kaku, ekspresi kurang, cahaya tanpa sumber, musik mengganggu.
 - **P2** boleh menyusul: variasi latar, hiasan kecil.
+
+Perbaiki P0 dan P1 sekaligus dalam satu putaran, lalu gambar ulang hanya shot yang berubah. Pemeriksaan penuh dua kali: sesudah perbaikan terkumpul dan pada master.
 
 ## Lima status, laporkan terpisah
 

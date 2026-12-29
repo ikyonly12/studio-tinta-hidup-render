@@ -59,9 +59,11 @@ Satu adegan memakai 2 warna besar, 1 pendukung, dan 1 aksen untuk benda cerita. 
 
 | Keadaan | Cara |
 |---|---|
-| Pagi | siang, `cahaya.siang.langit` lebih pucat, kunci lebih rendah |
-| Siang terik | siang, kabut dikurangi, bayangan pendek (`kunci.arah` lebih tegak) |
-| Senja | siang dengan langit persik pekat, atau `malam` 0,3 sampai 0,5 |
+| Pagi | `waktu: 'pagi'`: langit hijau pucat, cahaya rendah dari kanan |
+| Siang terik | `waktu: 'siang'`: langit toska, bayangan pendek |
+| Sore | bawaan |
+| Senja | `waktu: 'senja'`: langit ungu ke jingga, cahaya rendah |
+| Mendung | `waktu: 'mendung'`: kabut dekat, warna teduh lebih rata |
 | Malam | `malam: 1`, satu sampai lima lampu tetap |
 | Hujan | `hujan()` dari `engine/fx/tinta-fx.js`, `info.mendung` 0,6 ke atas, permukaan atas lebih gelap |
 | Kabut | `cahaya.<tampilan>.kabut.pekat` naik, latar disederhanakan |
@@ -71,7 +73,19 @@ Tiap cahaya punya sumber yang ada di dunia: matahari, jendela, lampu, api, layar
 
 ## Ruang
 
-Satu dunia, bukan satu dinding di belakang tokoh. Minimal: lantai, dua bidang yang saling bertemu, sesuatu di depan, dan sesuatu yang jauh. Garis dunia lebih tipis daripada garis tokoh; yang jauh memudar ke warna langit. Kota bertangga adalah **contoh** lingkungan gaya ini, bukan satu-satunya tempat.
+Satu dunia, bukan satu dinding di belakang tokoh. Minimal: lantai, dua bidang yang saling bertemu, sesuatu di depan, dan sesuatu yang jauh. 
+
+**Kedalaman ditulis dengan tinta, bukan dengan buram atau pendar:**
+
+- Garis menipis menurut jarak.
+- Celah dan titik tumpu mengumpulkan tinta; sapuannya menempel di benda saat kamera bergerak.
+- Tepi luar menipis dan menangkap cahaya, hanya sebagian, seperti cat yang aus.
+- Yang jauh kehilangan pekat warna, lalu memudar mulai dari bawah.
+- Bidang besar tidak pernah satu nada, tetapi tetap lebih tenang daripada tokoh.
+
+Semua itu otomatis. Jangan menambah cahaya berkas, pendar, atau kilau logam realistis.
+
+Garis dunia lebih tipis daripada garis tokoh; yang jauh memudar ke warna langit. Kota bertangga adalah **contoh** lingkungan gaya ini, bukan satu-satunya tempat.
 
 Dunia hidup dari hal yang punya sebab: kain tertiup angin yang sama dengan rambut, uap dari panci, burung yang terbang karena bunyi, warga yang mengerjakan sesuatu. Latar tidak boleh lebih ramai daripada tokoh.
 

@@ -10,10 +10,15 @@ export function frasa(teks, maks = 22) {
   tutup(); for (let i = o.length - 1; i > 0; i--) if (!o[i].includes(' ') && !/[.!?…,;:—]["'”’)]*$/.test(o[i - 1]) && `${o[i - 1]} ${o[i]}`.length <= maks + 8) o.splice(i - 1, 2, `${o[i - 1]} ${o[i]}`);
   return o; }
 // Waktu tiap frasa dibagi menurut jumlah huruf. Ini perkiraan, bukan hasil mendengar rekaman.
-export function teksLayar(baris, setelan) {
+// Teks yang ditahan harus sempat terbaca (20 frame) sebelum set berganti; di set yang sama boleh melewati potongan.
+export const tahanPindahSet = (a, b, frame, habis) => !!(a && b) && (a.set !== b.set || a.scene !== b.scene) && frame + 20 > habis;
+export function teksLayar(baris, setelan, total = Infinity) {
   if (setelan?.mode === 'off') return [];
   return baris.flatMap((l, i) => { const P = frasa(l.text), B = P.map((p) => [...p].length + 2), n = B.reduce((a, b) => a + b, 0), akhir = Math.min(l.out, baris[i + 1]?.in ?? Infinity), pj = Math.max(akhir - l.in, 0); let s = 0;
-    return P.map((text, q) => { const a = l.in + Math.round((pj * s) / n); s += B[q]; return { in: a, out: l.in + Math.round((pj * s) / n), text, baris: l.id, suara: l.diLuar ? 'narator' : 'tokoh' }; }).filter((x) => x.out > x.in); }); }
+    const o = P.map((text, q) => { const a = l.in + Math.round((pj * s) / n); s += B[q]; return { in: a, out: l.in + Math.round((pj * s) / n), text, baris: l.id, suara: l.diLuar ? 'narator' : 'tokoh' }; }).filter((x) => x.out > x.in);
+    // Frasa berisi kata kejutan menunggu; sebelum itu layarnya kosong, bukan memperlihatkan jawabannya
+    if (l.tahan) { const q = o.findIndex((x) => x.text.toLowerCase().includes(l.tahan.kata.toLowerCase())), m = q < 0 ? o.findIndex((x, i) => i && `${o[i - 1].text} ${x.text}`.toLowerCase().includes(l.tahan.kata.toLowerCase())) - 1 : q; for (let i = Math.max(0, m); i < o.length; i++) { const lama = o[i].out - o[i].in, a = Math.max(o[i].in, i > Math.max(0, m) ? o[i - 1].out : l.tahan.frame); if (a > o[i].in) { o[i].in = a; o[i].out = Math.min(total, a + Math.max(lama, 20)); } } }
+    return o.filter((x) => x.out > x.in); }).sort((a, b) => a.in - b.in).map((x, i, A) => (A[i + 1] && A[i + 1].in < x.out ? { ...x, out: A[i + 1].in } : x)).filter((x) => x.out > x.in); }
 export function ukurNaskah(T) {
   const L = T.lines, f = T.fps; if (!L.length) return null; const n = L.map((l) => kata(l.text).length), jumlah = n.reduce((a, b) => a + b, 0), kalimat = kata(L[0].text.split(/(?<=[.!?…])\s/)[0]).length;
   const jeda = L.slice(1).map((l, i) => ({ detik: (l.in - L[i].out) / f, sebelum: l.id })).sort((a, b) => b.detik - a.detik)[0] ?? { detik: 0, sebelum: null };

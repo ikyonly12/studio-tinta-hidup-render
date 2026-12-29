@@ -29,14 +29,20 @@ export default adegan({
 |---|---|
 | `S.pal` | warna: `krem koral mustar toska tembok jendela lampu awan surya`, daftar `rumah ubin daun langit`. Isinya pasangan siang dan malam |
 | `S.set(k => ...)` | bangunan dan perabot diam |
-| `S.benda(k => ..., { jari, penting })` | benda bergerak; mengembalikan `THREE.Group` |
+| `S.gestur.bawa(benda, { letak, putar, langkah })` | jadwal pemilik benda: `ambil ke oper taruh jatuh pakai`; bagian 7 [ADEGAN-DARI-NOL.md](ADEGAN-DARI-NOL.md) |
+| `S.pakai(benda, O, bagian, { p, r, langkah })` | benda yang dikenakan; menempel tanpa jeda |
+| `S.sepatu(O, sisi, { warna, nama })` | sepatu seukuran kaki `O`, untuk `S.pakai` |
+| `S.benda(k => ..., { jari, penting, nama, terbang })` | benda bergerak; mengembalikan `THREE.Group`. `nama` = nama asetnya, supaya terlihat atau tidaknya bisa diperiksa |
 | `S.aktor(nama, {...})` | tokoh; lihat di bawah |
-| `S.pegang(O, t, s, { p, r, sumbu, dari, arah, siku, lekuk, buka })` | tangan memegang titik `p` |
+| `S.pegang(O, t, s, { p, r, sumbu, dari, arah, siku, lekuk, buka })` | tangan mendekati titik `p`; untuk bersandar atau menyentuh. Memegang benda memakai `S.gestur.bawa` |
+| `S.gestur` | `bawa serah tunjuk buka duduk`; contoh di bagian 7 [ADEGAN-DARI-NOL.md](ADEGAN-DARI-NOL.md), semua pilihan di `engine/panggung/gestur.js` |
+| `S.raih(a, b, u)` | seperti `campurTangan`, melengkung ke atas supaya tidak memotong meja |
 | `S.campurTangan(a, b, u)` | peralihan dua keadaan tangan, `u` 0 sampai 1 |
 | `S.geser(O, t, p, x, y, z)` | geser titik sejauh meter menurut badan tokoh |
 | `S.langit()` | langit, matahari atau bulan, awan |
 | `S.depan([{ jenis: 'pot'\|'sulur'\|'tiang', p, s, w }])` | bingkai depan |
 | `S.diLayar({ pos, lihat, fov }, sx, sy, jarak)` | titik dunia dari letak di layar (-1 sampai 1) |
+| `S.hidupkan({ burung: { p, arah, n }, warga: [{ p, s, c }], asap: [Vector3], jemuran: [{ p, w, h, c }], serpih: { x0, x1, y1, z0, z1, jumlah, warna } })` | kehidupan latar; semua pilihan boleh kosong |
 | `S.tiap(t => ...)` | gerak latar |
 | `S.tambah(objek)` | masukkan objek efek (`root`, `g`, atau `m`) ke dunia |
 | `S.info` | `angin` (Vector3), `mendung` (0 sampai 1), `malam`, `hentak` |
@@ -78,8 +84,8 @@ Aksi `rangkai`: `diam jalan sprint hindar loncat tergelincir terjang tangkap jat
 
 | Fungsi | Isian |
 |---|---|
-| `lantai` | `x0 x1 z0 z1 y tebal w garis w2` |
-| `dinding` | `dari [x,z], ke [x,z], y tinggi tebal w bingkai, bukaan [{ dari, sampai, bawah, atas }]` |
+| `lantai` | `x0 x1 z0 z1 y tebal w pola garis w2`; `pola`: `jalan` (bawaan) `papan` `rumput` `tanah` `polos` |
+| `dinding` | `dari [x,z], ke [x,z], y tinggi tebal w bingkai kaki wKaki, bukaan [{ dari, sampai, bawah, atas }]`; `kaki` = tinggi kaki dinding |
 | `tiang` | `p tinggi r w` |
 | `papan` | `p` (tengah) `u [lebar, tinggi, dalam] r w` |
 | `meja` | `p u w w2 r` |
@@ -87,11 +93,26 @@ Aksi `rangkai`: `diam jalan sprint hindar loncat tergelincir terjang tangkap jat
 | `rak` | `p u tingkat w isi [warna] benih` |
 | `tangga`, `injakTangga` | `p arah anak naik maju lebar w`; `injakTangga(T, i)` = titik pijak |
 | `pagar` | `dari ke y tinggi jarak w w2` |
-| `atapMiring` | `x0 x1 z0 z1 y0 y1 w alur w2`; tinggi `y0` di `z0`, `y1` di `z1` |
-| `pohon`, `semak` | `p tinggi w daun [warna] benih condong`; `p s daun benih` |
+| `atapMiring` | `x0 x1 z0 z1 y0 y1 w alur w2`; bergenting, atau seng bila `alur` diisi; tinggi `y0` di `z0`, `y1` di `z1` |
+| `pohon`, `semak` | `p tinggi w daun [warna] benih condong bentuk rinci`, `bentuk`: `bulat payung tinggi kelapa`; `p s daun benih rinci bunga` |
 | `bohlam` | `p r tali w nyala`; cahayanya dipasang lewat `lampuTetap` |
 
-Bentuk bebas: `k.tambah(geometri, warna, { p, r, s, tebal, jenis })`. `jenis`: `biasa kulit kain logam kayu daun batu nyala api`.
+Kit lingkungan (`engine/world/lingkungan.js`, diimpor dari `perangkat.js` juga). `pal` = `S.pal` utuh.
+
+| Fungsi | Isian |
+|---|---|
+| `taruh(k, (q) => ..., { p, ry, s })` | memutar dan menggeser apa pun |
+| `rumah` | `p u [lebar, tinggi, dalam] pal c atap warnaAtap lantai pintuDi benih rinci menyala penghuni`; `atap`: `pelana datar`; `penghuni`: `umum penjahit pekebun nelayan`. Menghadap `+z` |
+| `kejauhan` | `jenis pal benih x0 x1 z0 y lapis naik mundur menyala celah`; `jenis`: `kampung bukit atap` |
+| `pelana` | `x0 x1 z0 z1 y naik tritis w lis dinding rinci` |
+| `jendela`, `pintu` | `p w h pal warna kusen rinci`; jendela juga `daun nyala buka isi` |
+| `rumput`, `batuan`, `gumpal` | `dari ke y rapat s daun benih lebar`; `p s n w benih`; satu gumpal daun |
+| `potTinta`, `ember`, `peti`, `karung` | `p s w daun benih jenis`; `p s w w2 air`; `p u w w2 terbuka`; `p s w tali` |
+| `gulunganKain`, `sapu`, `tandon`, `pipa` | `p n pal benih h`; `p w w2`; `p w w2`; `p tinggi w` |
+| `papanTanda` | `p w w2 lambang s`; `lambang`: `bulat payung daun ikan` |
+| `kabel`, `balokKe` | `dari ke lendut r w` (titik 3D); `(k, a, b, r0, r1, w)` |
+
+Bentuk bebas: `k.tambah(geometri, warna, { p, r, s, tebal, jenis })`. `jenis`: `biasa kulit kain logam kayu daun batu jalan genting rumput tanah nyala api`.
 
 ## Kehidupan dan efek
 
@@ -111,7 +132,10 @@ Bentuk bebas: `k.tambah(geometri, warna, { p, r, s, tebal, jenis })`. `jenis`: `
 | Perintah | Guna |
 |---|---|
 | `node tools/doctor.mjs [--gambar 1]` | periksa mesin |
+| `node tools/status.mjs [--episode]` | sampai di mana, langkah berikutnya, kiriman, dan tanda berputar-putar |
+| `node tools/seri.mjs [--tambah] [--periksa]` | buku seri dan akibat yang belum dibayar |
 | `node tools/bedah_naskah.mjs --episode --naskah` | naskah menjadi lembar bedah |
+| `node tools/sketsa.mjs --episode` | urutan bergerak dari bedahan, sebelum set dibuat; bukan gambar gaya |
 | `node tools/adegan_baru.mjs --id --episode` | kerangka kosong |
 | `node tools/daftar_adegan.mjs [--id] [--periksa 1]` | daftarkan adegan |
 | `node tools/draft.mjs --adegan --varian --vf --s --k --out` | gambar cepat |
@@ -119,12 +143,20 @@ Bentuk bebas: `k.tambah(geometri, warna, { p, r, s, tebal, jenis })`. `jenis`: `
 | `node tools/lembar_tokoh.mjs --adegan --tokoh` | lembar tokoh |
 | `node tools/direct.mjs --episode [--periksa 1]` | validasi dan timeline |
 | `node tools/periksa_pembedahan.mjs --episode --tahap` | matriks naskah-gambar |
-| `node tools/pratinjau.mjs --episode --semua 1` | lembar still dan izin render |
+| `node tools/pratinjau.mjs --episode --semua 1 [--isi 1] [--ulang 1]` | lembar still dan izin render; melanjutkan yang terputus |
+| `node tools/pratinjau.mjs --episode --contoh 1` | satu shot contoh per set; boleh sebelum suara dikunci |
+| `node tools/pratinjau.mjs --episode --set <tempat>` | semua shot di satu tempat, walau tempat lain belum ada |
+| `node tools/cari_kamera.mjs --adegan --lakon --dari --sampai --benda --muka --ukuran [--banyak] [--acuan]` | sudut yang memperlihatkan muka dan benda; tanpa menggambar |
+| `node tools/uji_benda.mjs --adegan` atau `--episode` | tembus, melayang, tergelincir, meloncat; tiap frame, tanpa menggambar |
 | `node tools/uji_tinta.mjs --episode` | sendi, jangkauan tangan, selip kaki |
 | `node tools/uji_sambungan.mjs --episode` | sambungan antar shot |
 | `node tools/tata_teks.mjs --episode` | letak teks |
 | `node tools/rancang_bunyi.mjs --episode` | lembar cue |
 | `node tools/animatic.mjs --episode --k --s --out` | animatic |
+| `node tools/animatic.mjs --episode --gambar-saja 1 [--set <tempat>] --k --s` | mengisi simpanan gambar animatic lebih awal |
 | `node tools/render.mjs --episode [--lokal 1]` | rencana dan render |
+| `node tools/render.mjs --episode --uji-rakit 1` | coba perakitan dengan gambar tiruan |
+| `node tools/cek_ci.mjs --episode` | uji gerbang GitHub di salinan bersih |
+| `node tools/waktu.mjs [--episode] [--sejak]` | ke mana waktunya pergi |
 | `python tools/qc_master.py --episode --file` | periksa MP4 jadi |
 | `node tools/kecilkan.mjs --in --out` | versi di bawah 16 MB |

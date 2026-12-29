@@ -54,6 +54,14 @@ def teredam(y, tl):
     m = np.zeros(len(y)); [m.__setitem__(slice(s['inSampel'], s['outSampel']), 1) for s in tl['shots'] if re.search('kamar|dalam|loteng|ruang', s.get('set') or '', re.I)]
     if not m.any(): return y
     m = uniform_filter1d(m, int(0.12 * SR))[:, None]; return y * (1 - m) + db(-3) * m * sosfilt(butter(2, 900, 'low', fs=SR, output='sos'), y, axis=0)
+def keras(x):
+    """Kerasnya bagian yang berbunyi saja (dB), jeda tidak dihitung. Dipakai menyamakan ucapan antar-tokoh dan antar-rekaman."""
+    y = sosfilt(butter(2, 120, 'high', fs=SR, output='sos'), x); n = SR // 20; k = len(y) // n
+    if k < 2: return dbr(y)
+    e = (y[:k * n].reshape(k, n) ** 2).mean(1); return float(10 * np.log10(e[e > e.max() * 0.01].mean() + 1e-12))
+def sejajar(x):
+    """Ucapan disamakan menurut kerasnya, bukan puncaknya; puncak di atas -6 dB dibulatkan. Tepi 4 ms dipudarkan supaya tidak berbunyi klik."""
+    y = lunak(x * db(-27 - keras(x)), db(-6)); m = min(len(y) // 2, SR // 250); r = np.linspace(0, 1, m); y[:m] *= r; y[len(y) - m:] *= r[::-1]; return y
 def bangun_stem(tl, folder):
     n = tl['totalSampel']; kat = {**BK.katalog(), **json.loads((AKAR / 'engine/audio/katalog.json').read_text('utf8'))['suara']}; skor = tl.get('skor'); st = {k: np.zeros((n, 2)) for k in STEM}; lap = []
     def taruh(k, y, p):
@@ -73,7 +81,7 @@ def bangun_stem(tl, folder):
         if not l['take']['berkas']: lap.append(f"{l['id']}: tidak ada take, VO kosong"); continue
         x, sr = sf.read(folder / l['take']['berkas'], always_2d=True); h = hashlib.sha256((folder / l['take']['berkas']).read_bytes()).hexdigest()
         if h != l['take']['sha256']: raise SystemExit(f"{l['id']}: take berubah sejak timeline dibuat. Jalankan tools/direct.mjs lagi.")
-        x = x.mean(1); x = x if sr == SR else resample_poly(x, SR, sr); taruh('vo', pan(x, l['pan']) * db(-14 + l['gainDb']) / (np.abs(x).max() + 1e-9), l['inSampel'])
+        x = x.mean(1); x = x if sr == SR else resample_poly(x, SR, sr); taruh('vo', pan(sejajar(x), l['pan']) * db(l['gainDb']) if skor else pan(x, l['pan']) * db(-14 + l['gainDb']) / (np.abs(x).max() + 1e-9), l['inSampel'])
     return st, lap
 def mix(tl, folder, out):
     out = Path(out); out.mkdir(parents=True, exist_ok=True); st, lap = bangun_stem(tl, folder); M = tl['mix']; ada = [k for k in STEM if np.abs(st[k]).max() > 0]; duck = {}

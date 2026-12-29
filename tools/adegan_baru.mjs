@@ -6,10 +6,15 @@ fs.writeFileSync(`${d}/stage.js`, `import { panggung } from '../../engine/panggu
 fs.writeFileSync(`${d}/varian.js`, `import G from '../../styles/style-03/style.json'; import { susunVarian } from '../../engine/panggung/daftar.js'; import A from './adegan.js';\nexport const variants = susunVarian(A, G);\n`);
 fs.writeFileSync(`${d}/adegan.js`, `// ${id}: dibuat khusus untuk episode "${ep}". Panduan: docs/ADEGAN-DARI-NOL.md. Daftar fungsi: docs/API.md.
 // Isi dari pembedahan naskah episode ini. Jangan menyalin susunan adegan lain.
+// Denah:
+// Landmark:      Skala:      Bahan utama:
+// Waktu dan arah cahaya:      Kontak:      Jejak pemakai:
+// Lapis depan / aksi / tengah / jauh:
 import { adegan } from '../../engine/panggung/daftar.js'; import { V } from '../../engine/core/util.js';
 export default adegan({
   id: '${id}', untuk: '${ep}',
   keterangan: '', // tempat apa ini dan kejadian apa yang berlangsung, satu kalimat
+  waktu: 'sore',  // pagi | siang | sore | senja | mendung; malam diatur di lakon
   tokoh: {},      // nama: 'anak' | { dari, sosok, siang, malam, gender, umur, sebutan }
   lakon: {},      // kejadian: { lama, set, pelaku, benda, aset, titik, langkah, posisi, malam, dalam, bangun(S), kamera }
 });

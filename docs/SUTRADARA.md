@@ -72,11 +72,12 @@ Peran `elements`: `pelaku pemicu lawan taruhan petunjuk tempat tanam bayar`. Yan
 | `captions` | tidak | `mode`: `phrase` atau `off`; `y` 0.08 sampai 0.8 |
 | `ambience` | tidak | suasana: `sound gainDb pan seed fromShot toShot leadFrames tailFrames` |
 | `score` | tidak | musik yang mengikuti cerita; lihat [AUDIO.md](AUDIO.md) |
+| `cards` | tidak | kartu misi; lihat di bawah |
 | `mix` | tidak | bawaan `{ "lufs": -16, "truePeakDb": -1 }` |
 
 **cast**: tokoh yang terlihat wajib punya `rig` (`kuas-<nama>`). Narator: `{ "id": "narator", "role": "narrator" }` tanpa `rig`. `voiceGender` wajib bila `preset` belum dikenal mesin; suara yang tidak cocok gender tokohnya ditolak.
 
-**lines**: `id speaker text` dan `durationSec` (kira-kira 2,5 kata per detik) selama belum ada rekaman. `voiceOver: true` bila tokoh yang terlihat berbicara dalam hati. `take`, `gainDb`, `pan`, `intent`, `stress` pilihan. Tiap ucapan dipakai tepat di satu shot.
+**lines**: `id speaker text` dan `durationSec` (kira-kira 2,5 kata per detik) selama belum ada rekaman. `voiceOver: true` bila tokoh yang terlihat berbicara dalam hati. `delivery: ["whispers"]` arahan cara bicara untuk mesin suara. `take`, `gainDb`, `pan`, `intent`, `stress` pilihan. `reveal: { "word": "cat", "at": "buka.kucing" }` menahan kata kejutan di teks layar sampai titik lakon itu, supaya teks tidak membocorkannya; tanpa `at`, sampai ucapannya selesai. `offsetFrames` menggesernya. Teksnya harus sempat terbaca sebelum set berganti; `direct` menolak yang tidak. Tiap ucapan dipakai tepat di satu shot.
 
 ## Bidang shot
 
@@ -97,6 +98,25 @@ Peran `elements`: `pelaku pemicu lawan taruhan petunjuk tempat tanam bayar`. Yan
 | `assets` `samples` `lockIn` `note` | tidak | benda wajib tampak, mutu khusus, kunci posisi, catatan |
 
 **events**: `at` = `shot.start`, `shot.end`, `<line>.start`, `<line>.end`, `<lakon>.<titik>`, atau `id` event lain; lalu `sound` atau `action`. `<lakon>.kontak` memberi satu bunyi untuk tiap langkah kaki. Geser dengan `offsetFrames`. `allowOutside: true` bila bunyi boleh mulai di luar shot.
+
+## Kartu misi
+
+```json
+"cards": [ { "mode": "choose", "shot": "s240", "cards": [
+  { "title": "FEED\nTHE CAT", "level": "wait", "icon": [["dot", 0, 0.2, 0.7, 0.35, "teal"], ["line", [[-0.2, -0.7], [-0.1, -0.3]]]] },
+  { "title": "DON'T\nSLEEP", "level": "soon", "icon": "tidur" },
+  { "title": "CATCH THE\nTHIEF", "level": "now", "icon": "pencuri" } ] } ]
+```
+
+| Bidang | Isi |
+|---|---|
+| `mode` | `choose`: tiga kartu dengan tiga tingkat berbeda. `repay`: kartu lama jatuh lagi dan dicap NOT PICKED |
+| `shot`, `toShot` | shot pertama dan terakhir kartunya tampak |
+| `cards[].at` | frame muncul sejak shot itu mulai; beri jarak supaya satu kartu terbaca sebelum yang berikutnya |
+| `cards[].icon` | nama bawaan, atau bentuk `fill`, `line`, `dot` dengan koordinat -1 sampai 1 dan warna `ink cream mustard coral teal white sky` |
+| `cards[].strikeAt` | frame cap jatuh, untuk `repay` |
+
+Judul paling banyak 2 baris, 12 huruf per baris. Tiap kartu harus tampak sedikitnya 1,2 detik; `repay` paling lama 8 detik. Bunyi jepitan, kertas, dan capnya ditambahkan sendiri. Teks ucapan menghindari kartunya. Kosongkan sepertiga atas layar saat menyusun kamera; `node tools/tata_teks.mjs --episode <id>` menahan kartu yang menutupi muka, tangan, atau benda. Rambut dan topi tidak ikut diukur, jadi lihat juga gambarnya.
 
 ## Menyambung shot
 

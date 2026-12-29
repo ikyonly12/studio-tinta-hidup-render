@@ -4,12 +4,38 @@ Bunyi ditulis dari naskah, bukan ditempel di akhir. Musik berubah karena ceritan
 
 ## Ucapan
 
-Paket ini **tidak menyertakan mesin suara manusia**. Pengguna merekam sendiri, atau memberi izin memakai layanan tertentu. Jangan memakai kredit suara tanpa izin.
+Mesin suara pilihan pengguna adalah **ElevenLabs** (`eleven_v4`, Indonesia dan Inggris). Tiap ucapan memakai kredit, jadi **minta izin dengan menyebut jumlahnya** sebelum mengirim. Rekaman sendiri tetap bisa dipakai.
+
+### ElevenLabs
+
+Sekali saja di komputer ini: `npx -y @elevenlabs/cli@latest onboard init`, lalu ikuti petunjuknya. Pengguna menyetujui di browsernya sendiri. Kuncinya masuk ke `.env`. Jangan membuka, mencetak, meminta, atau menyalin kunci itu, dan jangan memasukkannya ke Git.
+
+```json
+"cast": [ { "id": "arsy", "rig": "kuas-arsy", "engine": "elevenlabs", "preset": "Ryan", "language": "id", "temperature": 0.6, "seed": 1 } ]
+```
+
+    python -m engine.audio.elevenlabs --daftar --bahasa id                    suara di akun, gratis
+    python -m engine.audio.elevenlabs --episode <id>                          hitung kredit, tidak mengirim
+    python -m engine.audio.elevenlabs --episode <id> --baris l01 --pakai-kredit   contoh satu kalimat
+    python -m engine.audio.elevenlabs --episode <id> --pakai-kredit --pilih   buat semua dan pasang
+
+- Contoh di atas hanya memperlihatkan bentuknya. Suara tiap tokoh dipilih pengguna sesudah mendengar contoh, lalu tidak diganti antar-episode.
+- `preset` adalah nama di `engine/characters/profil.json`. Suara lain dari `--daftar` ditambahkan di sana: `"elevenlabs/<Nama>": { "gender", "umur", "bahasa", "id" }`.
+- `temperature` 0 sampai 1: makin besar makin ekspresif dan makin tidak stabil. Narator sekitar 0.3, tokoh sekitar 0.6.
+- Cara bicara ditulis di baris: `"delivery": ["whispers"]`, `["excited"]`, `["sighs"]`. Tidak tampil di teks layar. Jangan menulis kurung siku di `text`.
+- Teks dan setelan yang sama tidak dibayar dua kali. Kurang cocok: `--seed 2`. Yang sudah terpasang di `audio/selected` dipindahkan dulu, tidak ditimpa.
+- Gerak mulut memakai waktu tiap huruf dari mesinnya. Bunyinya tetap ditafsirkan dari ejaan; periksa M, B, P di gambar.
+- `ElevenLabs menolak (401)`: kunci lama tertinggal atau salah. `npx -y @elevenlabs/cli@latest onboard check --env-path .env`.
+
+### Rekaman sendiri
 
     python -m engine.audio.rekaman --episode <id> --baris l01 --berkas suara.wav --bahasa id
     node tools/direct.mjs --episode <id>
 
 - Satu berkas per ucapan: WAV, MP3, M4A, atau format lain yang dibaca FFmpeg. Lebih baik WAV 48 kHz tanpa musik dan gema.
+- Berkas kompresan di bawah 64 kbit/dtk (Opus: 24) ditolak: sesudah dikeraskan, cacatnya terdengar. Minta berkas asli. Bila hanya itu yang ada dan pengguna menerimanya, tambah `--terima-rendah`.
+- Kerasnya ucapan disamakan antar-tokoh dan antar-rekaman saat dicampur, dihitung dari bagian yang berbunyi. `gainDb` pada baris hanya untuk sengaja berbisik atau berteriak.
+- Kunci suara dan temponya **sebelum** menggambar semua shot; `pratinjau --set`, `pratinjau --semua 1`, dan `animatic` menahan episode yang masih memakai suara pengganti. Contohkan satu kalimat tiap tokoh kepada pengguna dulu.
 - Satu rekaman panjang dipotong per baris dengan `python -m engine.audio.potong`; bentuk berkas batasnya di awal `engine/audio/potong.py`.
 - Hanya memakai rekaman yang pengguna punya haknya. Jangan meniru suara orang nyata tanpa izin orang itu.
 
@@ -33,7 +59,7 @@ Gender dan umur rig tercatat di adegan. Mesin menolak gender yang tidak cocok; u
 
 ### Gerak mulut
 
-Disusun dari ejaan Indonesia yang disebar ke bagian yang berbunyi. Bahasa lain perlu `--bahasa en --kamus kamus.json`, isinya bunyi tiap kata: `{ "drum": "TD R AX MBP" }`. Kelas: `AA EH IY OH UW AX MBP FV L SZ SH TD KG R WQ`. Tanpa kamus, mulut hanya mengikuti kerasnya suara. Semua ini **perkiraan**; periksa penutupan bibir pada M, B, P di gambar.
+Disusun dari ejaan Indonesia yang disebar ke bagian yang berbunyi. Rekaman bahasa lain perlu `--bahasa en --kamus kamus.json`, isinya bunyi tiap kata: `{ "drum": "TD R AX MBP" }`. Kelas: `AA EH IY OH UW AX MBP FV L SZ SH TD KG R WQ`. Tanpa kamus, mulut hanya mengikuti kerasnya suara. Semua ini **perkiraan**; periksa penutupan bibir pada M, B, P di gambar.
 
 ## Merancang musik dan efek
 

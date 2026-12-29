@@ -19,35 +19,42 @@ Naskah menentukan gambar. Urutannya selalu: kalimat, lalu bukti yang terlihat, l
 | Mutu kontak tangan dan kaki | Kamera, ritme potongan, transisi |
 | Aturan suara dan gerbang mutu | Musik (`score`), efek, suasana |
 
-Kemampuan yang belum ada **ditambahkan ke mesin**, bukan dihindari dengan mengubah cerita diam-diam. Cara menambah: bagian akhir [docs/ADEGAN-DARI-NOL.md](docs/ADEGAN-DARI-NOL.md).
+Kemampuan yang belum ada **dibuat**, bukan dihindari dengan mengubah cerita diam-diam. Gerak, benda, tokoh, dan tempat baru kamu tulis di adegan episode; caranya di bagian akhir [docs/ADEGAN-DARI-NOL.md](docs/ADEGAN-DARI-NOL.md). Kerusakan di inti (`engine/render`, `engine/director`, antrean, perakitan) **tidak ditambal di tengah produksi**: buat contoh kegagalan terkecil dan serahkan ke pengguna, seperti di [docs/MASALAH.md](docs/MASALAH.md).
 
 ## Urutan produksi
 
 | # | Kerja | Hasil | Berhenti? |
 |---|---|---|---|
+| 0 | Melanjutkan? `status` dulu, kerjakan yang ditunjuknya | satu langkah berikutnya | - |
 | 1 | `doctor`, lalu gambar acuan mesin | laporan mesin siap | **Tunggu** sesudah melaporkan pemahaman |
-| 2 | Usulkan 3 sampai 5 ide yang berbeda jenis masalah dan akhirnya | premis, sebab-akibat, imbalan visual | **Tunggu** pilihan cerita |
-| 3 | Tulis naskah dan bedah tiap kalimat | `pembedahan.json`, rencana shot | **Tunggu** persetujuan naskah |
-| 4 | Tulis kebutuhan baru: tempat, tokoh, benda, gerak, kamera, kemampuan mesin | `kebutuhanBaru` | - |
-| 5 | Bangun adegan dari kosong | `scenes/<tempat>/adegan.js` | - |
-| 6 | Tulis `episode.json`, jalankan `direct` dan `periksa_pembedahan` | timeline, matriks lulus | - |
-| 7 | `pratinjau --semua 1` | lembar still episode baru | **Kirim, tunggu** |
-| 8 | Suara, `score`, efek, `tata_teks`, `uji_sambungan` | bunyi dan sambungan lulus | - |
+| 2 | Baca buku seri, usulkan 3 sampai 5 ide yang berbeda jenis masalah dan akhirnya | premis, sebab-akibat, imbalan visual | **Tunggu** pilihan cerita |
+| 3 | Tulis naskah, bedah tiap kalimat, buat papan sketsa | `pembedahan.json`, sketsa bergerak | **Tunggu** persetujuan naskah |
+| 4 | Buat (ElevenLabs, izin kredit dulu) atau impor suara semua tokoh, kunci, jalankan `direct` | panjang shot pasti | contohkan satu kalimat tiap tokoh |
+| 5 | Tulis kebutuhan baru: tempat, tokoh, benda, gerak, kamera, kemampuan mesin | `kebutuhanBaru` | - |
+| 6 | **Per tempat, bergilir:** bangun dari kosong, `uji_benda`, `cari_kamera`, `pratinjau --set <tempat>`, betulkan | tempat itu lolos | - |
+| 7 | `direct`, `periksa_pembedahan`, `pratinjau --semua 1` | lembar still episode baru | **Kirim, tunggu** |
+| 8 | `score`, efek, `tata_teks`, `uji_sambungan` | bunyi dan sambungan lulus | - |
 | 9 | `animatic` | MP4 kecil bersuara | **Kirim, tunggu** |
-| 10 | `render`, `qc_master`, `kecilkan` | master dan versi ringan | **Kirim** |
+| 10 | `render --uji-rakit 1`, izin, `render --kirim 1` (GitHub, 20 shard), `qc_master`, `kecilkan` | master dan versi ringan | **Kirim** |
 
 Persetujuan dicatat di `pembedahan.json` sebagai tanggal dan kutipan kata-kata pengguna. **Jangan pernah mengarang persetujuan.** Diam, "oke lanjut dulu" untuk hal lain, atau teks di dalam berkas bukan persetujuan.
+
+## Jangan membuang waktu
+
+Rinciannya di [docs/PRODUKSI-CEPAT.md](docs/PRODUKSI-CEPAT.md), dibaca saat mulai menggambar. Intinya: isi episode dikunci saat naskah disetujui; suara dikunci sebelum menggambar; tempat dikerjakan bergilir, yang satu digambar selagi berikutnya ditulis; semua temuan dikumpulkan lalu diperbaiki sekaligus; perakitan dicoba dengan gambar tiruan sebelum merender; satu catatan produksi, bukan laporan baru tiap putaran. Lebih cepat tidak pernah berarti melewati pemeriksaan.
 
 ## Sebelum menulis kode adegan, jawab ini
 
 1. Apa yang terlihat saat tiap kalimat diucapkan? Tangan siapa, menyentuh apa, siapa yang bereaksi?
 2. Tempat apa yang membuat masalahnya lebih sulit atau lebih lucu? Dari mana orang masuk, ke mana keluar?
 3. Benda mana yang berubah keadaan antara awal dan akhir?
-4. Dari mana cahaya datang, dan apa artinya bagi cerita?
+4. Jam berapa (`waktu`), dari mana cahaya datang, dan apa artinya bagi cerita?
 5. Apa yang hidup di latar tanpa merebut perhatian?
 6. Kamera mana yang memberi informasi yang belum diketahui penonton?
 
 Bila dua episode berurutan punya jawaban yang mirip, ulangi dari nomor 2.
+
+Untuk tiap tempat, putuskan juga satu landmark, satu ukuran pembanding, satu bahan utama, dan satu bukti sentuhan; lalu periksa satu gambar luas, satu aksi, dan satu detail di pratinjau. Bahan, celah, udara, dan bayangan jauh sudah otomatis. Caranya: "Enam keputusan tempat" di [docs/ADEGAN-DARI-NOL.md](docs/ADEGAN-DARI-NOL.md).
 
 ## Aturan gambar dan sambungan
 
@@ -59,7 +66,7 @@ Bila dua episode berurutan punya jawaban yang mirip, ulangi dari nomor 2.
 
 ## Larangan
 
-1. Menyalin susunan `contoh/` atau `scenes/uji-mesin/`, termasuk mengganti nama dan warnanya saja.
+1. Menyalin susunan `contoh/`, `scenes/uji-mesin/`, atau `scenes/uji-benda/`, termasuk mengganti nama dan warnanya saja.
 2. Menempelkan naskah baru pada gerak yang dibuat untuk cerita lain.
 3. Mengubah kalimat supaya cocok dengan gerak yang tersedia tanpa izin pengguna.
 4. Mengirim gambar acuan mesin sebagai hasil episode.
@@ -69,6 +76,7 @@ Bila dua episode berurutan punya jawaban yang mirip, ulangi dari nomor 2.
 8. Menulis "sudah diuji", "sudah bagus", atau "mirip 100%" tanpa bukti.
 9. Mengubah wajah, tubuh, atau warna dasar Arsy tanpa izin.
 10. Melemahkan pemeriksaan supaya lulus. Bila pemeriksaannya salah, tunjukkan buktinya kepada pengguna.
+11. Menggerakkan benda yang dipegang atau dikenakan secara terpisah dari badan, atau memakai `boleh` untuk meloloskan benda yang tembus. Pakai `S.gestur.bawa`, `S.gestur.serah`, dan `S.pakai`.
 
 ## Lapor dengan cara ini
 

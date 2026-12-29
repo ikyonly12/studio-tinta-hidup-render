@@ -7,9 +7,13 @@ class Rekaman(unittest.TestCase):
     def setUp(self): self.d = Path(tempfile.mkdtemp())
     def test_ejaan(self): self.assertEqual(R.bunyi('Nyanyi, dong!'), ['TD', 'AA', 'TD', 'IY', 'TD', 'OH', 'KG'])
     def test_mp3_24k_dan_mulut(self):
-        U.buat('mama baba papa', self.d / 'a.wav', cache=self.d / 'c'); subprocess.run(['ffmpeg', '-v', 'error', '-i', str(self.d / 'a.wav'), '-ar', '24000', str(self.d / 'a.mp3')], check=True)
+        U.buat('mama baba papa', self.d / 'a.wav', cache=self.d / 'c'); subprocess.run(['ffmpeg', '-v', 'error', '-i', str(self.d / 'a.wav'), '-ar', '24000', '-b:a', '64k', str(self.d / 'a.mp3')], check=True)
         r = R.pasang(self.d / 'a.mp3', 'mama baba papa', self.d / 's/l01.wav'); x, sr = sf.read(self.d / 's/l01.wav'); self.assertEqual((sr, len(x)), (48000, r['sampel'])); m = r['mulut']; self.assertEqual(m['mutu'], 'perkiraan-ejaan'); self.assertEqual(m['frames'], int(np.ceil(len(x) * 24 / sr)))
         self.assertGreaterEqual(len(m['frameRapat']), 6); self.assertGreater(max(v[2] for v in m['nilai']), 0.012)
+    def test_kompresan_rendah_ditolak(self):
+        U.buat('mama baba papa', self.d / 'a.wav', cache=self.d / 'c'); subprocess.run(['ffmpeg', '-v', 'error', '-i', str(self.d / 'a.wav'), '-ar', '24000', '-b:a', '32k', str(self.d / 'b.mp3')], check=True)
+        with self.assertRaisesRegex(ValueError, '32 kbit'): R.pasang(self.d / 'b.mp3', 'mama baba papa', self.d / 's/l02.wav')
+        self.assertFalse((self.d / 's/l02.wav').exists()); R.pasang(self.d / 'b.mp3', 'mama baba papa', self.d / 's/l02.wav', terima_rendah=True); self.assertTrue((self.d / 's/l02.wav').exists())
     def test_diam_saat_jeda(self):
         t = np.arange(48000) / 48000; s = 0.4 * np.sin(2 * np.pi * 180 * t[:24000]); x = np.concatenate([np.zeros(9600), s, np.zeros(24000), s, np.zeros(9600)]); sf.write(self.d / 'j.wav', x, 48000); m = np.array(R.pasang(self.d / 'j.wav', 'aku datang lagi', self.d / 'o.wav')['mulut']['nilai'])
         self.assertLess(m[20:26, 2].max(), 0.006); self.assertGreater(m[7:15, 2].max(), 0.012); self.assertGreater(m[31:40, 2].max(), 0.012)

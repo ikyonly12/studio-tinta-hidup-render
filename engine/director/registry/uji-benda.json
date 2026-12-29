@@ -1,0 +1,560 @@
+{
+ "id": "uji-benda",
+ "keterangan": "Acuan mesin: cara memegang benda, operan, dan alas kaki. Bukan untuk episode.",
+ "untuk": "acuan",
+ "acuan": true,
+ "stage": "scenes/uji-benda/stage.js",
+ "varian": "scenes/uji-benda/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-penguji",
+  "kuas-penerima"
+ ],
+ "aset": [
+  "kuas-penguji",
+  "benda",
+  "meja"
+ ],
+ "posisi": {
+  "benda": [
+   0,
+   0.7,
+   0.38
+  ],
+  "meja": [
+   0,
+   0.6,
+   0.42
+  ]
+ },
+ "profil": {
+  "kuas-penguji": {
+   "sebutan": "penguji mesin",
+   "gender": "laki-laki",
+   "umur": "anak"
+  },
+  "kuas-penerima": {
+   "sebutan": "penerima mesin",
+   "gender": "laki-laki",
+   "umur": "anak"
+  }
+ },
+ "kamera": {
+  "jepit-sedang": {
+   "pos": [
+    1.25,
+    1.35,
+    2.5
+   ],
+   "target": [
+    0,
+    0.85,
+    0.1
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "jepit-dekat": {
+   "pos": [
+    0.7,
+    1.15,
+    1.6
+   ],
+   "target": [
+    0,
+    0.88,
+    0.15
+   ],
+   "fov": 30,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "genggam-sedang": {
+   "pos": [
+    1.25,
+    1.35,
+    2.5
+   ],
+   "target": [
+    0,
+    0.85,
+    0.1
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "genggam-dekat": {
+   "pos": [
+    0.7,
+    1.15,
+    1.6
+   ],
+   "target": [
+    0,
+    0.88,
+    0.15
+   ],
+   "fov": 30,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "telapak-sedang": {
+   "pos": [
+    1.25,
+    1.35,
+    2.5
+   ],
+   "target": [
+    0,
+    0.85,
+    0.1
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "telapak-dekat": {
+   "pos": [
+    0.7,
+    1.15,
+    1.6
+   ],
+   "target": [
+    0,
+    0.88,
+    0.15
+   ],
+   "fov": 30,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "apit-sedang": {
+   "pos": [
+    1.25,
+    1.35,
+    2.5
+   ],
+   "target": [
+    0,
+    0.85,
+    0.1
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "apit-dekat": {
+   "pos": [
+    0.7,
+    1.15,
+    1.6
+   ],
+   "target": [
+    0,
+    0.88,
+    0.15
+   ],
+   "fov": 30,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "tadah-sedang": {
+   "pos": [
+    1.25,
+    1.35,
+    2.5
+   ],
+   "target": [
+    0,
+    0.85,
+    0.1
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "tadah-dekat": {
+   "pos": [
+    0.7,
+    1.15,
+    1.6
+   ],
+   "target": [
+    0,
+    0.88,
+    0.15
+   ],
+   "fov": 30,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "jinjing-sedang": {
+   "pos": [
+    1.25,
+    1.35,
+    2.5
+   ],
+   "target": [
+    0,
+    0.85,
+    0.1
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "jinjing-dekat": {
+   "pos": [
+    0.7,
+    1.15,
+    1.6
+   ],
+   "target": [
+    0,
+    0.88,
+    0.15
+   ],
+   "fov": 30,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "oper-sedang": {
+   "pos": [
+    1.25,
+    1.35,
+    2.5
+   ],
+   "target": [
+    0,
+    0.85,
+    0.1
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "oper-dekat": {
+   "pos": [
+    0.7,
+    1.15,
+    1.6
+   ],
+   "target": [
+    0,
+    0.88,
+    0.15
+   ],
+   "fov": 30,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "lompat-sedang": {
+   "pos": [
+    1.25,
+    1.35,
+    2.5
+   ],
+   "target": [
+    0,
+    0.85,
+    0.1
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "lompat-dekat": {
+   "pos": [
+    0.7,
+    1.15,
+    1.6
+   ],
+   "target": [
+    0,
+    0.88,
+    0.15
+   ],
+   "fov": 30,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  }
+ },
+ "aksi": {
+  "jepit": {
+   "rig": "kuas-penguji",
+   "benda": "benda",
+   "durasi": 4,
+   "titik": {
+    "ambil": 1.1,
+    "angkat": 1.9,
+    "taruh": 3.2
+   }
+  },
+  "genggam": {
+   "rig": "kuas-penguji",
+   "benda": "benda",
+   "durasi": 4,
+   "titik": {
+    "ambil": 1.1,
+    "angkat": 1.9,
+    "taruh": 3.2
+   }
+  },
+  "telapak": {
+   "rig": "kuas-penguji",
+   "benda": "benda",
+   "durasi": 4,
+   "titik": {
+    "ambil": 1.1,
+    "angkat": 1.9,
+    "taruh": 3.2
+   }
+  },
+  "apit": {
+   "rig": "kuas-penguji",
+   "benda": "benda",
+   "durasi": 4,
+   "titik": {
+    "ambil": 1.1,
+    "angkat": 1.9,
+    "taruh": 3.2
+   }
+  },
+  "tadah": {
+   "rig": "kuas-penguji",
+   "benda": "benda",
+   "durasi": 4,
+   "titik": {
+    "ambil": 1.1,
+    "angkat": 1.9,
+    "taruh": 3.2
+   }
+  },
+  "jinjing": {
+   "rig": "kuas-penguji",
+   "benda": "benda",
+   "durasi": 4,
+   "titik": {
+    "ambil": 1.1,
+    "angkat": 1.9,
+    "taruh": 3.2
+   }
+  },
+  "oper": {
+   "rig": "kuas-penguji",
+   "benda": "benda",
+   "durasi": 4,
+   "titik": {
+    "ambil": 1.1,
+    "angkat": 1.9,
+    "taruh": 3.2
+   }
+  },
+  "lompat": {
+   "rig": "kuas-penguji",
+   "benda": "sepatu kiri penguji",
+   "durasi": 4,
+   "titik": {
+    "puncak": 1.5
+   }
+  }
+ },
+ "tampilan": {
+  "jepit-sedang": {
+   "set": "ruang-uji",
+   "camera": "jepit-sedang",
+   "aksi": "jepit",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "jepit-dekat": {
+   "set": "ruang-uji",
+   "camera": "jepit-dekat",
+   "aksi": "jepit",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "genggam-sedang": {
+   "set": "ruang-uji",
+   "camera": "genggam-sedang",
+   "aksi": "genggam",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "genggam-dekat": {
+   "set": "ruang-uji",
+   "camera": "genggam-dekat",
+   "aksi": "genggam",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "telapak-sedang": {
+   "set": "ruang-uji",
+   "camera": "telapak-sedang",
+   "aksi": "telapak",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "telapak-dekat": {
+   "set": "ruang-uji",
+   "camera": "telapak-dekat",
+   "aksi": "telapak",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "apit-sedang": {
+   "set": "ruang-uji",
+   "camera": "apit-sedang",
+   "aksi": "apit",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "apit-dekat": {
+   "set": "ruang-uji",
+   "camera": "apit-dekat",
+   "aksi": "apit",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "tadah-sedang": {
+   "set": "ruang-uji",
+   "camera": "tadah-sedang",
+   "aksi": "tadah",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "tadah-dekat": {
+   "set": "ruang-uji",
+   "camera": "tadah-dekat",
+   "aksi": "tadah",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "jinjing-sedang": {
+   "set": "ruang-uji",
+   "camera": "jinjing-sedang",
+   "aksi": "jinjing",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "jinjing-dekat": {
+   "set": "ruang-uji",
+   "camera": "jinjing-dekat",
+   "aksi": "jinjing",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "oper-sedang": {
+   "set": "ruang-uji",
+   "camera": "oper-sedang",
+   "aksi": "oper",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "oper-dekat": {
+   "set": "ruang-uji",
+   "camera": "oper-dekat",
+   "aksi": "oper",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "lompat-sedang": {
+   "set": "ruang-uji",
+   "camera": "lompat-sedang",
+   "aksi": "lompat",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  },
+  "lompat-dekat": {
+   "set": "ruang-uji",
+   "camera": "lompat-dekat",
+   "aksi": "lompat",
+   "aset": [
+    "kuas-penguji",
+    "benda",
+    "meja"
+   ]
+  }
+ }
+}
