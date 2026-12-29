@@ -51,8 +51,14 @@
    "tanggal": "2026-12-30",
    "kutipan": "hook bayangan induk+ciap+cakar kucing, janji I will take Pip home. Alone."
   },
-  "still": null,
-  "animatic": null
+  "still": {
+   "tanggal": "2026-12-30",
+   "kutipan": "okay coba produksi 1 eps — aturan user: sesudah cerita disetujui eksekusi sampai jadi tanpa berhenti persetujuan still/animatic"
+  },
+  "animatic": {
+   "tanggal": "2026-12-30",
+   "kutipan": "okay coba produksi 1 eps — aturan user: sesudah cerita disetujui eksekusi sampai jadi tanpa berhenti persetujuan still/animatic"
+  }
  },
  "kebutuhanBaru": {
   "tempat": [
