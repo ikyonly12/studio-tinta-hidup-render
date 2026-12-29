@@ -1,0 +1,341 @@
+{
+ "id": "pasar-jam-e1",
+ "keterangan": "Pasar sore kaki Bukit Jam: bayangan induk, Pip di kolong gerobak jeruk, kucing oranye, keranjang ditolak, kotak sepatu, janji Arsy.",
+ "untuk": "arsy-e1",
+ "stage": "scenes/pasar-jam-e1/stage.js",
+ "varian": "scenes/pasar-jam-e1/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-market-woman"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kuas-market-woman",
+  "bayangan-induk",
+  "gerobak",
+  "pip",
+  "kucing-oranye",
+  "keranjang",
+  "kotak-sepatu"
+ ],
+ "posisi": {},
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-market-woman": {
+   "sebutan": "Penjual jeruk",
+   "gender": "perempuan",
+   "umur": "dewasa"
+  }
+ },
+ "kamera": {
+  "bayangan-luas": {
+   "pos": [
+    0.35,
+    1.65,
+    5.6
+   ],
+   "target": [
+    -0.25,
+    0.95,
+    -0.6
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   }
+  },
+  "ciap-rendah": {
+   "pos": [
+    0.8,
+    0.82,
+    2.75
+   ],
+   "target": [
+    -0.05,
+    0.5,
+    0
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0.2,
+    "ukuran": "sedang"
+   }
+  },
+  "selamat-samping": {
+   "pos": [
+    -1.65,
+    1.05,
+    2.65
+   ],
+   "target": [
+    -0.22,
+    0.55,
+    0.08
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "sayap-dekat": {
+   "pos": [
+    0.95,
+    1.18,
+    1.95
+   ],
+   "target": [
+    -0.08,
+    0.92,
+    0.3
+   ],
+   "fov": 33,
+   "ciri": {
+    "gerak": 0.17,
+    "ukuran": "dekat"
+   }
+  },
+  "keranjang-sedang": {
+   "pos": [
+    0.25,
+    1.35,
+    3.4
+   ],
+   "target": [
+    0.1,
+    0.85,
+    -0.1
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   }
+  },
+  "tolak-dekat": {
+   "pos": [
+    -0.15,
+    1.25,
+    2.55
+   ],
+   "target": [
+    0.05,
+    0.9,
+    0
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   }
+  },
+  "kotak-sedang": {
+   "pos": [
+    0.75,
+    1.1,
+    3.3
+   ],
+   "target": [
+    -0.2,
+    0.62,
+    1
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   }
+  },
+  "janji-luas": {
+   "pos": [
+    0.7,
+    1.55,
+    5.1
+   ],
+   "target": [
+    -0.1,
+    0.9,
+    -0.2
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0.35,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "bayangan": {
+   "rig": "kuas-arsy",
+   "benda": "bayangan-induk",
+   "durasi": 5,
+   "titik": {
+    "bayangan-lewat": 1.7,
+    "menunduk": 1.5,
+    "menengadah": 2.2
+   }
+  },
+  "ciap": {
+   "rig": "kuas-arsy",
+   "benda": "pip",
+   "durasi": 4.5,
+   "titik": {
+    "ciap-pertama": 0.8,
+    "cakar-dekat": 2.6,
+    "jongkok": 1.6
+   }
+  },
+  "selamat": {
+   "rig": "kuas-arsy",
+   "benda": "pip",
+   "durasi": 5.5,
+   "titik": {
+    "tangkap-pip": 2.6,
+    "cakar-sambar": 2.75,
+    "bangkit": 3.9
+   }
+  },
+  "sayap": {
+   "rig": "kuas-arsy",
+   "benda": "pip",
+   "durasi": 5,
+   "titik": {
+    "sentuh-sayap": 2.2,
+    "ciap": 3.1
+   }
+  },
+  "keranjang": {
+   "rig": "kuas-market-woman",
+   "benda": "keranjang",
+   "durasi": 5,
+   "titik": {
+    "keranjang-ulur": 1.8,
+    "arsy-menatap": 2.4
+   }
+  },
+  "tolak": {
+   "rig": "kuas-arsy",
+   "benda": "pip",
+   "durasi": 4.5,
+   "titik": {
+    "geleng": 1.4,
+    "keranjang-turun": 2.6
+   }
+  },
+  "kotak": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 6,
+   "titik": {
+    "buka-kotak": 0.9,
+    "pip-masuk-kotak": 3.6,
+    "pegang-kotak": 5.2
+   }
+  },
+  "janji": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 5.5,
+   "titik": {
+    "betulkan-kuncir": 0.8,
+    "angkat-kotak": 1.6,
+    "janji": 2.6
+   }
+  }
+ },
+ "tampilan": {
+  "bayangan-luas": {
+   "set": "pasar-sore",
+   "camera": "bayangan-luas",
+   "aksi": "bayangan",
+   "aset": [
+    "kuas-arsy",
+    "kuas-market-woman",
+    "bayangan-induk",
+    "gerobak"
+   ]
+  },
+  "ciap-rendah": {
+   "set": "pasar-sore",
+   "camera": "ciap-rendah",
+   "aksi": "ciap",
+   "aset": [
+    "kuas-arsy",
+    "pip",
+    "kucing-oranye",
+    "gerobak"
+   ]
+  },
+  "selamat-samping": {
+   "set": "pasar-sore",
+   "camera": "selamat-samping",
+   "aksi": "selamat",
+   "aset": [
+    "kuas-arsy",
+    "pip",
+    "kucing-oranye",
+    "gerobak"
+   ]
+  },
+  "sayap-dekat": {
+   "set": "pasar-sore",
+   "camera": "sayap-dekat",
+   "aksi": "sayap",
+   "aset": [
+    "kuas-arsy",
+    "pip"
+   ]
+  },
+  "keranjang-sedang": {
+   "set": "pasar-sore",
+   "camera": "keranjang-sedang",
+   "aksi": "keranjang",
+   "aset": [
+    "kuas-arsy",
+    "kuas-market-woman",
+    "keranjang",
+    "pip"
+   ]
+  },
+  "tolak-dekat": {
+   "set": "pasar-sore",
+   "camera": "tolak-dekat",
+   "aksi": "tolak",
+   "aset": [
+    "kuas-arsy",
+    "kuas-market-woman",
+    "keranjang",
+    "pip"
+   ]
+  },
+  "kotak-sedang": {
+   "set": "pasar-sore",
+   "camera": "kotak-sedang",
+   "aksi": "kotak",
+   "aset": [
+    "kuas-arsy",
+    "pip",
+    "kotak-sepatu"
+   ]
+  },
+  "janji-luas": {
+   "set": "pasar-sore",
+   "camera": "janji-luas",
+   "aksi": "janji",
+   "aset": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kuas-market-woman",
+    "gerobak"
+   ]
+  }
+ }
+}

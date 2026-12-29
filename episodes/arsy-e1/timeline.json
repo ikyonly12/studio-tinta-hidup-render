@@ -1,0 +1,1855 @@
+{
+ "skema": 1,
+ "episode": "arsy-e1",
+ "label": "DAY 1/10",
+ "style": "style-03",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "sampleRate": 48000,
+ "sampelPerFrame": 2000,
+ "seed": 101,
+ "totalFrames": 1836,
+ "totalSampel": 3672000,
+ "shots": [
+  {
+   "id": "s010",
+   "in": 0,
+   "out": 120,
+   "scene": "pasar-jam-e1",
+   "stage": "scenes/pasar-jam-e1/stage.js",
+   "varianBerkas": "scenes/pasar-jam-e1/varian.js",
+   "varian": "bayangan-luas",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "pasar-sore",
+   "camera": {
+    "id": "bayangan-luas",
+    "pos": [
+     0.35,
+     1.65,
+     5.6
+    ],
+    "target": [
+     -0.25,
+     0.95,
+     -0.6
+    ],
+    "fov": 36,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Bayangan burung besar melintas dan pasar menunduk, Arsy menengadah",
+   "motivasi": {
+    "because": "awal",
+    "set": "Pasar sore di kaki Bukit Jam adalah tempat Pip jatuh dan misi dimulai",
+    "action": "Arsy berhenti karena bayangan induk menutup pasar dan semua orang menunduk",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kuas-arsy",
+     "why": "Pasar, gerobak, dan Bukit Jam jauh harus terbaca sebelum ciap terdengar"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: satu-satunya yang menengadah melawan arah warga",
+     "bayangan-induk": "tanam: induk Pip hanya berupa bayangan sampai akhir musim",
+     "gerobak": "tempat: gerobak jeruk tempat Pip bersembunyi di bawahnya",
+     "kuas-market-woman": "pelaku: penjual jeruk ikut menunduk melindungi dagangannya"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "kuas-arsy",
+    "kuas-market-woman",
+    "bayangan-induk",
+    "gerobak"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "bayangan",
+     "in": 0,
+     "out": 120
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "bayangan-lewat": 41,
+    "menunduk": 36,
+    "menengadah": 53
+   },
+   "pegang": [],
+   "kontak": [],
+   "frames": 120,
+   "inSampel": 0,
+   "outSampel": 240000
+  },
+  {
+   "id": "s020",
+   "in": 120,
+   "out": 228,
+   "scene": "pasar-jam-e1",
+   "stage": "scenes/pasar-jam-e1/stage.js",
+   "varianBerkas": "scenes/pasar-jam-e1/varian.js",
+   "varian": "ciap-rendah",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "pasar-sore",
+   "camera": {
+    "id": "ciap-rendah",
+    "pos": [
+     0.8,
+     0.82,
+     2.75
+    ],
+    "target": [
+     -0.05,
+     0.5,
+     0
+    ],
+    "fov": 37,
+    "ciri": {
+     "gerak": 0.2,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Ciap kecil dari bawah gerobak dan cakar kucing mendekat",
+   "motivasi": {
+    "because": "s010.bayangan-lewat",
+    "action": "Arsy jongkok mencari sumber ciap yang tidak dilihat warga lain",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pip",
+     "why": "Kamera rendah membuka ruang gelap bawah gerobak tempat Pip dan cakar kucing bertemu",
+     "move": "Kamera turun mendekat mengikuti telinga Arsy ke sumber ciap di kolong gerobak"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: jongkok mengikuti bunyi ciap ke bawah gerobak",
+     "pip": "taruhan: anak burung kecil terjebak di bawah gerobak jeruk",
+     "kucing-oranye": "tanam: cakar kucing mendekat dan akan mengikuti sampai rumah",
+     "gerobak": "lawan: kolong gerobak menyembunyikan Pip dari pandangan pasar"
+    }
+   },
+   "ciri": {
+    "gerak": 0.2,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "pip",
+    "kucing-oranye",
+    "gerobak"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "ciap",
+     "in": 120,
+     "out": 228
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "ciap-pertama": 139,
+    "cakar-dekat": 182,
+    "jongkok": 158
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "look",
+    "alasan": "Arsy menengadah lalu ciap menarik pandangannya turun ke kolong gerobak"
+   },
+   "frames": 108,
+   "inSampel": 240000,
+   "outSampel": 456000
+  },
+  {
+   "id": "s030",
+   "in": 228,
+   "out": 360,
+   "scene": "pasar-jam-e1",
+   "stage": "scenes/pasar-jam-e1/stage.js",
+   "varianBerkas": "scenes/pasar-jam-e1/varian.js",
+   "varian": "selamat-samping",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "pasar-sore",
+   "camera": {
+    "id": "selamat-samping",
+    "pos": [
+     -1.65,
+     1.05,
+     2.65
+    ],
+    "target": [
+     -0.22,
+     0.55,
+     0.08
+    ],
+    "fov": 35,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Arsy menyambar Pip dengan dua tangan sebelum cakar kucing sampai",
+   "motivasi": {
+    "because": "s020.ciap-pertama",
+    "action": "Arsy menerjang masuk karena cakar kucing tinggal sejengkal dari Pip",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kuas-arsy",
+     "why": "Sudut samping memperlihatkan jarak cakar, tangan Arsy, dan Pip dalam satu garis"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: meluncur jongkok dan menyendok Pip dengan dua telapak",
+     "pip": "taruhan: Pip berpindah dari tanah ke telapak tangan Arsy",
+     "kucing-oranye": "lawan: cakarnya menyambar ruang kosong lalu kucing mundur kaget",
+     "gerobak": "tempat: roda dan kolong gerobak membingkai penyelamatan Pip"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "pip",
+    "kucing-oranye",
+    "gerobak"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "selamat",
+     "in": 228,
+     "out": 360
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "tangkap-pip": 290,
+    "cakar-sambar": 294,
+    "bangkit": 322
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Jongkok Arsy berlanjut menjadi terjang menyendok Pip"
+   },
+   "frames": 132,
+   "inSampel": 456000,
+   "outSampel": 720000
+  },
+  {
+   "id": "s040",
+   "in": 360,
+   "out": 480,
+   "scene": "pasar-jam-e1",
+   "stage": "scenes/pasar-jam-e1/stage.js",
+   "varianBerkas": "scenes/pasar-jam-e1/varian.js",
+   "varian": "sayap-dekat",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "pasar-sore",
+   "camera": {
+    "id": "sayap-dekat",
+    "pos": [
+     0.95,
+     1.18,
+     1.95
+    ],
+    "target": [
+     -0.08,
+     0.92,
+     0.3
+    ],
+    "fov": 33,
+    "ciri": {
+     "gerak": 0.17,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Sayap Pip terkilir menggantung dan Arsy menyentuhnya sangat pelan",
+   "motivasi": {
+    "because": "s030.tangkap-pip",
+    "action": "Arsy memeriksa sayap karena Pip tidak bisa terbang pulang sendiri",
+    "camera": {
+     "reason": "detail",
+     "on": "pip",
+     "why": "Kamera dekat membuat sayap terkilir dan sentuhan jari Arsy terbaca jelas",
+     "move": "Kamera merapat supaya sentuhan jari pada sayap terkilir terbaca"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: menadah Pip dan menyentuh sayapnya dengan satu jari",
+     "pip": "taruhan: sayap terkilir menggantung lemas di sisi badannya"
+    }
+   },
+   "ciri": {
+    "gerak": 0.17,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "kuas-arsy",
+    "pip"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "sayap",
+     "in": 360,
+     "out": 480
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "sentuh-sayap": 413,
+    "ciap": 434
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Pip yang selamat ternyata tidak bisa terbang sendiri"
+   },
+   "frames": 120,
+   "inSampel": 720000,
+   "outSampel": 960000
+  },
+  {
+   "id": "s050",
+   "in": 480,
+   "out": 600,
+   "scene": "pasar-jam-e1",
+   "stage": "scenes/pasar-jam-e1/stage.js",
+   "varianBerkas": "scenes/pasar-jam-e1/varian.js",
+   "varian": "keranjang-sedang",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "pasar-sore",
+   "camera": {
+    "id": "keranjang-sedang",
+    "pos": [
+     0.25,
+     1.35,
+     3.4
+    ],
+    "target": [
+     0.1,
+     0.85,
+     -0.1
+    ],
+    "fov": 35,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Penjual mengulurkan keranjang jeruk kosong untuk Pip",
+   "motivasi": {
+    "because": "s040.sentuh-sayap",
+    "action": "Penjual menawarkan keranjang karena kucing masih mengintai di dekat gerobaknya",
+    "camera": {
+     "reason": "reaksi",
+     "on": "keranjang",
+     "why": "Kamera sedang menangkap uluran keranjang dan wajah penjual yang menunggu jawaban"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: mendekap Pip sambil menatap keranjang yang diulurkan",
+     "kuas-market-woman": "pelaku: penjual mengulurkan keranjang kosong milik dagangannya",
+     "keranjang": "petunjuk: keranjang aman yang ditawarkan orang dewasa kepada Arsy",
+     "pip": "taruhan: Pip tetap di telapak Arsy selama tawaran berlangsung"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "kuas-market-woman",
+    "keranjang",
+    "pip"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "keranjang",
+     "in": 480,
+     "out": 600
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "keranjang-ulur": 523,
+    "arsy-menatap": 538
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Sayap terkilir Pip membuat penjual ikut campur menawarkan keranjang"
+   },
+   "frames": 120,
+   "inSampel": 960000,
+   "outSampel": 1200000
+  },
+  {
+   "id": "s060",
+   "in": 600,
+   "out": 708,
+   "scene": "pasar-jam-e1",
+   "stage": "scenes/pasar-jam-e1/stage.js",
+   "varianBerkas": "scenes/pasar-jam-e1/varian.js",
+   "varian": "tolak-dekat",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "pasar-sore",
+   "camera": {
+    "id": "tolak-dekat",
+    "pos": [
+     -0.15,
+     1.25,
+     2.55
+    ],
+    "target": [
+     0.05,
+     0.9,
+     0
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Arsy menggeleng menolak keranjang dan memutar badan melindungi Pip",
+   "motivasi": {
+    "because": "s050.keranjang-ulur",
+    "action": "Arsy menolak karena menerima keranjang berarti mengaku butuh bantuan orang dewasa",
+    "camera": {
+     "reason": "reaksi",
+     "on": "kuas-arsy",
+     "why": "Kamera dekat membaca gelengan Arsy dan keranjang yang diturunkan penjual"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: menggeleng keras lalu memutar bahu melindungi Pip",
+     "kuas-market-woman": "pelaku: penjual menarik keranjangnya kembali dengan kecewa",
+     "keranjang": "petunjuk: keranjang yang ditolak menunjukkan harga kesombongan Arsy",
+     "pip": "taruhan: Pip tetap menempel di telapak Arsy yang mendekapnya"
+    }
+   },
+   "ciri": {
+    "gerak": 0,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "kuas-arsy",
+    "kuas-market-woman",
+    "keranjang",
+    "pip"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "tolak",
+     "in": 600,
+     "out": 708
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "geleng": 634,
+    "keranjang-turun": 662
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Uluran keranjang dijawab gelengan dan putaran badan Arsy"
+   },
+   "frames": 108,
+   "inSampel": 1200000,
+   "outSampel": 1416000
+  },
+  {
+   "id": "s070",
+   "in": 708,
+   "out": 852,
+   "scene": "pasar-jam-e1",
+   "stage": "scenes/pasar-jam-e1/stage.js",
+   "varianBerkas": "scenes/pasar-jam-e1/varian.js",
+   "varian": "kotak-sedang",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "pasar-sore",
+   "camera": {
+    "id": "kotak-sedang",
+    "pos": [
+     0.75,
+     1.1,
+     3.3
+    ],
+    "target": [
+     -0.2,
+     0.62,
+     1
+    ],
+    "fov": 35,
+    "ciri": {
+     "gerak": 0.25,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Arsy mengambil kotak sepatunya dan memasukkan Pip ke dalamnya",
+   "motivasi": {
+    "because": "s060.geleng",
+    "action": "Arsy memakai kotak sepatu sendiri karena ia menolak keranjang penjual",
+    "camera": {
+     "reason": "detail",
+     "on": "kotak-sepatu",
+     "why": "Kamera sedang rendah mengikuti tangan Arsy memasukkan Pip ke kotak sepatu",
+     "move": "Kamera bergeser mengikuti tangan Arsy menurunkan Pip ke kotak"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: membuka kotak sepatunya lalu menurunkan Pip ke dalamnya",
+     "pip": "taruhan: Pip berpindah dari telapak ke alas kain di dalam kotak",
+     "kotak-sepatu": "tanam: kotak sepatu menjadi rumah berjalan Pip selama sepuluh hari"
+    }
+   },
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "pip",
+    "kotak-sepatu"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "kotak",
+     "in": 708,
+     "out": 852
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "buka-kotak": 730,
+    "pip-masuk-kotak": 794,
+    "pegang-kotak": 833
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Penolakan keranjang memaksa Arsy mencari wadahnya sendiri"
+   },
+   "frames": 144,
+   "inSampel": 1416000,
+   "outSampel": 1704000
+  },
+  {
+   "id": "s080",
+   "in": 852,
+   "out": 984,
+   "scene": "pasar-jam-e1",
+   "stage": "scenes/pasar-jam-e1/stage.js",
+   "varianBerkas": "scenes/pasar-jam-e1/varian.js",
+   "varian": "janji-luas",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "pasar-sore",
+   "camera": {
+    "id": "janji-luas",
+    "pos": [
+     0.7,
+     1.55,
+     5.1
+    ],
+    "target": [
+     -0.1,
+     0.9,
+     -0.2
+    ],
+    "fov": 36,
+    "ciri": {
+     "gerak": 0.35,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Arsy mengangkat kotak Pip dan berjanji di depan warga pasar",
+   "motivasi": {
+    "because": "s070.pip-masuk-kotak",
+    "action": "Arsy mengumumkan janji karena semua warga menatap kotak di tangannya",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-arsy",
+     "why": "Kamera luas memperlihatkan Arsy kecil berjanji di tengah warga dan Bukit Jam jauh",
+     "move": "Kamera mundur membuka pasar saat Arsy mengangkat kotak dan berjanji"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: membetulkan kuncir lalu mengangkat kotak Pip setinggi dada",
+     "kotak-sepatu": "taruhan: kotak berisi Pip menjadi bukti janji yang diucapkan Arsy",
+     "kuas-market-woman": "pelaku: penjual menyaksikan janji Arsy sambil memegang keranjangnya",
+     "gerobak": "tempat: gerobak jeruk menandai tempat misi Pip dimulai"
+    }
+   },
+   "ciri": {
+    "gerak": 0.35,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kuas-market-woman",
+    "gerobak"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "janji",
+     "in": 852,
+     "out": 984
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "betulkan-kuncir": 871,
+    "angkat-kotak": 890,
+    "janji": 914
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Pip yang sudah di kotak membuat Arsy berani mengumumkan misinya"
+   },
+   "frames": 132,
+   "inSampel": 1704000,
+   "outSampel": 1968000
+  },
+  {
+   "id": "s090",
+   "in": 984,
+   "out": 1104,
+   "scene": "jalan-pulang-e1",
+   "stage": "scenes/jalan-pulang-e1/stage.js",
+   "varianBerkas": "scenes/jalan-pulang-e1/varian.js",
+   "varian": "ikuti-ikuti",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "jalan-senja",
+   "camera": {
+    "id": "ikuti-ikuti",
+    "pos": [
+     -1.7,
+     1.25,
+     3.6
+    ],
+    "target": [
+     -1.2,
+     0.75,
+     0.1
+    ],
+    "fov": 35,
+    "ciri": {
+     "gerak": 2.2,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Arsy berjalan pulang membawa kotak dan kucing mengikuti di belakang pagar",
+   "motivasi": {
+    "because": "s080.angkat-kotak",
+    "set": "Jalan pulang senja adalah rute yang sama yang akan diulang sepuluh hari",
+    "action": "Arsy pulang sebelum gelap karena Pip harus aman di rumah malam ini",
+    "camera": {
+     "reason": "ikuti",
+     "on": "kuas-arsy",
+     "why": "Kamera mengikuti langkah Arsy sementara kucing menyelinap di lapis belakang",
+     "move": "Kamera mengikuti Arsy berjalan pulang sementara kucing menguntit di belakang pagar"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: berjalan cepat mendekap kotak Pip di dada",
+     "kotak-sepatu": "taruhan: kotak Pip bergoyang mengikuti langkah cepat Arsy",
+     "kucing-oranye": "lawan: kucing mengikuti diam-diam di belakang pagar rumah warga"
+    }
+   },
+   "ciri": {
+    "gerak": 2.2,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kucing-oranye"
+   ],
+   "samples": 16,
+   "transition": "kuas",
+   "aksi": [
+    {
+     "id": "ikuti",
+     "in": 984,
+     "out": 1104
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "mata-kucing": 1051,
+    "kontak": 994
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "place",
+    "alasan": "Janji di pasar langsung dibayar langkah pulang membawa kotak"
+   },
+   "masuk": {
+    "jenis": "kuas",
+    "opsi": {
+     "arah": "kanan"
+    },
+    "benih": 978,
+    "frames": 12,
+    "dari": 978,
+    "sampai": 990,
+    "gagangA": 0,
+    "gagangB": 0
+   },
+   "frames": 120,
+   "inSampel": 1968000,
+   "outSampel": 2208000
+  },
+  {
+   "id": "s100",
+   "in": 1104,
+   "out": 1212,
+   "scene": "jalan-pulang-e1",
+   "stage": "scenes/jalan-pulang-e1/stage.js",
+   "varianBerkas": "scenes/jalan-pulang-e1/varian.js",
+   "varian": "hadang-rendah",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "jalan-senja",
+   "camera": {
+    "id": "hadang-rendah",
+    "pos": [
+     1.7,
+     0.55,
+     2.9
+    ],
+    "target": [
+     0.05,
+     0.62,
+     0.25
+    ],
+    "fov": 36,
+    "ciri": {
+     "gerak": 0.25,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Kucing melompat menghadang jalan dan Arsy menjadikan badannya perisai kotak",
+   "motivasi": {
+    "because": "s090.mata-kucing",
+    "action": "Arsy berhenti dan berputar karena kucing menghadang tepat di depan kakinya",
+    "camera": {
+     "reason": "tekan",
+     "on": "kucing-oranye",
+     "why": "Kamera rendah membuat kucing terasa besar menghadang Arsy dan kotaknya",
+     "move": "Kamera merapat rendah saat kucing menghadang dan Arsy melindungi kotak"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: berputar menjadikan punggung dan lengannya perisai kotak",
+     "kotak-sepatu": "taruhan: kotak Pip disembunyikan di balik badan Arsy",
+     "kucing-oranye": "lawan: kucing duduk menghadang jalan sambil menatap kotak"
+    }
+   },
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kucing-oranye"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "hadang",
+     "in": 1104,
+     "out": 1212
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "perisai-kotak": 1140,
+    "kontak": 1114
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Kucing yang mengikuti akhirnya menghadang jalan pulang"
+   },
+   "frames": 108,
+   "inSampel": 2208000,
+   "outSampel": 2424000
+  },
+  {
+   "id": "s110",
+   "in": 1212,
+   "out": 1344,
+   "scene": "jalan-pulang-e1",
+   "stage": "scenes/jalan-pulang-e1/stage.js",
+   "varianBerkas": "scenes/jalan-pulang-e1/varian.js",
+   "varian": "lempar-samping",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "jalan-senja",
+   "camera": {
+    "id": "lempar-samping",
+    "pos": [
+     -0.2,
+     1.15,
+     3.7
+    ],
+    "target": [
+     0.35,
+     0.7,
+     0.1
+    ],
+    "fov": 35,
+    "ciri": {
+     "gerak": 0.55,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Arsy melepas satu sepatunya dan melemparkannya melewati kucing",
+   "motivasi": {
+    "because": "s100.perisai-kotak",
+    "action": "Arsy mengorbankan sepatu karena kotak Pip tidak boleh jadi umpan kucing",
+    "camera": {
+     "reason": "ungkap",
+     "on": "sepatu-lempar",
+     "why": "Sudut samping memperlihatkan sepatu terbang melewati kucing yang berbalik mengejarnya",
+     "move": "Kamera menggeser mengikuti sepatu yang dilempar melewati kucing"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: berjingkat melepas sepatu kanan lalu melemparkannya jauh",
+     "kotak-sepatu": "taruhan: kotak Pip tetap aman di lengan kiri Arsy selama lemparan",
+     "kucing-oranye": "lawan: kucing berbalik mengejar sepatu yang terbang melewatinya",
+     "sepatu-lempar": "tanam: sepatu kuning Arsy menjadi pengalih yang hilang sebelah"
+    }
+   },
+   "ciri": {
+    "gerak": 0.55,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kucing-oranye",
+    "sepatu-lempar"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "lempar",
+     "in": 1212,
+     "out": 1344
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "sepatu-lepas": 1284,
+    "sepatu-mendarat": 1301,
+    "kontak": 1265
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Hadangan kucing memaksa Arsy mencari pengalih selain Pip"
+   },
+   "frames": 132,
+   "inSampel": 2424000,
+   "outSampel": 2688000
+  },
+  {
+   "id": "s120",
+   "in": 1344,
+   "out": 1464,
+   "scene": "jalan-pulang-e1",
+   "stage": "scenes/jalan-pulang-e1/stage.js",
+   "varianBerkas": "scenes/jalan-pulang-e1/varian.js",
+   "varian": "pincang-luas",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "jalan-senja",
+   "camera": {
+    "id": "pincang-luas",
+    "pos": [
+     0.4,
+     1.6,
+     5.2
+    ],
+    "target": [
+     0.2,
+     0.8,
+     -0.2
+    ],
+    "fov": 36,
+    "ciri": {
+     "gerak": 1.5,
+     "ukuran": "luas"
+    }
+   },
+   "intent": "Arsy pulang pincang satu sepatu sambil mendekap kotak Pip",
+   "motivasi": {
+    "because": "s110.sepatu-lepas",
+    "action": "Arsy tetap berlari pulang karena malam turun dan Pip belum aman",
+    "camera": {
+     "reason": "lega",
+     "on": "kuas-arsy",
+     "why": "Kamera luas memperlihatkan langkah pincang Arsy menuju rumah berlampu di ujung jalan",
+     "move": "Kamera mengikuti lari pincang Arsy menuju rumah berlampu"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: berlari pincang dengan satu kaki bersepatu dan satu bertelanjang",
+     "kotak-sepatu": "taruhan: kotak Pip tetap terdekap aman selama lari pincang",
+     "sepatu-lempar": "bayar: sepatu yang dilempar kini hilang dan kaki Arsy kosong sebelah",
+     "kucing-oranye": "lawan: kucing menahan sepatu Arsy di tepi jalan belakang"
+    }
+   },
+   "ciri": {
+    "gerak": 1.5,
+    "ukuran": "luas"
+   },
+   "assets": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "sepatu-lempar",
+    "kucing-oranye"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "pincang",
+     "in": 1344,
+     "out": 1464
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "langkah-pincang": 1373,
+    "kontak": 1354
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Lemparan sepatu berlanjut menjadi lari pulang pincang"
+   },
+   "frames": 120,
+   "inSampel": 2688000,
+   "outSampel": 2928000
+  },
+  {
+   "id": "s130",
+   "in": 1464,
+   "out": 1584,
+   "scene": "pintu-malam-e1",
+   "stage": "scenes/pintu-malam-e1/stage.js",
+   "varianBerkas": "scenes/pintu-malam-e1/varian.js",
+   "varian": "panggilan-sedang",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "kamar-malam",
+   "camera": {
+    "id": "panggilan-sedang",
+    "pos": [
+     1.35,
+     1.3,
+     3.4
+    ],
+    "target": [
+     -0.25,
+     0.85,
+     -0.2
+    ],
+    "fov": 35,
+    "ciri": {
+     "gerak": 0.25,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Panggilan induk dua nada dari Bukit Jam dan Pip menjawab dari kotak",
+   "motivasi": {
+    "because": "s120.langkah-pincang",
+    "set": "Kamar malam Arsy adalah tempat Pip harus selamat sampai pagi",
+    "action": "Arsy menoleh ke jendela karena panggilan induk terdengar dari arah Bukit Jam",
+    "camera": {
+     "reason": "pandang",
+     "on": "pip",
+     "why": "Kamera sedang menghadap jendela dan kotak supaya panggilan dan jawaban Pip terbaca",
+     "move": "Kamera merapat saat panggilan induk membuat Arsy dan Pip menoleh ke jendela"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: berlutut di samping kotak menoleh ke jendela yang gelap",
+     "pip": "taruhan: Pip mengangkat kepala menjawab panggilan induknya dari kotak",
+     "kotak-sepatu": "tempat: kotak sepatu menjadi tempat tidur Pip di lantai kamar",
+     "bayangan-induk": "bayar: bayangan induk di pasar kini menjadi panggilan dari Bukit Jam"
+    }
+   },
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "pip",
+    "kotak-sepatu",
+    "bayangan-induk"
+   ],
+   "samples": 16,
+   "transition": "cahaya",
+   "aksi": [
+    {
+     "id": "panggilan",
+     "in": 1464,
+     "out": 1584
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "panggilan-induk": 1502,
+    "kontak": 1483
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "place",
+    "alasan": "Lari pulang pincang berakhir di kamar tempat Pip bermalam"
+   },
+   "masuk": {
+    "jenis": "cahaya",
+    "opsi": {
+     "pusat": [
+      0.7,
+      0.3
+     ]
+    },
+    "benih": 1378,
+    "frames": 18,
+    "dari": 1455,
+    "sampai": 1473,
+    "gagangA": 0,
+    "gagangB": 0
+   },
+   "frames": 120,
+   "inSampel": 2928000,
+   "outSampel": 3168000
+  },
+  {
+   "id": "s140",
+   "in": 1584,
+   "out": 1704,
+   "scene": "pintu-malam-e1",
+   "stage": "scenes/pintu-malam-e1/stage.js",
+   "varianBerkas": "scenes/pintu-malam-e1/varian.js",
+   "varian": "selimut-dekat",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "kamar-malam",
+   "camera": {
+    "id": "selimut-dekat",
+    "pos": [
+     1.35,
+     1.18,
+     2.95
+    ],
+    "target": [
+     -0.22,
+     0.72,
+     0.28
+    ],
+    "fov": 34,
+    "ciri": {
+     "gerak": 0.2,
+     "ukuran": "dekat"
+    }
+   },
+   "intent": "Arsy menyelimuti Pip di kotak dan kepalanya mulai mengantuk",
+   "motivasi": {
+    "because": "s130.panggilan-induk",
+    "action": "Arsy menyelimuti Pip karena malam dingin dan sayapnya belum sembuh",
+    "camera": {
+     "reason": "detail",
+     "on": "kotak-sepatu",
+     "why": "Kamera dekat mengikuti jari Arsy merapikan selimut kecil di sekeliling Pip",
+     "move": "Kamera merapat mengikuti jari Arsy menyelimuti Pip"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: merapikan selimut Pip lalu menahan kantuk di samping kotak",
+     "pip": "taruhan: Pip meringkuk tenang di bawah selimut kecilnya",
+     "kotak-sepatu": "bayar: kotak sepatu kini benar-benar menjadi tempat tidur Pip"
+    }
+   },
+   "ciri": {
+    "gerak": 0.2,
+    "ukuran": "dekat"
+   },
+   "assets": [
+    "kuas-arsy",
+    "pip",
+    "kotak-sepatu"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "selimut",
+     "in": 1584,
+     "out": 1704
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "selimut-pip": 1632,
+    "kontak": 1598
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Jawaban Pip kepada induknya membuat Arsy menenangkan Pip tidur"
+   },
+   "frames": 120,
+   "inSampel": 3168000,
+   "outSampel": 3408000
+  },
+  {
+   "id": "s150",
+   "in": 1704,
+   "out": 1836,
+   "scene": "pintu-malam-e1",
+   "stage": "scenes/pintu-malam-e1/stage.js",
+   "varianBerkas": "scenes/pintu-malam-e1/varian.js",
+   "varian": "cakar-rendah",
+   "timpa": {},
+   "frameLokal": 0,
+   "set": "kamar-malam",
+   "camera": {
+    "id": "cakar-rendah",
+    "pos": [
+     -0.45,
+     0.95,
+     4.6
+    ],
+    "target": [
+     0.25,
+     0.55,
+     0.18
+    ],
+    "fov": 42,
+    "ciri": {
+     "gerak": 0.25,
+     "ukuran": "sedang"
+    }
+   },
+   "intent": "Cakar kucing menyelinap di bawah pintu dan kotak Pip bergetar",
+   "motivasi": {
+    "because": "s140.selimut-pip",
+    "action": "Kotak bergetar karena Pip mencium kucing yang sudah sampai di pintu rumah",
+    "camera": {
+     "reason": "detail",
+     "on": "kotak-sepatu",
+     "why": "Kamera rendah sejajar lantai memperlihatkan celah pintu, cakar, dan kotak bergetar",
+     "move": "Kamera merapat rendah ke celah pintu saat cakar menyelinap masuk"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: tertidur di samping kotak tanpa menyadari cakar di pintu",
+     "pip": "taruhan: Pip bergetar di dalam kotak merasakan kucing mendekat",
+     "kotak-sepatu": "taruhan: kotak Pip bergetar kecil di lantai dekat pintu",
+     "kucing-oranye": "bayar: kucing yang mengikuti sejak pasar kini tahu rumah Arsy",
+     "cakar-kucing": "pemicu: cakar oranye menyelinap masuk di bawah pintu kamar"
+    }
+   },
+   "ciri": {
+    "gerak": 0.25,
+    "ukuran": "sedang"
+   },
+   "assets": [
+    "kuas-arsy",
+    "pip",
+    "kotak-sepatu",
+    "kucing-oranye",
+    "cakar-kucing"
+   ],
+   "samples": 16,
+   "transition": "cut",
+   "aksi": [
+    {
+     "id": "cakar",
+     "in": 1704,
+     "out": 1836
+    }
+   ],
+   "ekspresi": [],
+   "tatapan": [],
+   "titik": {
+    "cakar-masuk": 1762,
+    "kontak": 1762
+   },
+   "pegang": [],
+   "kontak": [],
+   "sambung": {
+    "jenis": "cause",
+    "alasan": "Kucing yang mengikuti pulang akhirnya sampai di bawah pintu"
+   },
+   "frames": 132,
+   "inSampel": 3408000,
+   "outSampel": 3672000
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narator",
+   "diLuar": true,
+   "text": "Day one of ten.",
+   "intent": "Hari pertama dari sepuluh hari perjalanan menuju Bukit Jam dimulai",
+   "stress": [],
+   "shot": "s010",
+   "in": 18,
+   "out": 52,
+   "inSampel": 36000,
+   "outSampel": 103200,
+   "gainDb": 0,
+   "pan": 0,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l02",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "Who's crying?",
+   "intent": "Yang menangis adalah anak burung kecil dan kucing sudah menemukannya lebih dulu",
+   "stress": [],
+   "shot": "s020",
+   "in": 138,
+   "out": 162,
+   "inSampel": 276000,
+   "outSampel": 324000,
+   "gainDb": 0,
+   "pan": 0.046,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l03",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "Got you. Easy, easy.",
+   "intent": "Arsy lebih cepat dari kucing dan Pip kini aman di tangannya",
+   "stress": [],
+   "shot": "s030",
+   "in": 246,
+   "out": 290,
+   "inSampel": 492000,
+   "outSampel": 578400,
+   "gainDb": 0,
+   "pan": 0.143,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l04",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "Your wing... okay. Okay.",
+   "intent": "Pip tidak bisa terbang karena sayapnya terkilir sehingga harus dibawa pulang",
+   "stress": [],
+   "shot": "s040",
+   "in": 378,
+   "out": 426,
+   "inSampel": 756000,
+   "outSampel": 852000,
+   "gainDb": 0,
+   "pan": 0.323,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l05",
+   "speaker": "market-woman",
+   "diLuar": false,
+   "text": "Here, dear. This basket's safer.",
+   "intent": "Orang dewasa menawarkan jalan aman yang bisa membuat Arsy tidak sendirian",
+   "stress": [],
+   "shot": "s050",
+   "in": 498,
+   "out": 551,
+   "inSampel": 996000,
+   "outSampel": 1101600,
+   "gainDb": 0,
+   "pan": -0.087,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l06",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "No. Pip stays with me.",
+   "intent": "Arsy memilih memikul Pip sendiri dan menolak bantuan pertama musim ini",
+   "stress": [],
+   "shot": "s060",
+   "in": 618,
+   "out": 662,
+   "inSampel": 1236000,
+   "outSampel": 1322400,
+   "gainDb": 0,
+   "pan": -0.058,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l07",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "My box. My way.",
+   "intent": "Pip kini punya rumah berjalan buatan Arsy sendiri bukan pemberian penjual",
+   "stress": [],
+   "shot": "s070",
+   "in": 726,
+   "out": 765,
+   "inSampel": 1452000,
+   "outSampel": 1528800,
+   "gainDb": 0,
+   "pan": 0.496,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l08",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "I will take Pip home. Alone.",
+   "intent": "Janji sepuluh hari diucapkan di depan saksi sehingga harganya akan ditagih musim ini",
+   "stress": [],
+   "shot": "s080",
+   "in": 870,
+   "out": 933,
+   "inSampel": 1740000,
+   "outSampel": 1864800,
+   "gainDb": 0,
+   "pan": 0.037,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l09",
+   "speaker": "narator",
+   "diLuar": true,
+   "text": "Something followed her home.",
+   "intent": "Kucing mengetahui arah pulang Arsy tanpa sepengetahuan Arsy sendiri",
+   "stress": [],
+   "shot": "s090",
+   "in": 1002,
+   "out": 1046,
+   "inSampel": 2004000,
+   "outSampel": 2090400,
+   "gainDb": 0,
+   "pan": 0,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l10",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "Back off. Not yours.",
+   "intent": "Kucing tidak menyerah dan jalan pulang Arsy tertutup olehnya",
+   "stress": [],
+   "shot": "s100",
+   "in": 1122,
+   "out": 1161,
+   "inSampel": 2244000,
+   "outSampel": 2320800,
+   "gainDb": 0,
+   "pan": 0.073,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l11",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "Fetch... this!",
+   "intent": "Arsy membayar jalan pulang dengan satu sepatunya sendiri",
+   "stress": [],
+   "shot": "s110",
+   "in": 1230,
+   "out": 1259,
+   "inSampel": 2460000,
+   "outSampel": 2517600,
+   "gainDb": 0,
+   "pan": -0.28,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l12",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "One shoe. Still faster than you.",
+   "intent": "Harga hari pertama terlihat di kaki Arsy dan Pip berhasil dibawa pulang",
+   "stress": [],
+   "shot": "s120",
+   "in": 1362,
+   "out": 1420,
+   "inSampel": 2724000,
+   "outSampel": 2839200,
+   "gainDb": 0,
+   "pan": -0.109,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l13",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "Hear that? That's home.",
+   "intent": "Induk Pip masih mencari dari Bukit Jam dan Pip mendengar panggilannya",
+   "stress": [],
+   "shot": "s130",
+   "in": 1482,
+   "out": 1530,
+   "inSampel": 2964000,
+   "outSampel": 3060000,
+   "gainDb": 0,
+   "pan": 0.115,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l14",
+   "speaker": "arsy",
+   "diLuar": false,
+   "text": "Sleep. I'll watch.",
+   "intent": "Pip selamat malam ini dan Arsy membayar janjinya dengan berjaga",
+   "stress": [],
+   "shot": "s140",
+   "in": 1602,
+   "out": 1641,
+   "inSampel": 3204000,
+   "outSampel": 3280800,
+   "gainDb": 0,
+   "pan": 0.305,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  },
+  {
+   "id": "l15",
+   "speaker": "narator",
+   "diLuar": true,
+   "text": "How did it find her?",
+   "intent": "Kucing menemukan rumah Arsy dan besok Pip tidak lagi aman di sini",
+   "stress": [],
+   "shot": "s150",
+   "in": 1722,
+   "out": 1766,
+   "inSampel": 3444000,
+   "outSampel": 3530400,
+   "gainDb": 0,
+   "pan": 0,
+   "take": {
+    "berkas": null,
+    "sumber": "perkiraan"
+   }
+  }
+ ],
+ "teks": [
+  {
+   "in": 18,
+   "out": 52,
+   "text": "Day one of ten.",
+   "baris": "l01",
+   "suara": "narator"
+  },
+  {
+   "in": 138,
+   "out": 162,
+   "text": "Who's crying?",
+   "baris": "l02",
+   "suara": "tokoh"
+  },
+  {
+   "in": 246,
+   "out": 264,
+   "text": "Got you.",
+   "baris": "l03",
+   "suara": "tokoh"
+  },
+  {
+   "in": 264,
+   "out": 277,
+   "text": "Easy,",
+   "baris": "l03",
+   "suara": "tokoh"
+  },
+  {
+   "in": 277,
+   "out": 290,
+   "text": "easy.",
+   "baris": "l03",
+   "suara": "tokoh"
+  },
+  {
+   "in": 378,
+   "out": 402,
+   "text": "Your wing...",
+   "baris": "l04",
+   "suara": "tokoh"
+  },
+  {
+   "in": 402,
+   "out": 414,
+   "text": "okay.",
+   "baris": "l04",
+   "suara": "tokoh"
+  },
+  {
+   "in": 414,
+   "out": 426,
+   "text": "Okay.",
+   "baris": "l04",
+   "suara": "tokoh"
+  },
+  {
+   "in": 498,
+   "out": 508,
+   "text": "Here,",
+   "baris": "l05",
+   "suara": "tokoh"
+  },
+  {
+   "in": 508,
+   "out": 519,
+   "text": "dear.",
+   "baris": "l05",
+   "suara": "tokoh"
+  },
+  {
+   "in": 519,
+   "out": 551,
+   "text": "This basket's safer.",
+   "baris": "l05",
+   "suara": "tokoh"
+  },
+  {
+   "in": 618,
+   "out": 627,
+   "text": "No.",
+   "baris": "l06",
+   "suara": "tokoh"
+  },
+  {
+   "in": 627,
+   "out": 662,
+   "text": "Pip stays with me.",
+   "baris": "l06",
+   "suara": "tokoh"
+  },
+  {
+   "in": 726,
+   "out": 746,
+   "text": "My box.",
+   "baris": "l07",
+   "suara": "tokoh"
+  },
+  {
+   "in": 746,
+   "out": 765,
+   "text": "My way.",
+   "baris": "l07",
+   "suara": "tokoh"
+  },
+  {
+   "in": 870,
+   "out": 917,
+   "text": "I will take Pip home.",
+   "baris": "l08",
+   "suara": "tokoh"
+  },
+  {
+   "in": 917,
+   "out": 933,
+   "text": "Alone.",
+   "baris": "l08",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1002,
+   "out": 1046,
+   "text": "Something followed her home.",
+   "baris": "l09",
+   "suara": "narator"
+  },
+  {
+   "in": 1122,
+   "out": 1141,
+   "text": "Back off.",
+   "baris": "l10",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1141,
+   "out": 1161,
+   "text": "Not yours.",
+   "baris": "l10",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1230,
+   "out": 1247,
+   "text": "Fetch...",
+   "baris": "l11",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1247,
+   "out": 1259,
+   "text": "this!",
+   "baris": "l11",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1362,
+   "out": 1380,
+   "text": "One shoe.",
+   "baris": "l12",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1380,
+   "out": 1420,
+   "text": "Still faster than you.",
+   "baris": "l12",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1482,
+   "out": 1504,
+   "text": "Hear that?",
+   "baris": "l13",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1504,
+   "out": 1530,
+   "text": "That's home.",
+   "baris": "l13",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1602,
+   "out": 1617,
+   "text": "Sleep.",
+   "baris": "l14",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1617,
+   "out": 1641,
+   "text": "I'll watch.",
+   "baris": "l14",
+   "suara": "tokoh"
+  },
+  {
+   "in": 1722,
+   "out": 1766,
+   "text": "How did it find her?",
+   "baris": "l15",
+   "suara": "narator"
+  }
+ ],
+ "teksY": 0.76,
+ "cues": [
+  {
+   "id": "s010-kain-kibas-0",
+   "shot": "s010",
+   "sound": "kain-kibas",
+   "stem": "foley",
+   "atSampel": 81600,
+   "frame": 40,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 101,
+   "acuan": "bayangan.bayangan-lewat"
+  },
+  {
+   "id": "s030-tangkap-0",
+   "shot": "s030",
+   "sound": "tangkap",
+   "stem": "foley",
+   "atSampel": 580800,
+   "frame": 290,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 301,
+   "acuan": "selamat.tangkap-pip"
+  },
+  {
+   "id": "s070-kotak-buka-0",
+   "shot": "s070",
+   "sound": "kotak-buka",
+   "stem": "foley",
+   "atSampel": 1459200,
+   "frame": 729,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 701,
+   "acuan": "kotak.buka-kotak"
+  },
+  {
+   "id": "s090-sapuan-layar-transisi",
+   "shot": "s090",
+   "sound": "sapuan-layar",
+   "stem": "efek",
+   "atSampel": 1956000,
+   "frame": 978,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 978,
+   "acuan": "transition"
+  },
+  {
+   "id": "s110-mendarat-0",
+   "shot": "s110",
+   "sound": "mendarat",
+   "stem": "foley",
+   "atSampel": 2601600,
+   "frame": 1300,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1101,
+   "acuan": "lempar.sepatu-mendarat"
+  },
+  {
+   "id": "s130-cahaya-layar-transisi",
+   "shot": "s130",
+   "sound": "cahaya-layar",
+   "stem": "efek",
+   "atSampel": 2909520,
+   "frame": 1454,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1378,
+   "acuan": "transition"
+  },
+  {
+   "id": "s150-kayu-derit-0",
+   "shot": "s150",
+   "sound": "kayu-derit",
+   "stem": "foley",
+   "atSampel": 3523200,
+   "frame": 1761,
+   "pan": 0,
+   "gainDb": 0,
+   "seed": 1501,
+   "acuan": "cakar.cakar-masuk"
+  }
+ ],
+ "ambience": [],
+ "music": [],
+ "mix": {
+  "lufs": -14,
+  "truePeakDb": -1
+ },
+ "peringatan": [
+  "l01: belum ada take, durasi 1.4 dtk hanya perkiraan",
+  "l02: belum ada take, durasi 1 dtk hanya perkiraan",
+  "l03: belum ada take, durasi 1.8 dtk hanya perkiraan",
+  "l04: belum ada take, durasi 2 dtk hanya perkiraan",
+  "l05: belum ada take, durasi 2.2 dtk hanya perkiraan",
+  "l06: belum ada take, durasi 1.8 dtk hanya perkiraan",
+  "l07: belum ada take, durasi 1.6 dtk hanya perkiraan",
+  "l08: belum ada take, durasi 2.6 dtk hanya perkiraan",
+  "l09: belum ada take, durasi 1.8 dtk hanya perkiraan",
+  "l10: belum ada take, durasi 1.6 dtk hanya perkiraan",
+  "l11: belum ada take, durasi 1.2 dtk hanya perkiraan",
+  "l12: belum ada take, durasi 2.4 dtk hanya perkiraan",
+  "l13: belum ada take, durasi 2 dtk hanya perkiraan",
+  "l14: belum ada take, durasi 1.6 dtk hanya perkiraan",
+  "l15: belum ada take, durasi 1.8 dtk hanya perkiraan"
+ ],
+ "sumber": "3773b03671e5da697f75d67c72a28ecc773ebf38f3b00e9fb3f1246502353175"
+}

@@ -1,0 +1,591 @@
+{
+ "episode": "arsy-e1",
+ "versi": 2,
+ "premis": "Arsy menyelamatkan Pip anak burung bersayap terkilir dari kucing pasar dan berjanji membawanya pulang ke Bukit Jam dalam sepuluh hari sendirian.",
+ "sebabAkibat": "Karena Arsy menolak keranjang penjual dan memakai kotak sepatunya sendiri, maka ia harus melempar satu sepatunya untuk mengalihkan kucing dan pulang pincang.",
+ "imbalanVisual": "Bayangan induk menyapu pasar, penyelamatan Pip dari cakar kucing, lemparan sepatu pengalih, dan cakar kucing menyelinap di bawah pintu malam.",
+ "durasi": {
+  "detik": 76,
+  "sumber": "70-80 dtk, 12-18 shot (brief produksi Arsy E1)"
+ },
+ "pemeran": [
+  {
+   "siapa": "market-woman",
+   "mau": "menjual jeruknya sebelum pasar tutup dan menjaga gerobaknya dari kucing",
+   "sebelumDatang": "menata jeruk di gerobak dan mengusir kucing dari kolongnya"
+  }
+ ],
+ "tebakan": [
+  {
+   "shot": "s060",
+   "sebelum": "Arsy menerima keranjang aman dari penjual",
+   "sesudah": "Arsy menolak bantuan dan memikul Pip sendiri",
+   "karena": "ia menggeleng dan memutar badan melindungi Pip"
+  },
+  {
+   "shot": "s110",
+   "sebelum": "kucing menghadang dan Arsy terjebak di jalan",
+   "sesudah": "Arsy mengorbankan sepatunya dan kucing mengejar pengalih",
+   "karena": "sepatu kuning terbang melewati kucing yang berbalik mengejarnya"
+  },
+  {
+   "shot": "s150",
+   "sebelum": "Pip aman tidur di rumah Arsy malam ini",
+   "sesudah": "kucing sudah tahu rumah Arsy dan mengintai di pintu",
+   "karena": "cakar oranye menyelinap di bawah pintu dan kotak bergetar"
+  }
+ ],
+ "momenKunci": {
+  "shot": "s110",
+  "versiA": "Arsy berlari menerobos melewati kucing sambil mendekap kotak Pip",
+  "versiB": "Arsy melepas sepatunya sendiri dan melemparkannya sebagai pengalih kucing",
+  "pilih": "B",
+  "alasan": "Harga terlihat di kaki Arsy dan lelucon pincang membayar kesombongannya tanpa membahayakan Pip"
+ },
+ "persetujuan": {
+  "cerita": {
+   "tanggal": "2026-12-30",
+   "kutipan": "Bagian A produksi Arsy E1 Take Pip Home"
+  },
+  "naskah": {
+   "tanggal": "2026-12-30",
+   "kutipan": "hook bayangan induk+ciap+cakar kucing, janji I will take Pip home. Alone."
+  },
+  "still": null,
+  "animatic": null
+ },
+ "kebutuhanBaru": {
+  "tempat": [
+   "pasar sore kaki Bukit Jam dengan gerobak jeruk",
+   "jalan pulang senja berpagar rumah warga",
+   "kamar malam Arsy dengan pintu bercelah dan jendela Bukit Jam"
+  ],
+  "tokoh": [
+   "penjual jeruk perempuan dewasa",
+   "kucing oranye pengintai",
+   "Pip anak burung bersayap terkilir"
+  ],
+  "benda": [
+   "kotak sepatu beralas kain",
+   "keranjang anyaman penjual",
+   "sepatu kuning yang dilempar",
+   "selimut kecil Pip",
+   "bayangan induk besar"
+  ],
+  "gerak": [
+   "menyendok Pip dua telapak dari kolong gerobak",
+   "melepas dan melempar sepatu sambil mendekap kotak",
+   "lari pincang satu sepatu",
+   "cakar menyelinap di bawah pintu"
+  ],
+  "kamera": [
+   "rendah kolong gerobak",
+   "mengikuti jalan pulang dengan kucing lapis belakang",
+   "rendah sejajar celah pintu malam"
+  ],
+  "kemampuanMesin": [
+   "bayangan induk sebagai benda terbang gelap",
+   "Pip kecil yang dipegang telapak dan masuk kotak",
+   "kucing oranye mengikuti dan menghadang"
+  ]
+ },
+ "baris": [
+  {
+   "id": "l01",
+   "pengucap": "narator",
+   "teks": "Day one of ten.",
+   "informasiBaru": "Hari pertama dari sepuluh hari perjalanan menuju Bukit Jam dimulai",
+   "shot": "s010",
+   "tampak": "Bayangan sayap besar menyapu tanah pasar, warga menunduk, Arsy menengadah ke langit",
+   "motion": "bayangan.bayangan-lewat",
+   "benda": "bayangan-induk",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "bayangan-induk",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata melebar menengadah sementara warga menunduk"
+   }
+  },
+  {
+   "id": "l02",
+   "pengucap": "arsy",
+   "teks": "Who's crying?",
+   "informasiBaru": "Yang menangis adalah anak burung kecil dan kucing sudah menemukannya lebih dulu",
+   "shot": "s020",
+   "tampak": "Di kolong gerobak Pip bergetar berciap dan cakar oranye merayap mendekatinya",
+   "motion": "ciap.ciap-pertama",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "kepala miring mendengarkan lalu mata mengunci kolong gerobak"
+   }
+  },
+  {
+   "id": "l03",
+   "pengucap": "arsy",
+   "teks": "Got you. Easy, easy.",
+   "informasiBaru": "Arsy lebih cepat dari kucing dan Pip kini aman di tangannya",
+   "shot": "s030",
+   "tampak": "Dua telapak Arsy menyendok Pip dari tanah tepat sebelum cakar kucing menyambar",
+   "motion": "selamat.tangkap-pip",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "badan condong rendah lalu bangkit mendekap Pip ke dada"
+   }
+  },
+  {
+   "id": "l04",
+   "pengucap": "arsy",
+   "teks": "Your wing... okay. Okay.",
+   "informasiBaru": "Pip tidak bisa terbang karena sayapnya terkilir sehingga harus dibawa pulang",
+   "shot": "s040",
+   "tampak": "Pip di telapak Arsy mengepak sebelah sayap sedangkan sayap lain menggantung terkilir",
+   "motion": "sayap.sentuh-sayap",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "muka cemas melembut dan bahunya turun menenangkan Pip"
+   }
+  },
+  {
+   "id": "l05",
+   "pengucap": "market-woman",
+   "teks": "Here, dear. This basket's safer.",
+   "informasiBaru": "Orang dewasa menawarkan jalan aman yang bisa membuat Arsy tidak sendirian",
+   "shot": "s050",
+   "tampak": "Penjual membungkuk mengulurkan keranjang anyaman kosong ke arah Pip di tangan Arsy",
+   "motion": "keranjang.keranjang-ulur",
+   "benda": "keranjang",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "keranjang",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-market-woman",
+    "apa": "alis naik menunggu sambil keranjangnya tetap terulur"
+   }
+  },
+  {
+   "id": "l06",
+   "pengucap": "arsy",
+   "teks": "No. Pip stays with me.",
+   "informasiBaru": "Arsy memilih memikul Pip sendiri dan menolak bantuan pertama musim ini",
+   "shot": "s060",
+   "tampak": "Arsy menggeleng dan berputar menjauh sedangkan keranjang penjual turun perlahan",
+   "motion": "tolak.geleng",
+   "benda": "keranjang",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "keranjang",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "dagu naik sombong walau tangannya gemetar memegang Pip"
+   }
+  },
+  {
+   "id": "l07",
+   "pengucap": "arsy",
+   "teks": "My box. My way.",
+   "informasiBaru": "Pip kini punya rumah berjalan buatan Arsy sendiri bukan pemberian penjual",
+   "shot": "s070",
+   "tampak": "Arsy membuka kotak sepatu beralas kain dan menurunkan Pip masuk dengan dua tangan",
+   "motion": "kotak.pip-masuk-kotak",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "lidah terjulur konsentrasi saat menurunkan Pip perlahan"
+   }
+  },
+  {
+   "id": "l08",
+   "pengucap": "arsy",
+   "teks": "I will take Pip home. Alone.",
+   "informasiBaru": "Janji sepuluh hari diucapkan di depan saksi sehingga harganya akan ditagih musim ini",
+   "shot": "s080",
+   "tampak": "Arsy berdiri tegak mendekap kotak Pip menghadap warga dengan Bukit Jam di kejauhan",
+   "motion": "janji.angkat-kotak",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "dada membusung bangga dan dagu terangkat menghadap warga"
+   }
+  },
+  {
+   "id": "l09",
+   "pengucap": "narator",
+   "teks": "Something followed her home.",
+   "informasiBaru": "Kucing mengetahui arah pulang Arsy tanpa sepengetahuan Arsy sendiri",
+   "shot": "s090",
+   "tampak": "Arsy berjalan cepat membawa kotak sedangkan ekor oranye bergerak mengikuti di belakang pagar",
+   "motion": "ikuti.mata-kucing",
+   "benda": "kucing-oranye",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata lurus ke depan tidak menyadari kucing di belakangnya"
+   }
+  },
+  {
+   "id": "l10",
+   "pengucap": "arsy",
+   "teks": "Back off. Not yours.",
+   "informasiBaru": "Kucing tidak menyerah dan jalan pulang Arsy tertutup olehnya",
+   "shot": "s100",
+   "tampak": "Kucing duduk menghadang jalan dan Arsy berputar melindungi kotak dengan seluruh badannya",
+   "motion": "hadang.perisai-kotak",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata menyipit menantang kucing sambil mendekap kotak"
+   }
+  },
+  {
+   "id": "l11",
+   "pengucap": "arsy",
+   "teks": "Fetch... this!",
+   "informasiBaru": "Arsy membayar jalan pulang dengan satu sepatunya sendiri",
+   "shot": "s110",
+   "tampak": "Sepatu kuning Arsy terbang melewati kucing dan kucing berbalik mengejarnya menjauh",
+   "motion": "lempar.sepatu-lepas",
+   "benda": "sepatu-lempar",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "sepatu-lempar",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "badan berputar mengikuti lemparan lalu lega melihat kucing pergi"
+   }
+  },
+  {
+   "id": "l12",
+   "pengucap": "arsy",
+   "teks": "One shoe. Still faster than you.",
+   "informasiBaru": "Harga hari pertama terlihat di kaki Arsy dan Pip berhasil dibawa pulang",
+   "shot": "s120",
+   "tampak": "Arsy berlari pincang satu sepatu membawa kotak menuju rumah berlampu di ujung jalan",
+   "motion": "pincang.langkah-pincang",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "senyum sombong menahan sakit di kaki telanjangnya"
+   }
+  },
+  {
+   "id": "l13",
+   "pengucap": "arsy",
+   "teks": "Hear that? That's home.",
+   "informasiBaru": "Induk Pip masih mencari dari Bukit Jam dan Pip mendengar panggilannya",
+   "shot": "s130",
+   "tampak": "Pip mengangkat kepala berciap menjawab panggilan jauh sedangkan Arsy menatap jendela",
+   "motion": "panggilan.panggilan-induk",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "mata melembut menatap Pip lalu jendela bergantian"
+   }
+  },
+  {
+   "id": "l14",
+   "pengucap": "arsy",
+   "teks": "Sleep. I'll watch.",
+   "informasiBaru": "Pip selamat malam ini dan Arsy membayar janjinya dengan berjaga",
+   "shot": "s140",
+   "tampak": "Jari Arsy merapikan selimut kecil menutupi Pip yang meringkuk di dalam kotak sepatu",
+   "motion": "selimut.selimut-pip",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "kelopak mata berat turun perlahan walau mulutnya berjanji berjaga"
+   }
+  },
+  {
+   "id": "l15",
+   "pengucap": "narator",
+   "teks": "How did it find her?",
+   "informasiBaru": "Kucing menemukan rumah Arsy dan besok Pip tidak lagi aman di sini",
+   "shot": "s150",
+   "tampak": "Cakar oranye menyelinap di bawah pintu sedangkan kotak Pip bergetar dan Arsy tertidur",
+   "motion": "cakar.cakar-masuk",
+   "benda": "cakar-kucing",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.45,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.5,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "kepala tertunduk tertidur tidak mendengar cakar di pintu"
+   }
+  }
+ ],
+ "shotTanpaUcapan": [],
+ "pakaiUlang": []
+}
