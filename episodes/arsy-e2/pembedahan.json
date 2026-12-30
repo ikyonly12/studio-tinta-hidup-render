@@ -100,7 +100,7 @@
    "teks": "Day two of ten. The cat knew the house.",
    "informasiBaru": "Hari kedua dari sepuluh dan kucing sudah tahu rumah Arsy, taruhan naik sejak frame pertama",
    "shot": "s010",
-   "tampak": "kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10",
+   "tampak": "kotak bergetar besar, Pip sayap terkilir menyembul, kepala kucing oranye dan cakarnya di celah pintu, kalender DAY 2/10 utuh",
    "motion": "hook.kontak",
    "benda": "kotak-sepatu",
    "sketsa": {
@@ -304,7 +304,7 @@
    "teks": "My ribbon. Yours now, Pip.",
    "informasiBaru": "Arsy membayar harga pertama: pita kuncirnya jadi milik Pip",
    "shot": "s090",
-   "tampak": "pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur",
+   "tampak": "tangan Arsy dan pita koral besar melilit sayap Pip di tengah frame, kuncir Arsy kendur",
    "motion": "balut.kontak",
    "benda": "pita-koral",
    "sketsa": {
@@ -512,7 +512,7 @@
    "motion": "pergi.kontak",
    "benda": "kotak-sepatu",
    "sketsa": {
-    "ukuran": "dekat",
+    "ukuran": "sedang",
     "tokoh": [
      {
       "siapa": "Arsy",
@@ -542,7 +542,7 @@
    "teks": "But the cat was already waiting.",
    "informasiBaru": "Kucing ternyata sudah menunggu, yang Arsy belum tahu",
    "shot": "s170",
-   "tampak": "kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras",
+   "tampak": "kucing oranye besar di peti depan mengendus kotak lalu loncat dan lari mengikuti Arsy",
    "motion": "tunggu.kontak",
    "benda": "kucing-oranye",
    "sketsa": {
@@ -710,7 +710,7 @@
  "shotTanpaUcapan": [
   {
    "shot": "s020",
-   "tampak": "tangan Arsy menahan kotak, cakar kucing mundur dari celah pintu",
+   "tampak": "tangan Arsy menahan kotak, kepala kucing oranye menatap dari celah pintu",
    "motion": "dengar.kontak",
    "benda": "cakar-kucing",
    "reaksi": {
@@ -757,11 +757,11 @@
    "pengucap": "narator",
    "shot": "s010",
    "shot_bukti": "s010",
-   "bukti_visual": "kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10",
+   "bukti_visual": "kotak bergetar besar, Pip sayap terkilir menyembul, kepala kucing oranye dan cakarnya di celah pintu, kalender DAY 2/10 utuh",
    "kata_kunci": [
     "kotak",
     "bergetar",
-    "menyembul"
+    "besar"
    ],
    "penutur_terlihat": false
   },
@@ -841,11 +841,11 @@
    "pengucap": "arsy",
    "shot": "s090",
    "shot_bukti": "s090",
-   "bukti_visual": "pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur",
+   "bukti_visual": "tangan Arsy dan pita koral besar melilit sayap Pip di tengah frame, kuncir Arsy kendur",
    "kata_kunci": [
-    "pita",
-    "koral",
-    "lepas"
+    "tangan",
+    "Arsy",
+    "pita"
    ],
    "penutur_terlihat": true
   },
@@ -939,11 +939,11 @@
    "pengucap": "narator",
    "shot": "s170",
    "shot_bukti": "s170",
-   "bukti_visual": "kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras",
+   "bukti_visual": "kucing oranye besar di peti depan mengendus kotak lalu loncat dan lari mengikuti Arsy",
    "kata_kunci": [
     "kucing",
     "oranye",
-    "mengendus"
+    "besar"
    ],
    "penutur_terlihat": false
   },
