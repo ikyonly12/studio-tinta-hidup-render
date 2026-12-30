@@ -137,7 +137,7 @@ export default adegan({
       lama: 5, set: 'kamar-malam', pelaku: 'arsy', benda: 'pip', malam: 1, dalam: true,
       aset: ['arsy', 'pip', 'kotak-sepatu', 'bayangan-induk'],
       titik: { 'panggilan-induk': 1.6, kontak: 0.8 },
-      kamera: { sedang: { ukuran: 'sedang', di: (t) => ({ pos: V(lerp(1.35, 1.1, halus(t, 0, 5)), 1.3, 3.4), lihat: V(-0.25, 0.85, -0.2), fov: 35 }) } },
+      kamera: { sedang: { ukuran: 'sedang', di: (t) => ({ pos: V(lerp(0.95, 0.75, halus(t, 0, 5)), 1.3, 3.7), lihat: V(-0.55, 0.85, -0.2), fov: 35 }) } },
       bangun(S) {
         setKamar(S);
         const { pip } = kotakDanPip(S);
@@ -165,7 +165,7 @@ export default adegan({
       lama: 5, set: 'kamar-malam', pelaku: 'arsy', benda: 'kotak-sepatu', malam: 1, dalam: true,
       aset: ['arsy', 'pip', 'kotak-sepatu'],
       titik: { 'selimut-pip': 2.0, kontak: 0.6 },
-      kamera: { dekat: { ukuran: 'dekat', di: (t) => ({ pos: V(lerp(1.35, 1.15, halus(t, 0, 5)), 1.18, 2.95), lihat: V(-0.22, 0.72, 0.28), fov: 34 }) } },
+      kamera: { dekat: { ukuran: 'dekat', di: (t) => ({ pos: V(lerp(0.95, 0.8, halus(t, 0, 5)), 1.1, 3.6), lihat: V(-0.52, 0.58, 0.28), fov: 34 }) } },
       bangun(S) {
         setKamar(S);
         const { pip } = kotakDanPip(S);
@@ -194,7 +194,7 @@ export default adegan({
       aset: ['arsy', 'pip', 'kotak-sepatu', 'kucing-oranye', 'cakar-kucing'],
       titik: { 'cakar-masuk': 2.4, kontak: 2.4 },
       kamera: { rendah: { ukuran: 'sedang',
-        di: (t) => ({ pos: V(lerp(-0.45, -0.2, halus(t, 0, 5.5)), 0.95, 4.6), lihat: V(0.25, 0.55, 0.18), fov: 42 }) } },
+        di: (t) => ({ pos: V(lerp(-0.25, 0.0, halus(t, 0, 5.5)), 0.95, 5.6), lihat: V(0.08, 0.55, 0.18), fov: 40 }) } },
       bangun(S) {
         setKamar(S);
         const { kotak, pip } = kotakDanPip(S);
@@ -212,9 +212,9 @@ export default adegan({
         };
         return (t) => {
           const masuk = halus(t, 1.9, 3.1) * (1 - halus(t, 4.6, 5.3) * 0.55);
-          cakar.position.set(lerp(1.75, 1.12, masuk), 0.038, 0.14 + Math.sin(t * 3.1) * 0.012 * masuk);
+          cakar.position.set(lerp(1.55, 0.92, masuk), 0.038, 0.14 + Math.sin(t * 3.1) * 0.012 * masuk);
           cakar.rotation.set(0, Math.sin(t * 2.3) * 0.1 * masuk, 0);
-          cat.set({ p: V(2.05, 0, 0.14), hadap: -1.57, duduk: 0.25, t, kepala: [0.2, 0] });
+          cat.set({ p: V(1.85, 0, 0.14), hadap: -1.57, duduk: 0.25, t, kepala: [0.2, 0] });
           const getar = halus(t, 2.5, 3.0) * (1 - halus(t, 4.4, 5.2));
           kotak.position.set(0.12 + Math.sin(t * 26) * 0.006 * getar, 0.112, 0.28);
           pip.position.set(0.14 + Math.sin(t * 26) * 0.006 * getar, 0.2 + getar * 0.006, 0.3);

@@ -27,69 +27,69 @@
  "kamera": {
   "ikuti-ikuti": {
    "pos": [
-    -1.7,
-    1.25,
-    3.6
+    -0.55,
+    1.2,
+    4.1
    ],
    "target": [
-    -1.2,
-    0.75,
-    0.1
+    -0.5,
+    0.78,
+    0.15
    ],
    "fov": 35,
    "ciri": {
-    "gerak": 2.2,
+    "gerak": 2.15,
     "ukuran": "sedang"
    }
   },
   "hadang-rendah": {
    "pos": [
-    1.7,
-    0.55,
-    2.9
+    0.5,
+    0.6,
+    3.95
    ],
    "target": [
-    0.05,
+    -0.8,
     0.62,
     0.25
    ],
    "fov": 36,
    "ciri": {
-    "gerak": 0.25,
+    "gerak": 0.95,
     "ukuran": "sedang"
    }
   },
   "lempar-samping": {
    "pos": [
-    -0.2,
-    1.15,
-    3.7
+    -0.1,
+    1.05,
+    4.9
    ],
    "target": [
-    0.35,
-    0.7,
+    0.12,
+    0.68,
     0.1
    ],
    "fov": 35,
    "ciri": {
-    "gerak": 0.55,
+    "gerak": 0.4,
     "ukuran": "sedang"
    }
   },
   "pincang-luas": {
    "pos": [
-    0.4,
+    -0.85,
     1.6,
-    5.2
+    5.6
    ],
    "target": [
-    0.2,
+    -0.95,
     0.8,
     -0.2
    ],
    "fov": 36,
    "ciri": {
-    "gerak": 1.5,
+    "gerak": 2.85,
     "ukuran": "luas"
    }
   }

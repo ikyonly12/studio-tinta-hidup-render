@@ -13,6 +13,7 @@ import { halus } from '../../engine/motion/membal.js';
 import { berdiri, susunLangkah, jejakan } from '../../engine/motion/jalan.js';
 import { lantai, dinding, tiang, papan, meja, pohon, semak, rumah, kejauhan, taruh, peti, karung, ember, kabel, papanTanda, rumput } from '../../engine/world/perangkat.js';
 import { kucing } from '../../engine/world/kehidupan.js';
+import { lariKucing } from '../../engine/motion/lari-kucing.js';
 
 const KAYU = { a: '#a8623f', b: '#6a4a8a' }, KAYU2 = { a: '#7a3f3a', b: '#4d3672' };
 const ORANYE = { a: '#f08a3c', b: '#c96a7a' }, BELANG = { a: '#c85a2a', b: '#8a4a72' };
@@ -134,7 +135,7 @@ function setPasar(S) {
 }
 
 const jalanKe = (dari, hadap, titik, dt = 0.2) => jejakan(
-  [...berdiri(V(...dari), hadap), ...susunLangkah(0, [{ dt, angkat: 0.09, ayun: 0.15, titik: titik.map(([x, z, a]) => ({ c: V(x, 0, z), a })) }])],
+  [...berdiri(V(dari[0], 0, dari[1]), hadap), ...susunLangkah(0, [{ dt, angkat: 0.09, ayun: 0.15, titik: titik.map(([x, z, a]) => ({ c: V(x, 0, z), a })) }])],
   { jarak: 0.062 });
 
 export default adegan({
@@ -150,7 +151,7 @@ export default adegan({
       lama: 5, set: 'pasar-sore', pelaku: 'arsy', benda: 'bayangan-induk', boleh: [{ a: 'bayangan-induk', b: 'kaki', sebab: 'bayangan induk melintas di tanah tepat di bawah kaki tokoh', dari: 0, sampai: 5 }, { a: 'bayangan-induk', b: 'betis', sebab: 'bayangan induk melintas di tanah tepat di bawah kaki tokoh', dari: 0, sampai: 5 }],
       aset: ['arsy', 'market-woman', 'bayangan-induk', 'gerobak'],
       titik: { 'bayangan-lewat': 1.7, menunduk: 1.5, menengadah: 2.2 },
-      kamera: { luas: { ukuran: 'luas', di: () => ({ pos: V(0.35, 1.65, 5.6), lihat: V(-0.25, 0.95, -0.6), fov: 36 }) } },
+      kamera: { luas: { ukuran: 'luas', di: () => ({ pos: V(0.45, 1.65, 6.0), lihat: V(0.05, 0.95, -0.6), fov: 36 }) } },
       bangun(S) {
         setPasar(S);
         const bayang = S.benda((k) => {
@@ -178,19 +179,19 @@ export default adegan({
       lama: 4.5, set: 'pasar-sore', pelaku: 'arsy', benda: 'pip',
       aset: ['arsy', 'pip', 'kucing-oranye', 'gerobak'],
       titik: { 'ciap-pertama': 0.8, 'cakar-dekat': 2.6, jongkok: 1.6 },
-      kamera: { rendah: { ukuran: 'sedang', di: (t) => ({ pos: V(lerp(0.8, 0.6, halus(t, 0, 4.5)), 0.82, 2.75), lihat: V(-0.05, 0.5, 0), fov: 37 }) } },
+      kamera: { rendah: { ukuran: 'sedang', di: (t) => ({ pos: V(lerp(0.55, 0.35, halus(t, 0, 4.5)), 0.95, 3.6), lihat: V(0.34, 0.42, 0), fov: 37 }) } },
       bangun(S) {
         setPasar(S);
         const pip = buatPip(S);
         const cat = buatKucing(S);
+        const jalurCiap = lariKucing([{ t: 0, p: V(0.95, 0, -0.78), duduk: 0.1, kepala: [0.15, 0.42] }, { t: 0.6, p: V(0.85, 0, -0.7) }, { t: 3.6, p: V(0.05, 0, -0.22), a: -1.25 }, { t: 4.6, p: V(0.02, 0, -0.2), duduk: 0.35, a: -1.25 }], { skala: 1.3, langkah: 0.34 });
         S.aktor('arsy', { tempat: V(0.72, 0, 0.62), hadap: -0.35, emosi: [[0, 'curiga'], [0.9, 'kaget'], [2.2, 'takut']],
           kunci: [[0.7, 0.9, { jong: 0.2, condong: 0.55, pitch: 0.5, gy: 0.45 }], [3.4, 0.6, { jong: 0.16, condong: 0.48, yaw: -0.3 }]] });
         return (t) => {
           const getar = Math.sin(t * 26) * 0.004 * (0.4 + halus(t, 2.2, 3.2));
-          pip.position.set(-0.45 + getar, 0.46, 0.13);
+          pip.position.set(-0.22 + getar, 0.46, 0.13);
           pip.rotation.y = 0.7 + Math.sin(t * 3.1) * 0.12;
-          const u = halus(t, 0.6, 3.6);
-          cat.set({ p: V(lerp(0.85, 0.05, u), 0, lerp(-0.7, -0.22, u)), hadap: -1.25, duduk: 0.12, t, kepala: [0.15, 0.42] });
+          cat.set(jalurCiap.di(t));
         };
       },
     },
@@ -198,11 +199,12 @@ export default adegan({
       lama: 5.5, set: 'pasar-sore', pelaku: 'arsy', benda: 'pip', boleh: [{ a: 'pip', b: 'lengan', sebab: 'kedua lengan mengapit badan Pip saat mengangkatnya dari peti', dari: 2.25, sampai: 2.45 }],
       aset: ['arsy', 'pip', 'kucing-oranye', 'gerobak'],
       titik: { 'tangkap-pip': 2.6, 'cakar-sambar': 2.75, bangkit: 3.9 },
-      kamera: { samping: { ukuran: 'sedang', di: () => ({ pos: V(-1.65, 1.05, 2.65), lihat: V(-0.22, 0.55, 0.08), fov: 35 }) } },
+      kamera: { samping: { ukuran: 'sedang', di: (t) => ({ pos: V(-2.1, 1.2, 4.4), lihat: V(lerp(0.55, -0.05, halus(t, 0, 5.5)), 0.7, 0.1), fov: 35 }) } },
       bangun(S) {
         setPasar(S);
         const pip = buatPip(S);
         const cat = buatKucing(S);
+        const jalurMundur = lariKucing([{ t: 0, p: V(-0.02, 0, -0.38), duduk: 0.1, kepala: [0, 0.4] }, { t: 2.7, p: V(-0.02, 0, -0.38), a: -1.9 }, { t: 2.95, p: V(-0.02, 0, -0.38), a: 2.12 }, { t: 4.3, p: V(0.75, 0, -0.85), a: 2.12 }, { t: 5.5, p: V(0.78, 0, -0.87), duduk: 0.75, a: -0.4 }], { skala: 1.3, langkah: 0.34 });
         const langkah = jalanKe([0.88, 0.78], -0.7, [[0.5, 0.58, -0.9], [0.18, 0.48, -1.1], [-0.08, 0.38, -1.35], [-0.08, 0.38, -1.15]], 0.26);
         const A = S.aktor('arsy', { jalan: langkah, emosi: [[0, 'takut'], [1.2, 'geram'], [2.7, 'kaget'], [3.6, 'lega']],
           kunci: [[1.5, 0.7, { jong: 0.08, condong: 0.35, pitch: 0.4 }], [2.85, 0.75, { jong: 0.02, condong: 0.1, pitch: 0.1 }]] });
@@ -211,9 +213,7 @@ export default adegan({
           { t: 3.35, dari: 2.8, ke: [-0.3, 0.72, 0.58], dekat: true },
           { t: 4.15, dari: 3.5, ke: { badan: [0.12, -0.14, 0.42] } }] });
         return (t) => {
-          const mundur = halus(t, 2.7, 3.5);
-          cat.set({ p: V(lerp(-0.02, 0.75, mundur), 0, lerp(-0.38, -0.85, mundur)), hadap: lerp(-1.9, -0.4, mundur),
-            duduk: lerp(0.1, 0.75, mundur), t, kepala: [0, lerp(0.4, -0.1, mundur)] });
+          cat.set(jalurMundur.di(t));
           if (t > 2.6 && t < 2.95) S.info.hentak = [[2.68, 0.5]];
         };
       },
@@ -222,10 +222,12 @@ export default adegan({
       lama: 5, set: 'pasar-sore', pelaku: 'arsy', benda: 'pip',
       aset: ['arsy', 'pip'],
       titik: { 'sentuh-sayap': 2.2, ciap: 3.1 },
-      kamera: { dekat: { ukuran: 'dekat', di: (t) => ({ pos: V(lerp(0.95, 0.78, halus(t, 0, 5)), 1.18, 1.95), lihat: V(-0.08, 0.92, 0.3), fov: 33 }) } },
+      kamera: { dekat: { ukuran: 'dekat', di: (t) => ({ pos: V(lerp(0.8, 0.65, halus(t, 0, 5)), 1.15, 3.1), lihat: V(0.02, 0.78, 0.2), fov: 34 }) } },
       bangun(S) {
         setPasar(S);
         const pip = buatPip(S);
+        const cat = buatKucing(S);
+        const jalurShoo = lariKucing([{ t: 0, p: V(0.62, 0, -0.35), duduk: 0.3, kepala: [0, 0.2] }, { t: 3.7, p: V(0.62, 0, -0.35), a: -1.2 }, { t: 3.9, p: V(0.62, 0, -0.35), a: 2.25 }, { t: 5.0, p: V(1.05, 0, -0.7), duduk: 0.6, a: 2.25 }], { skala: 1.3, langkah: 0.34 });
         const A = S.aktor('arsy', { tempat: V(-0.12, 0, 0.28), hadap: 0.18, emosi: [[0, 'curiga'], [1.6, 'sedih'], [3.4, 'lega']],
           kunci: [[0.4, 0.8, { pitch: 0.42, gy: 0.5, condong: 0.18 }], [3.6, 0.9, { pitch: 0.2, yaw: 0.25 }]] });
         S.gestur.bawa(pip, { letak: { badan: [-0.07, -0.04, 0.37] }, langkah: [
@@ -239,14 +241,14 @@ export default adegan({
           const titikSayap = A.gantung(t, [0.005, -0.015, 0.4]);
           return S.raih(bebasKanan(t), S.pegang(A, t, 1, { p: titikSayap, r: 0.02, lekuk: 0.5, buka: 0.35 }), u);
         };
-        return () => {};
+        return (t) => { cat.set(jalurShoo.di(t)); };
       },
     },
     keranjang: {
       lama: 5, set: 'pasar-sore', pelaku: 'market-woman', benda: 'keranjang',
       aset: ['arsy', 'market-woman', 'keranjang', 'pip'],
       titik: { 'keranjang-ulur': 1.8, 'arsy-menatap': 2.4 },
-      kamera: { sedang: { ukuran: 'sedang', di: () => ({ pos: V(0.25, 1.35, 3.4), lihat: V(0.1, 0.85, -0.1), fov: 35 }) } },
+      kamera: { sedang: { ukuran: 'sedang', di: (t) => ({ pos: V(0.15, lerp(1.35, 1.6, halus(t, 0, 5)), 4.8), lihat: V(0.05, lerp(0.85, 1.05, halus(t, 0, 5)), -0.1), fov: 35 }) } },
       bangun(S) {
         setPasar(S);
         const pip = buatPip(S);
@@ -264,7 +266,7 @@ export default adegan({
           kunci: [[0.8, 0.9, { condong: 0.32, pitch: 0.2 }]] });
         S.gestur.bawa(pip, { letak: { badan: [0, -0.02, 0.42] }, langkah: [{ t: 0, mulai: -1, ambil: [A, -1], cara: 'telapak' }] });
         S.gestur.bawa(keranjang, { letak: { badan: [0.1, -0.3, 0.4] }, putar: [0, 1.2, 0], langkah: [
-          { t: 0, mulai: -1, ambil: [W, 1], cara: 'jinjing', titik: [0, 0.02, 0], r: 0.02 },
+          { t: 0, mulai: -1, ambil: [W, 1], cara: 'jinjing', titik: [0, -0.05, 0], r: 0.02 },
           { t: 1.8, dari: 0.9, ke: [0.2, 1.05, 0.0] }] });
         return () => {};
       },
@@ -273,7 +275,7 @@ export default adegan({
       lama: 4.5, set: 'pasar-sore', pelaku: 'arsy', benda: 'pip',
       aset: ['arsy', 'market-woman', 'keranjang', 'pip'],
       titik: { geleng: 1.4, 'keranjang-turun': 2.6 },
-      kamera: { dekat: { ukuran: 'dekat', di: () => ({ pos: V(-0.15, 1.25, 2.55), lihat: V(0.05, 0.9, 0), fov: 34 }) } },
+      kamera: { dekat: { ukuran: 'dekat', di: () => ({ pos: V(-0.25, 1.3, 4.5), lihat: V(-0.18, 0.85, 0), fov: 34 }) } },
       bangun(S) {
         setPasar(S);
         const pip = buatPip(S);
@@ -292,7 +294,7 @@ export default adegan({
           { t: 0, mulai: -1, ambil: [A, -1], cara: 'telapak' },
           { t: 2.1, dari: 1.6, ke: { badan: [-0.07, -0.12, 0.44] } }] });
         S.gestur.bawa(keranjang, { letak: { badan: [0.1, -0.3, 0.4] }, putar: [0, 1.2, 0], langkah: [
-          { t: 0, mulai: -1, ambil: [W, 1], cara: 'jinjing', titik: [0, 0.02, 0], r: 0.02 },
+          { t: 0, mulai: -1, ambil: [W, 1], cara: 'jinjing', titik: [0, -0.05, 0], r: 0.02 },
           { t: 0.55, dari: 0.05, ke: [0.2, 1.05, 0.0] },
           { t: 2.6, dari: 1.9, ke: { badan: [0.18, -0.42, 0.34] } }] });
         return () => {};
@@ -302,7 +304,7 @@ export default adegan({
       lama: 6, set: 'pasar-sore', pelaku: 'arsy', benda: 'kotak-sepatu', boleh: [{ a: 'kotak-sepatu', b: 'jari', sebab: 'jari menurunkan Pip melewati bibir kotak dan menyentuh dindingnya', dari: 3.05, sampai: 3.85 }, { a: 'kotak-sepatu', b: 'lengan', sebab: 'lengan masuk ke mulut kotak saat meletakkan Pip di alas kain', dari: 3.45, sampai: 3.8 }],
       aset: ['arsy', 'pip', 'kotak-sepatu'],
       titik: { 'buka-kotak': 0.9, 'pip-masuk-kotak': 3.6, 'pegang-kotak': 5.2 },
-      kamera: { sedang: { ukuran: 'sedang', di: (t) => ({ pos: V(lerp(0.75, 0.5, halus(t, 0, 6)), 1.1, 3.3), lihat: V(-0.2, 0.62, 1.0), fov: 35 }) } },
+      kamera: { sedang: { ukuran: 'sedang', di: (t) => ({ pos: V(lerp(0.7, 0.45, halus(t, 0, 6)), 1.15, 3.8), lihat: V(-0.15, 0.68, 0.9), fov: 35 }) } },
       bangun(S) {
         setPasar(S);
         const pip = buatPip(S);

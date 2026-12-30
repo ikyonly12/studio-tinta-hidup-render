@@ -1,0 +1,287 @@
+{
+ "sumber": "930d7e2d091a7f383a41bc0b350507e94ddcd838a36cba102d0cb11bcb5efc88",
+ "frasa": {
+  "0": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Day one of"
+  },
+  "1": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "ten."
+  },
+  "2": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Pip fell from"
+  },
+  "3": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Clock Hill."
+  },
+  "4": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Who's crying under"
+  },
+  "5": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "there?"
+  },
+  "6": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Careful,"
+  },
+  "7": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Arsy,"
+  },
+  "8": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "that cart's loaded."
+  },
+  "9": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Hey!"
+  },
+  "10": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Paws off my"
+  },
+  "11": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "bird!"
+  },
+  "12": {
+   "y": 0.72,
+   "x": 0.5,
+   "tutup": 0.0002,
+   "text": "You're hurt."
+  },
+  "13": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Don't move."
+  },
+  "14": {
+   "y": 0.72,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Go on."
+  },
+  "15": {
+   "y": 0.72,
+   "x": 0.64,
+   "tutup": 0,
+   "text": "Shoo."
+  },
+  "16": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Pip's with me."
+  },
+  "17": {
+   "y": 0.76,
+   "x": 0.64,
+   "tutup": 0,
+   "text": "Ten days."
+  },
+  "18": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Then the storm"
+  },
+  "19": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "comes."
+  },
+  "20": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Clock Hill."
+  },
+  "21": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "That's your home,"
+  },
+  "22": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "right?"
+  },
+  "23": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Take my basket,"
+  },
+  "24": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "mind the eggs."
+  },
+  "25": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "No basket."
+  },
+  "26": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "My shoe works."
+  },
+  "27": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "I'm not scared."
+  },
+  "28": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Watch me."
+  },
+  "29": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "I will take"
+  },
+  "30": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Pip home."
+  },
+  "31": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Alone."
+  },
+  "32": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "That was your"
+  },
+  "33": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "good shoe."
+  },
+  "34": {
+   "y": 0.76,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "One shoe."
+  },
+  "35": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Still faster than"
+  },
+  "36": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "you."
+  },
+  "37": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0.0002,
+   "text": "Left foot."
+  },
+  "38": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Right foot."
+  },
+  "39": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "No hopping."
+  },
+  "40": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Pip was safe."
+  },
+  "41": {
+   "y": 0.16,
+   "x": 0.64,
+   "tutup": 0,
+   "text": "For tonight,"
+  },
+  "42": {
+   "y": 0.64,
+   "x": 0.64,
+   "tutup": 0,
+   "text": "Pip was safe."
+  },
+  "43": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "Sleep now."
+  },
+  "44": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "I'm here."
+  },
+  "45": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "How did the"
+  },
+  "46": {
+   "y": 0.16,
+   "x": 0.5,
+   "tutup": 0,
+   "text": "cat find Pip?"
+  }
+ }
+}

@@ -9,7 +9,7 @@ export const SR = 48000;
 export class GalatEpisode extends Error { constructor(daftar) { super(daftar.map((g) => `[${g.kode}] ${g.jalur}: ${g.pesan}`).join('\n')); this.daftar = daftar; } }
 export const slug = /^[a-z0-9][a-z0-9-]*$/;
 export const BIDANG = {
-  episode: ['episode', 'label', 'style', 'revision', 'fps', 'size', 'seed', 'cast', 'lines', 'shots', 'ambience', 'music', 'score', 'mix', 'samples', 'format', 'channel', 'captions', 'cards'], captions: ['mode', 'y'],
+  episode: ['episode', 'label', 'style', 'revision', 'fps', 'size', 'seed', 'cast', 'lines', 'shots', 'ambience', 'music', 'score', 'mix', 'samples', 'format', 'channel', 'captions', 'cards'], captions: ['mode', 'y', 'maksKata'],
   cast: ['id', 'role', 'rig', 'engine', 'preset', 'voiceGender', 'language', 'temperature', 'seed'], lines: ['id', 'speaker', 'text', 'intent', 'stress', 'take', 'durationSec', 'gainDb', 'pan', 'voiceOver', 'reveal', 'delivery'], reveal: ['word', 'at', 'offsetFrames'],
   shots: ['id', 'scene', 'set', 'camera', 'intent', 'assets', 'motion', 'expressions', 'line', 'lines', 'leadFrames', 'tailFrames', 'gapFrames', 'durationFrames', 'endAt', 'events', 'lockIn', 'samples', 'transition', 'link', 'from', 'allowCut', 'note', 'motivation'],
   transition: ['type', 'frames', 'direction', 'at', 'to', 'radius', 'toRadius', 'color', 'sound', 'seed'], link: ['kind', 'why', 'flip'], from: ['at', 'offsetFrames'],

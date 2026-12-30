@@ -3,18 +3,18 @@ import fs from 'node:fs';
 export const FORMAT = JSON.parse(fs.readFileSync(new URL('./format.json', import.meta.url), 'utf8')).format;
 const kata = (s) => String(s ?? '').trim().split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w));
 // Potong ucapan menjadi frasa pendek. Batasnya tanda baca atau panjang; satu kata terakhir tidak dibiarkan sendirian.
-export function frasa(teks, maks = 22) {
+export function frasa(teks, maks = 22, maksKata = 99) {
   const K = String(teks ?? '').trim().split(/\s+/).filter(Boolean), o = []; let b = [];
   const tutup = () => { if (b.length) o.push(b.join(' ')); b = []; };
-  for (const w of K) { if (b.length && [...b, w].join(' ').length > maks) tutup(); b.push(w); if (/[.!?…,;:—]["'”’)]*$/.test(w)) tutup(); }
-  tutup(); for (let i = o.length - 1; i > 0; i--) if (!o[i].includes(' ') && !/[.!?…,;:—]["'”’)]*$/.test(o[i - 1]) && `${o[i - 1]} ${o[i]}`.length <= maks + 8) o.splice(i - 1, 2, `${o[i - 1]} ${o[i]}`);
+  for (const w of K) { if (b.length && ([...b, w].join(' ').length > maks || b.length >= maksKata)) tutup(); b.push(w); if (/[.!?…,;:—]["'”’)]*$/.test(w)) tutup(); }
+  tutup(); for (let i = o.length - 1; i > 0; i--) if (o[i-1].split(' ').length < maksKata && !o[i].includes(' ') && !/[.!?…,;:—]["'”’)]*$/.test(o[i - 1]) && `${o[i - 1]} ${o[i]}`.length <= maks + 8) o.splice(i - 1, 2, `${o[i - 1]} ${o[i]}`);
   return o; }
 // Waktu tiap frasa dibagi menurut jumlah huruf. Ini perkiraan, bukan hasil mendengar rekaman.
 // Teks yang ditahan harus sempat terbaca (20 frame) sebelum set berganti; di set yang sama boleh melewati potongan.
 export const tahanPindahSet = (a, b, frame, habis) => !!(a && b) && (a.set !== b.set || a.scene !== b.scene) && frame + 20 > habis;
 export function teksLayar(baris, setelan, total = Infinity) {
   if (setelan?.mode === 'off') return [];
-  return baris.flatMap((l, i) => { const P = frasa(l.text), B = P.map((p) => [...p].length + 2), n = B.reduce((a, b) => a + b, 0), akhir = Math.min(l.out, baris[i + 1]?.in ?? Infinity), pj = Math.max(akhir - l.in, 0); let s = 0;
+  return baris.flatMap((l, i) => { const P = frasa(l.text, 22, setelan?.maksKata ?? 99), B = P.map((p) => [...p].length + 2), n = B.reduce((a, b) => a + b, 0), akhir = Math.min(l.out, baris[i + 1]?.in ?? Infinity), pj = Math.max(akhir - l.in, 0); let s = 0;
     const o = P.map((text, q) => { const a = l.in + Math.round((pj * s) / n); s += B[q]; return { in: a, out: l.in + Math.round((pj * s) / n), text, baris: l.id, suara: l.diLuar ? 'narator' : 'tokoh' }; }).filter((x) => x.out > x.in);
     // Frasa berisi kata kejutan menunggu; sebelum itu layarnya kosong, bukan memperlihatkan jawabannya
     if (l.tahan) { const q = o.findIndex((x) => x.text.toLowerCase().includes(l.tahan.kata.toLowerCase())), m = q < 0 ? o.findIndex((x, i) => i && `${o[i - 1].text} ${x.text}`.toLowerCase().includes(l.tahan.kata.toLowerCase())) - 1 : q; for (let i = Math.max(0, m); i < o.length; i++) { const lama = o[i].out - o[i].in, a = Math.max(o[i].in, i > Math.max(0, m) ? o[i - 1].out : l.tahan.frame); if (a > o[i].in) { o[i].in = a; o[i].out = Math.min(total, a + Math.max(lama, 20)); } } }
