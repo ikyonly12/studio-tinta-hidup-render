@@ -1,0 +1,933 @@
+{
+ "episode": "arsy-e2",
+ "label": "DAY 2/10",
+ "style": "style-03",
+ "revision": "r001",
+ "fps": 24,
+ "size": [
+  720,
+  1280
+ ],
+ "seed": 202,
+ "samples": 16,
+ "captions": {
+  "mode": "phrase",
+  "y": 0.76,
+  "maksKata": 3
+ },
+ "mix": {
+  "lufs": -14,
+  "truePeakDb": -1
+ },
+ "cast": [
+  {
+   "id": "narator",
+   "role": "narrator"
+  },
+  {
+   "id": "arsy",
+   "rig": "kuas-arsy",
+   "engine": "rekaman",
+   "preset": "tts-bawaan-muse",
+   "voiceGender": "perempuan"
+  },
+  {
+   "id": "bimo",
+   "rig": "kuas-bimo",
+   "engine": "rekaman",
+   "preset": "tts-bawaan-muse",
+   "voiceGender": "laki-laki"
+  }
+ ],
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narator",
+   "text": "Day two of ten. The cat knew the house.",
+   "intent": "hook+orientasi: hari + kucing tahu rumah",
+   "take": "audio/selected/l01.wav",
+   "durationSec": 3.32
+  },
+  {
+   "id": "l02",
+   "speaker": "arsy",
+   "text": "Pip? Your wing looks worse.",
+   "intent": "melihat sayap memburuk",
+   "take": "audio/selected/l02.wav",
+   "durationSec": 3.011
+  },
+  {
+   "id": "l03",
+   "speaker": "arsy",
+   "text": "Hungry? Me too. Listen.",
+   "intent": "perut keroncongan jadi bukti",
+   "take": "audio/selected/l03.wav",
+   "durationSec": 2.458
+  },
+  {
+   "id": "l04",
+   "speaker": "arsy",
+   "text": "Try one crumb. Just one.",
+   "intent": "menawarkan remah",
+   "take": "audio/selected/l04.wav",
+   "durationSec": 2.44
+  },
+  {
+   "id": "l05",
+   "speaker": "narator",
+   "text": "Pip would not eat. Not one bite.",
+   "intent": "mengesahkan penolakan remah",
+   "take": "audio/selected/l05.wav",
+   "durationSec": 3.071
+  },
+  {
+   "id": "l06",
+   "speaker": "arsy",
+   "text": "Okay. Wing first. Hold still.",
+   "intent": "pilihan berharga mulai: sayap dulu",
+   "take": "audio/selected/l06.wav",
+   "durationSec": 2.8
+  },
+  {
+   "id": "l07",
+   "speaker": "arsy",
+   "text": "My ribbon. Yours now, Pip.",
+   "intent": "memberi pita sendiri (silence 700ms sebelum)",
+   "take": "audio/selected/l07.wav",
+   "durationSec": 2.691
+  },
+  {
+   "id": "l08",
+   "speaker": "arsy",
+   "text": "There. Stronger already, right?",
+   "intent": "uji pita di sayap",
+   "take": "audio/selected/l08.wav",
+   "durationSec": 2.495
+  },
+  {
+   "id": "l09",
+   "speaker": "narator",
+   "text": "The ribbon stayed.",
+   "intent": "mengesahkan pita bertahan",
+   "take": "audio/selected/l09.wav",
+   "durationSec": 1.469
+  },
+  {
+   "id": "l10",
+   "speaker": "arsy",
+   "text": "You need a name. Pip.",
+   "intent": "memberi nama (silence 450ms sebelum)",
+   "take": "audio/selected/l10.wav",
+   "durationSec": 2.178
+  },
+  {
+   "id": "l11",
+   "speaker": "arsy",
+   "text": "Pip. See? That's you.",
+   "intent": "label nama dibayar (silence 450ms sebelum)",
+   "take": "audio/selected/l11.wav",
+   "durationSec": 2.205
+  },
+  {
+   "id": "l12",
+   "speaker": "bimo",
+   "text": "Grandma Sari's seeds. Only those.",
+   "intent": "Bimo menawarkan benda/syarat, bukan help",
+   "take": "audio/selected/l12.wav",
+   "durationSec": 3.032
+  },
+  {
+   "id": "l13",
+   "speaker": "arsy",
+   "text": "Then we go get them.",
+   "intent": "berangkat ambil biji",
+   "take": "audio/selected/l13.wav",
+   "durationSec": 1.657
+  },
+  {
+   "id": "l14",
+   "speaker": "narator",
+   "text": "But the cat was already waiting.",
+   "intent": "yang Arsy belum tahu: kucing menunggu",
+   "take": "audio/selected/l14.wav",
+   "durationSec": 2.68
+  },
+  {
+   "id": "l15",
+   "speaker": "arsy",
+   "text": "Alley is fast. Cats live there.",
+   "intent": "harga rute gang",
+   "take": "audio/selected/l15.wav",
+   "durationSec": 2.196
+  },
+  {
+   "id": "l16",
+   "speaker": "arsy",
+   "text": "Market is loud. Everyone watching.",
+   "intent": "harga rute pasar",
+   "take": "audio/selected/l16.wav",
+   "durationSec": 2.744
+  },
+  {
+   "id": "l17",
+   "speaker": "arsy",
+   "text": "You choose. Alley or market?",
+   "intent": "kartu pilihan penonton",
+   "take": "audio/selected/l17.wav",
+   "durationSec": 2.866
+  },
+  {
+   "id": "l18",
+   "speaker": "narator",
+   "text": "Which road keeps Pip safe?",
+   "intent": "pertanyaan pilihan 5 kata",
+   "take": "audio/selected/l18.wav",
+   "durationSec": 2.297
+  }
+ ],
+ "shots": [
+  {
+   "id": "s010",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "hook-dekat",
+   "motion": [
+    "hook"
+   ],
+   "intent": "Kotak Pip bergetar di depan, cakar oranye masuk celah pintu, kalender DAY 2/10 terbaca sebelum VO",
+   "durationFrames": 42,
+   "motivation": {
+    "because": "awal",
+    "set": "Kamar pagi Arsy hari kedua misi, tempat Pip bermalam dan kucing menemukan rumahnya",
+    "action": "Karena kotak Pip bergetar di depan, cakar oranye masuk celah pintu, kalender DAY 2/10 terbaca sebelum VO, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kotak-sepatu",
+     "why": "Sudut depan-kanan 18 derajat ukuran close membuat bukti kalimat ini terbaca: kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10",
+     "move": "Kamera bergeser di s010 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy membeku menatap cakar sambil menahan kotak di s010",
+     "pip": "taruhan: Pip bersayap cedera yang harus pulang ke Bukit Jam — di s010 terlihat saat kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10",
+     "kotak-sepatu": "taruhan: kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10",
+     "cakar-kucing": "lawan: cakar kucing membuktikan kucing tahu rumah Arsy — di s010 terlihat saat kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10",
+     "pita-koral": "petunjuk: pita kuncir Arsy yang akan pindah ke sayap Pip — di s010 terlihat saat kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10"
+    }
+   },
+   "lines": [
+    "l01"
+   ],
+   "leadFrames": 12,
+   "tailFrames": -50
+  },
+  {
+   "id": "s020",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "dengar-sedang",
+   "motion": [
+    "dengar"
+   ],
+   "intent": "Arsy menahan kotak dua tangan, cakar mundur pergi, Bukit Jam di jendela",
+   "durationFrames": 72,
+   "motivation": {
+    "because": "s010",
+    "action": "Karena arsy menahan kotak dua tangan, cakar mundur pergi, Bukit Jam di jendela, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "cakar-kucing",
+     "why": "Sudut kiri -38 derajat ukuran medium membuat bukti kalimat ini terbaca: tangan Arsy menahan kotak, cakar kucing mundur dari celah pintu",
+     "move": "Kamera bergeser di s020 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat tangan Arsy menahan kotak, cakar kucing mundur dari celah pintu"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy lega lalu menunduk ke Pip di s020",
+     "pip": "taruhan: Pip bersayap cedera yang harus pulang ke Bukit Jam — di s020 terlihat saat tangan Arsy menahan kotak, cakar kucing mundur dari celah pintu",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s020 terlihat saat tangan Arsy menahan kotak, cakar kucing mundur dari celah pintu",
+     "cakar-kucing": "taruhan: tangan Arsy menahan kotak, cakar kucing mundur dari celah pintu",
+     "pita-koral": "petunjuk: pita kuncir Arsy yang akan pindah ke sayap Pip — di s020 terlihat saat tangan Arsy menahan kotak, cakar kucing mundur dari celah pintu"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy menahan kotak dua tangan, cakar mundur pergi, Bukit Jam di jendela"
+   }
+  },
+  {
+   "id": "s030",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "sayap-dekat",
+   "motion": [
+    "sayap"
+   ],
+   "intent": "Jari Arsy menyentuh sayap Pip yang terkulai makin rendah",
+   "durationFrames": 84,
+   "motivation": {
+    "because": "s020",
+    "action": "Karena jari Arsy menyentuh sayap Pip yang terkulai makin rendah, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "pip",
+     "why": "Sudut kanan-atas 42 derajat ukuran medium-close membuat bukti kalimat ini terbaca: sayap Pip terkulai rendah disentuh jari Arsy di dalam kotak",
+     "move": "Kamera bergeser di s030 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat sayap Pip terkulai rendah disentuh jari Arsy di dalam kotak"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: alis Arsy turun, bahu menyusut di s030",
+     "pip": "taruhan: sayap Pip terkulai rendah disentuh jari Arsy di dalam kotak",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s030 terlihat saat sayap Pip terkulai rendah disentuh jari Arsy di dalam kotak",
+     "pita-koral": "petunjuk: pita kuncir Arsy yang akan pindah ke sayap Pip — di s030 terlihat saat sayap Pip terkulai rendah disentuh jari Arsy di dalam kotak"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Jari Arsy menyentuh sayap Pip yang terkulai makin rendah"
+   },
+   "lines": [
+    "l02"
+   ],
+   "leadFrames": 10,
+   "tailFrames": 2
+  },
+  {
+   "id": "s040",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "perut-dekat",
+   "motion": [
+    "perut"
+   ],
+   "intent": "Tangan Arsy di perutnya berbunyi, Pip menengadah meniru ciap lapar",
+   "durationFrames": 36,
+   "motivation": {
+    "because": "s030",
+    "action": "Karena tangan Arsy di perutnya berbunyi, Pip menengadah meniru ciap lapar, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "pip",
+     "why": "Sudut atas -8 derajat ukuran close membuat bukti kalimat ini terbaca: tangan di perut Arsy, Pip menengadah membuka paruh meniru bunyi lapar"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy kaget lalu tersenyum kecil di s040",
+     "pip": "taruhan: tangan di perut Arsy, Pip menengadah membuka paruh meniru bunyi lapar",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s040 terlihat saat tangan di perut Arsy, Pip menengadah membuka paruh meniru bunyi lapar",
+     "pita-koral": "petunjuk: pita kuncir Arsy yang akan pindah ke sayap Pip — di s040 terlihat saat tangan di perut Arsy, Pip menengadah membuka paruh meniru bunyi lapar"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Tangan Arsy di perutnya berbunyi, Pip menengadah meniru ciap lapar"
+   },
+   "lines": [
+    "l03"
+   ],
+   "leadFrames": 6,
+   "tailFrames": -29
+  },
+  {
+   "id": "s050",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "remah-dekat",
+   "motion": [
+    "remah"
+   ],
+   "intent": "Jari Arsy menjepit satu remah ke paruh Pip, Pip memalingkan kepala menolak",
+   "durationFrames": 102,
+   "motivation": {
+    "because": "s040",
+    "action": "Karena jari Arsy menjepit satu remah ke paruh Pip, Pip memalingkan kepala menolak, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "remah",
+     "why": "Sudut kiri -52 derajat ukuran close membuat bukti kalimat ini terbaca: remah dijepit jari Arsy di depan paruh Pip lalu Pip memalingkan kepala",
+     "move": "Kamera bergeser di s050 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat remah dijepit jari Arsy di depan paruh Pip lalu Pip memalingkan kepala"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: senyum Arsy padam, tangan berhenti di s050",
+     "pip": "taruhan: Pip bersayap cedera yang harus pulang ke Bukit Jam — di s050 terlihat saat remah dijepit jari Arsy di depan paruh Pip lalu Pip memalingkan kepala",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s050 terlihat saat remah dijepit jari Arsy di depan paruh Pip lalu Pip memalingkan kepala",
+     "remah": "taruhan: remah dijepit jari Arsy di depan paruh Pip lalu Pip memalingkan kepala",
+     "pita-koral": "petunjuk: pita kuncir Arsy yang akan pindah ke sayap Pip — di s050 terlihat saat remah dijepit jari Arsy di depan paruh Pip lalu Pip memalingkan kepala"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Jari Arsy menjepit satu remah ke paruh Pip, Pip memalingkan kepala menolak"
+   },
+   "lines": [
+    "l04"
+   ],
+   "leadFrames": 30,
+   "tailFrames": 13
+  },
+  {
+   "id": "s060",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "tolak-sedang",
+   "motion": [
+    "tolak"
+   ],
+   "intent": "Remah utuh tertinggal di bibir kotak, tangan Arsy mundur, Pip menunduk tidak makan",
+   "durationFrames": 96,
+   "motivation": {
+    "because": "s050",
+    "action": "Karena remah utuh tertinggal di bibir kotak, tangan Arsy mundur, Pip menunduk tidak makan, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "remah",
+     "why": "Sudut kanan 55 derajat ukuran medium membuat bukti kalimat ini terbaca: remah utuh tidak dimakan di bibir kotak, Pip menunduk, tangan Arsy mundur",
+     "move": "Kamera bergeser di s060 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat remah utuh tidak dimakan di bibir kotak, Pip menunduk, tangan Arsy mundur"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy menatap remah lalu ke pita kuncirnya di s060",
+     "pip": "taruhan: Pip bersayap cedera yang harus pulang ke Bukit Jam — di s060 terlihat saat remah utuh tidak dimakan di bibir kotak, Pip menunduk, tangan Arsy mundur",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s060 terlihat saat remah utuh tidak dimakan di bibir kotak, Pip menunduk, tangan Arsy mundur",
+     "remah": "taruhan: remah utuh tidak dimakan di bibir kotak, Pip menunduk, tangan Arsy mundur",
+     "pita-koral": "petunjuk: pita kuncir Arsy yang akan pindah ke sayap Pip — di s060 terlihat saat remah utuh tidak dimakan di bibir kotak, Pip menunduk, tangan Arsy mundur"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Remah utuh tertinggal di bibir kotak, tangan Arsy mundur, Pip menunduk tidak makan"
+   },
+   "lines": [
+    "l05"
+   ],
+   "leadFrames": 12,
+   "tailFrames": 10
+  },
+  {
+   "id": "s070",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "keputusan-dekat",
+   "motion": [
+    "keputusan"
+   ],
+   "intent": "Arsy menyentuh pita koral kuncirnya, mata berubah memutuskan",
+   "durationFrames": 34,
+   "motivation": {
+    "because": "s060",
+    "action": "Karena arsy menyentuh pita koral kuncirnya, mata berubah memutuskan, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "pita-koral",
+     "why": "Sudut kiri-dekat -64 derajat ukuran close membuat bukti kalimat ini terbaca: jari Arsy menyentuh pita koral di kuncirnya sendiri"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: ragu berubah jadi tekad di s070",
+     "pip": "taruhan: Pip bersayap cedera yang harus pulang ke Bukit Jam — di s070 terlihat saat jari Arsy menyentuh pita koral di kuncirnya sendiri",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s070 terlihat saat jari Arsy menyentuh pita koral di kuncirnya sendiri",
+     "pita-koral": "taruhan: jari Arsy menyentuh pita koral di kuncirnya sendiri"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy menyentuh pita koral kuncirnya, mata berubah memutuskan"
+   }
+  },
+  {
+   "id": "s080",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "tahan-sedang",
+   "motion": [
+    "tahan"
+   ],
+   "intent": "Dua tangan Arsy menahan badan dan sayap Pip pelan sampai Pip tenang",
+   "durationFrames": 84,
+   "motivation": {
+    "because": "s070",
+    "action": "Karena dua tangan Arsy menahan badan dan sayap Pip pelan sampai Pip tenang, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pip",
+     "why": "Sudut depan 6 derajat ukuran medium membuat bukti kalimat ini terbaca: tangan Arsy menahan sayap Pip tetap diam, Pip berhenti bergetar",
+     "move": "Kamera bergeser di s080 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat tangan Arsy menahan sayap Pip tetap diam, Pip berhenti bergetar"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy menahan napas, fokus lembut di s080",
+     "pip": "taruhan: tangan Arsy menahan sayap Pip tetap diam, Pip berhenti bergetar",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s080 terlihat saat tangan Arsy menahan sayap Pip tetap diam, Pip berhenti bergetar",
+     "pita-koral": "petunjuk: pita kuncir Arsy yang akan pindah ke sayap Pip — di s080 terlihat saat tangan Arsy menahan sayap Pip tetap diam, Pip berhenti bergetar"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Dua tangan Arsy menahan badan dan sayap Pip pelan sampai Pip tenang"
+   },
+   "lines": [
+    "l06"
+   ],
+   "leadFrames": 14,
+   "tailFrames": 3
+  },
+  {
+   "id": "s090",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "balut-dekat",
+   "motion": [
+    "balut"
+   ],
+   "intent": "Arsy melepas pita koral dari kuncirnya, kuncir kendur, pita melilit sayap Pip jadi simpul",
+   "durationFrames": 144,
+   "motivation": {
+    "because": "s080",
+    "action": "Karena arsy melepas pita koral dari kuncirnya, kuncir kendur, pita melilit sayap Pip jadi simpul, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "pita-koral",
+     "why": "Sudut kiri -44 derajat ukuran close membuat bukti kalimat ini terbaca: pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur",
+     "move": "Kamera bergeser di s090 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy sedih melepas lalu lega melihat simpul di s090",
+     "pip": "taruhan: Pip bersayap cedera yang harus pulang ke Bukit Jam — di s090 terlihat saat pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s090 terlihat saat pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur",
+     "pita-koral": "taruhan: pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s090 terlihat saat pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy melepas pita koral dari kuncirnya, kuncir kendur, pita melilit sayap Pip jadi simpul"
+   },
+   "lines": [
+    "l07"
+   ],
+   "leadFrames": 58,
+   "tailFrames": 21
+  },
+  {
+   "id": "s100",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "kuat-sedang",
+   "motion": [
+    "kuat"
+   ],
+   "intent": "Pip mengepak lebih kuat dengan pita koral di sayap, Arsy tertawa lega",
+   "durationFrames": 84,
+   "motivation": {
+    "because": "s090",
+    "action": "Karena pip mengepak lebih kuat dengan pita koral di sayap, Arsy tertawa lega, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pip",
+     "why": "Sudut kanan-atas 48 derajat ukuran medium membuat bukti kalimat ini terbaca: Pip mengepak kuat, pita koral bertahan di sayapnya",
+     "move": "Kamera bergeser di s100 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat Pip mengepak kuat, pita koral bertahan di sayapnya"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy bangga menunjuk Pip di s100",
+     "pip": "taruhan: Pip mengepak kuat, pita koral bertahan di sayapnya",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s100 terlihat saat Pip mengepak kuat, pita koral bertahan di sayapnya",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s100 terlihat saat Pip mengepak kuat, pita koral bertahan di sayapnya"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Pip mengepak lebih kuat dengan pita koral di sayap, Arsy tertawa lega"
+   },
+   "lines": [
+    "l08"
+   ],
+   "leadFrames": 12,
+   "tailFrames": 12
+  },
+  {
+   "id": "s110",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "tenang-dekat",
+   "motion": [
+    "tenang"
+   ],
+   "intent": "Pita koral tetap di sayap Pip yang tenang, jari Arsy menyentuh simpulnya",
+   "durationFrames": 54,
+   "motivation": {
+    "because": "s100",
+    "action": "Karena pita koral tetap di sayap Pip yang tenang, jari Arsy menyentuh simpulnya, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "pip",
+     "why": "Sudut depan-kanan 28 derajat ukuran close membuat bukti kalimat ini terbaca: pita koral tetap melilit sayap Pip yang tenang"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy tersenyum mengesahkan di s110",
+     "pip": "taruhan: pita koral tetap melilit sayap Pip yang tenang",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s110 terlihat saat pita koral tetap melilit sayap Pip yang tenang",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s110 terlihat saat pita koral tetap melilit sayap Pip yang tenang"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Pita koral tetap di sayap Pip yang tenang, jari Arsy menyentuh simpulnya"
+   },
+   "lines": [
+    "l09"
+   ],
+   "leadFrames": 10,
+   "tailFrames": 9
+  },
+  {
+   "id": "s120",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "lompat-sedang",
+   "motion": [
+    "lompat"
+   ],
+   "intent": "Pip melompat kecil dua kali di kotak, pita berkibar, Arsy tertawa",
+   "durationFrames": 60,
+   "motivation": {
+    "because": "s110",
+    "action": "Karena pip melompat kecil dua kali di kotak, pita berkibar, Arsy tertawa, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "pip",
+     "why": "Sudut kiri -34 derajat ukuran medium membuat bukti kalimat ini terbaca: Pip melompat di kotak dengan pita koral berkibar di sayap",
+     "move": "Kamera bergeser di s120 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat Pip melompat di kotak dengan pita koral berkibar di sayap"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy tertawa, tangan menjaga bibir kotak di s120",
+     "pip": "taruhan: Pip melompat di kotak dengan pita koral berkibar di sayap",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s120 terlihat saat Pip melompat di kotak dengan pita koral berkibar di sayap",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s120 terlihat saat Pip melompat di kotak dengan pita koral berkibar di sayap"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Pip melompat kecil dua kali di kotak, pita berkibar, Arsy tertawa"
+   }
+  },
+  {
+   "id": "s130",
+   "scene": "kamar-pagi-e2",
+   "set": "kamar-pagi",
+   "camera": "label-dekat",
+   "motion": [
+    "label"
+   ],
+   "intent": "Arsy menulis label lalu membaliknya: PIP terbaca, Pip menciap menjawab namanya",
+   "durationFrames": 138,
+   "motivation": {
+    "because": "s120",
+    "action": "Karena arsy menulis label lalu membaliknya: PIP terbaca, Pip menciap menjawab namanya, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "label-pip",
+     "why": "Sudut kanan 36 derajat ukuran close membuat bukti kalimat ini terbaca: pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap",
+     "move": "Kamera bergeser di s130 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy bangga, Pip menengadah ke Arsy di s130",
+     "pip": "taruhan: Pip bersayap cedera yang harus pulang ke Bukit Jam — di s130 terlihat saat pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s130 terlihat saat pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap",
+     "label-pip": "taruhan: pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap",
+     "pensil": "petunjuk: pensil menulis nama Pip di label kotak — di s130 terlihat saat pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s130 terlihat saat pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy menulis label lalu membaliknya: PIP terbaca, Pip menciap menjawab namanya"
+   },
+   "lines": [
+    "l10",
+    "l11"
+   ],
+   "leadFrames": 14,
+   "gapFrames": 11,
+   "tailFrames": 8
+  },
+  {
+   "id": "s140",
+   "scene": "teras-pilihan-e2",
+   "set": "teras-pagi",
+   "camera": "keluar-luas",
+   "motion": [
+    "keluar"
+   ],
+   "intent": "Arsy turun teras memeluk kotak label PIP, satu sepatu, kuncir kendur, pita di sayap Pip",
+   "durationFrames": 38,
+   "motivation": {
+    "because": "s130",
+    "set": "Teras dan persimpangan pagi di depan rumah, dua rute menuju kebun Nenek Sari terlihat",
+    "action": "Karena arsy turun teras memeluk kotak label PIP, satu sepatu, kuncir kendur, pita di sayap Pip, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "kenalkan",
+     "on": "kotak-sepatu",
+     "why": "Sudut kanan 40 derajat ukuran wide membuat bukti kalimat ini terbaca: Arsy membawa kotak label PIP turun teras dengan satu sepatu",
+     "move": "Kamera bergeser di s140 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat Arsy membawa kotak label PIP turun teras dengan satu sepatu"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy bertekad berangkat di s140",
+     "kotak-sepatu": "taruhan: Arsy membawa kotak label PIP turun teras dengan satu sepatu",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s140 terlihat saat Arsy membawa kotak label PIP turun teras dengan satu sepatu"
+    }
+   },
+   "link": {
+    "kind": "place",
+    "why": "Arsy turun teras memeluk kotak label PIP, satu sepatu, kuncir kendur, pita di sayap Pip"
+   },
+   "transition": {
+    "type": "kain",
+    "direction": "kanan"
+   }
+  },
+  {
+   "id": "s150",
+   "scene": "teras-pilihan-e2",
+   "set": "teras-pagi",
+   "camera": "bimo-sedang",
+   "motion": [
+    "bimo"
+   ],
+   "intent": "Bimo mengangkat paket biji kosong lalu menunjuk arah kebun Nenek Sari",
+   "durationFrames": 84,
+   "motivation": {
+    "because": "s140",
+    "action": "Karena bimo mengangkat paket biji kosong lalu menunjuk arah kebun Nenek Sari, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "paket-biji",
+     "why": "Sudut kiri -42 derajat ukuran medium membuat bukti kalimat ini terbaca: Bimo memegang paket biji kosong dan menunjuk kebun, Arsy memeluk kotak Pip",
+     "move": "Kamera bergeser di s150 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat Bimo memegang paket biji kosong dan menunjuk kebun, Arsy memeluk kotak Pip"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy kaget lalu mengangguk di s150",
+     "kuas-bimo": "pelaku: Bimo membawa syarat biji Nenek Sari tanpa menyelesaikan masalah Arsy — di s150 terlihat saat Bimo memegang paket biji kosong dan menunjuk kebun, Arsy memeluk kotak Pip",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s150 terlihat saat Bimo memegang paket biji kosong dan menunjuk kebun, Arsy memeluk kotak Pip",
+     "paket-biji": "taruhan: Bimo memegang paket biji kosong dan menunjuk kebun, Arsy memeluk kotak Pip",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s150 terlihat saat Bimo memegang paket biji kosong dan menunjuk kebun, Arsy memeluk kotak Pip"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Bimo mengangkat paket biji kosong lalu menunjuk arah kebun Nenek Sari"
+   },
+   "lines": [
+    "l12"
+   ],
+   "leadFrames": 10,
+   "tailFrames": 1
+  },
+  {
+   "id": "s160",
+   "scene": "teras-pilihan-e2",
+   "set": "teras-pagi",
+   "camera": "pergi-dekat",
+   "motion": [
+    "pergi"
+   ],
+   "intent": "Arsy melangkah pergi memeluk kotak, Bimo menatap dari gerbang",
+   "durationFrames": 54,
+   "motivation": {
+    "because": "s150",
+    "action": "Karena arsy melangkah pergi memeluk kotak, Bimo menatap dari gerbang, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "kotak-sepatu",
+     "why": "Sudut kanan 52 derajat ukuran medium-close membuat bukti kalimat ini terbaca: Arsy melangkah berangkat memeluk kotak Pip, satu sepatu terlihat",
+     "move": "Kamera bergeser di s160 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat Arsy melangkah berangkat memeluk kotak Pip, satu sepatu terlihat"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy yakin, Bimo khawatir di s160",
+     "kuas-bimo": "pelaku: Bimo membawa syarat biji Nenek Sari tanpa menyelesaikan masalah Arsy — di s160 terlihat saat Arsy melangkah berangkat memeluk kotak Pip, satu sepatu terlihat",
+     "kotak-sepatu": "taruhan: Arsy melangkah berangkat memeluk kotak Pip, satu sepatu terlihat",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s160 terlihat saat Arsy melangkah berangkat memeluk kotak Pip, satu sepatu terlihat"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy melangkah pergi memeluk kotak, Bimo menatap dari gerbang"
+   },
+   "lines": [
+    "l13"
+   ],
+   "leadFrames": 10,
+   "tailFrames": 4
+  },
+  {
+   "id": "s170",
+   "scene": "teras-pilihan-e2",
+   "set": "teras-pagi",
+   "camera": "tunggu-sedang",
+   "motion": [
+    "tunggu"
+   ],
+   "intent": "Kucing oranye bangun dari bangku teras, hidung mengendus bau kotak, mengikuti Arsy",
+   "durationFrames": 66,
+   "motivation": {
+    "because": "s160",
+    "action": "Karena kucing oranye bangun dari bangku teras, hidung mengendus bau kotak, mengikuti Arsy, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kucing-oranye",
+     "why": "Sudut depan-rendah -14 derajat ukuran medium membuat bukti kalimat ini terbaca: kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras",
+     "move": "Kamera bergeser di s170 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy belum sadar, terus berjalan di s170",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s170 terlihat saat kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras",
+     "kucing-oranye": "taruhan: kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s170 terlihat saat kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Kucing oranye bangun dari bangku teras, hidung mengendus bau kotak, mengikuti Arsy"
+   },
+   "lines": [
+    "l14"
+   ],
+   "leadFrames": 8,
+   "tailFrames": -6
+  },
+  {
+   "id": "s180",
+   "scene": "teras-pilihan-e2",
+   "set": "teras-pagi",
+   "camera": "gang-luas",
+   "motion": [
+    "gang"
+   ],
+   "intent": "Arsy menatap papan ALLEY dan mulut gang gelap, kucing duduk di dalamnya",
+   "durationFrames": 84,
+   "motivation": {
+    "because": "s170",
+    "action": "Karena arsy menatap papan ALLEY dan mulut gang gelap, kucing duduk di dalamnya, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kucing-oranye",
+     "why": "Sudut kanan 46 derajat ukuran wide membuat bukti kalimat ini terbaca: papan ALLEY, gang sempit gelap, kucing oranye duduk menunggu di gang",
+     "move": "Kamera bergeser di s180 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat papan ALLEY, gang sempit gelap, kucing oranye duduk menunggu di gang"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy ragu, memeluk kotak lebih erat di s180",
+     "kotak-sepatu": "tempat: kotak sepatu rumah Pip selama misi, labelnya berubah jadi PIP — di s180 terlihat saat papan ALLEY, gang sempit gelap, kucing oranye duduk menunggu di gang",
+     "kucing-oranye": "taruhan: papan ALLEY, gang sempit gelap, kucing oranye duduk menunggu di gang",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s180 terlihat saat papan ALLEY, gang sempit gelap, kucing oranye duduk menunggu di gang"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy menatap papan ALLEY dan mulut gang gelap, kucing duduk di dalamnya"
+   },
+   "lines": [
+    "l15"
+   ],
+   "leadFrames": 14,
+   "tailFrames": 17
+  },
+  {
+   "id": "s190",
+   "scene": "teras-pilihan-e2",
+   "set": "teras-pagi",
+   "camera": "pasar-sedang",
+   "motion": [
+    "pasar"
+   ],
+   "intent": "Arsy menatap papan MARKET dan lapak ramai warga, menutup kotak dengan badan",
+   "durationFrames": 84,
+   "motivation": {
+    "because": "s180",
+    "action": "Karena arsy menatap papan MARKET dan lapak ramai warga, menutup kotak dengan badan, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak-sepatu",
+     "why": "Sudut kiri -48 derajat ukuran medium membuat bukti kalimat ini terbaca: papan MARKET, lapak pasar ramai warga menatap, Arsy melindungi kotak",
+     "move": "Kamera bergeser di s190 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat papan MARKET, lapak pasar ramai warga menatap, Arsy melindungi kotak"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy cemas dilihat semua orang di s190",
+     "kotak-sepatu": "taruhan: papan MARKET, lapak pasar ramai warga menatap, Arsy melindungi kotak",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s190 terlihat saat papan MARKET, lapak pasar ramai warga menatap, Arsy melindungi kotak"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy menatap papan MARKET dan lapak ramai warga, menutup kotak dengan badan"
+   },
+   "lines": [
+    "l16"
+   ],
+   "leadFrames": 10,
+   "tailFrames": 8
+  },
+  {
+   "id": "s200",
+   "scene": "teras-pilihan-e2",
+   "set": "teras-pagi",
+   "camera": "pilih-dekat",
+   "motion": [
+    "pilih"
+   ],
+   "intent": "Arsy menoleh gang lalu pasar, lalu bertanya ke Pip dan penonton sambil memeluk kotak",
+   "durationFrames": 90,
+   "motivation": {
+    "because": "s190",
+    "action": "Karena arsy menoleh gang lalu pasar, lalu bertanya ke Pip dan penonton sambil memeluk kotak, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "detail",
+     "on": "kotak-sepatu",
+     "why": "Sudut depan 4 derajat ukuran medium-close membuat bukti kalimat ini terbaca: Arsy menoleh ke gang lalu pasar dan bertanya memilih, Pip di kotak berpita",
+     "move": "Kamera bergeser di s200 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat Arsy menoleh ke gang lalu pasar dan bertanya memilih, Pip di kotak berpita"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy menyerahkan pilihan dengan cemas di s200",
+     "kotak-sepatu": "taruhan: Arsy menoleh ke gang lalu pasar dan bertanya memilih, Pip di kotak berpita",
+     "kucing-oranye": "lawan: kucing oranye mengikuti bau kotak Pip — di s200 terlihat saat Arsy menoleh ke gang lalu pasar dan bertanya memilih, Pip di kotak berpita",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s200 terlihat saat Arsy menoleh ke gang lalu pasar dan bertanya memilih, Pip di kotak berpita"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy menoleh gang lalu pasar, lalu bertanya ke Pip dan penonton sambil memeluk kotak"
+   },
+   "lines": [
+    "l17"
+   ],
+   "leadFrames": 12,
+   "tailFrames": 9
+  },
+  {
+   "id": "s210",
+   "scene": "teras-pilihan-e2",
+   "set": "teras-pagi",
+   "camera": "kartu-luas",
+   "motion": [
+    "kartu"
+   ],
+   "intent": "Arsy di tengah persimpangan, kartu ALLEY berkucing kiri, MARKET ramai kanan, Bukit Jam jauh tengah",
+   "durationFrames": 150,
+   "motivation": {
+    "because": "s200",
+    "action": "Karena arsy di tengah persimpangan, kartu ALLEY berkucing kiri, MARKET ramai kanan, Bukit Jam jauh tengah, Arsy bertindak sekarang sebelum keadaan memburuk",
+    "camera": {
+     "reason": "ungkap",
+     "on": "kotak-sepatu",
+     "why": "Sudut depan-rendah -6 derajat ukuran wide membuat bukti kalimat ini terbaca: dua papan rute ALLEY dan MARKET mengapit Arsy, kucing di gang, kerumunan pasar, Bukit Jam jauh",
+     "move": "Kamera bergeser di s210 mengikuti pusat perhatian supaya lapis depan dan belakang berparallax saat dua papan rute ALLEY dan MARKET mengapit Arsy, kucing di gang, kerumunan pasar, Bukit Jam jauh"
+    },
+    "elements": {
+     "kuas-arsy": "pelaku: Arsy menunggu pilihan penonton di s210",
+     "kotak-sepatu": "taruhan: dua papan rute ALLEY dan MARKET mengapit Arsy, kucing di gang, kerumunan pasar, Bukit Jam jauh",
+     "kucing-oranye": "lawan: kucing oranye mengikuti bau kotak Pip — di s210 terlihat saat dua papan rute ALLEY dan MARKET mengapit Arsy, kucing di gang, kerumunan pasar, Bukit Jam jauh",
+     "kuncir-kendur": "petunjuk: kuncir kendur bukti pita Arsy sudah diberikan ke Pip — di s210 terlihat saat dua papan rute ALLEY dan MARKET mengapit Arsy, kucing di gang, kerumunan pasar, Bukit Jam jauh"
+    }
+   },
+   "link": {
+    "kind": "cause",
+    "why": "Arsy di tengah persimpangan, kartu ALLEY berkucing kiri, MARKET ramai kanan, Bukit Jam jauh tengah"
+   },
+   "lines": [
+    "l18"
+   ],
+   "leadFrames": 24,
+   "tailFrames": 71
+  }
+ ]
+}

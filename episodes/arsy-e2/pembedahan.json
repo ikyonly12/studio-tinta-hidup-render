@@ -1,0 +1,1034 @@
+{
+ "episode": "arsy-e2",
+ "versi": 2,
+ "premis": "Hari kedua: Pip tidak mau makan dan sayapnya memburuk, jadi Arsy membalut sayap Pip dengan pita kuncirnya sendiri, memberi nama Pip, lalu harus memilih rute gang kucing atau pasar ramai menuju biji Nenek Sari.",
+ "sebabAkibat": "Karena kucing tahu rumah Arsy dan Pip menolak remah, maka Arsy mengorbankan pita kuncirnya untuk sayap Pip dan berangkat mencari biji Nenek Sari lewat rute pilihan penonton.",
+ "imbalanVisual": "Kotak bergetar dengan cakar di celah pintu, pita koral berpindah dari kuncir ke sayap Pip, label PIP dibalik terbaca, dua papan rute ALLEY berkucing dan MARKET ramai mengapit Arsy.",
+ "durasi": {
+  "detik": 72,
+  "sumber": "tes produksi E2: 18-22 shot total kurang lebih 72 detik 24fps"
+ },
+ "pemeran": [
+  {
+   "siapa": "bimo",
+   "mau": "menjaga kebun Nenek Sari dan tidak menghabiskan biji simpanan keluarga",
+   "sebelumDatang": "menghitung paket biji kosong di gerbang sambil menunggu Arsy keluar"
+  }
+ ],
+ "tebakan": [
+  {
+   "shot": "s060",
+   "sebelum": "Pip lapar jadi pasti mau remah",
+   "sesudah": "Pip menolak makan, masalahnya bukan lapar biasa",
+   "karena": "remah utuh tertinggal di bibir kotak dan Pip memalingkan kepala"
+  },
+  {
+   "shot": "s090",
+   "sebelum": "Arsy menjaga kuncir dan pitanya tetap rapi",
+   "sesudah": "Arsy mengorbankan pita kesayangannya untuk sayap Pip",
+   "karena": "pita koral lepas dari kuncir, kuncir kendur, simpul pita jadi di sayap Pip"
+  },
+  {
+   "shot": "s170",
+   "sebelum": "kucing tertinggal di rumah Arsy",
+   "sesudah": "kucing mengikuti bau kotak dan menunggu di rute gang",
+   "karena": "kucing bangun dari bangku teras mengendus kotak lalu duduk di mulut gang"
+  }
+ ],
+ "momenKunci": {
+  "shot": "s090",
+  "versiA": "Arsy membalut sayap Pip dengan kain lap dapur",
+  "versiB": "Arsy melepas pita koral kuncirnya sendiri dan melilitkannya ke sayap Pip",
+  "pilih": "B",
+  "alasan": "Harga terlihat di kuncir Arsy yang kendur sesudahnya dan pita yang sama dibayar lagi di E9 saat melepas Pip"
+ },
+ "persetujuan": {
+  "cerita": {
+   "tanggal": "2026-12-30",
+   "kutipan": "tes produksi E2 pekerja B: bangun scene dan episode tanpa approval stop, jangan upload, jangan render final"
+  },
+  "naskah": {
+   "tanggal": "2026-12-30",
+   "kutipan": "tes produksi E2 pekerja B: bangun scene dan episode tanpa approval stop, jangan upload, jangan render final"
+  },
+  "still": {
+   "tanggal": "2026-12-30",
+   "kutipan": "tes produksi E2 pekerja B: bangun scene dan episode tanpa approval stop, jangan upload, jangan render final"
+  },
+  "animatic": {
+   "tanggal": "2026-12-30",
+   "kutipan": "tes produksi E2 pekerja B: bangun scene dan episode tanpa approval stop, jangan upload, jangan render final"
+  }
+ },
+ "kebutuhanBaru": {
+  "tempat": [
+   "kamar pagi Arsy dengan kalender DAY 2/10, jendela Bukit Jam, pintu bercelah cakar",
+   "teras dan persimpangan dengan papan rute ALLEY gang kucing dan MARKET pasar ramai"
+  ],
+  "tokoh": [
+   "Bimo anak sebaya pembawa kabar biji Nenek Sari",
+   "kucing oranye mengikuti bau kotak"
+  ],
+  "benda": [
+   "kotak sepatu label PIP",
+   "pita koral kuncir yang pindah ke sayap Pip",
+   "remah roti ditolak",
+   "label PIP dan pensil",
+   "paket biji kosong Bimo",
+   "papan rute ALLEY dan MARKET"
+  ],
+  "gerak": [
+   "kotak bergetar dan cakar menyelinap celah pintu",
+   "melepas pita dari kuncir lalu menyimpul sayap",
+   "menulis dan membalik label PIP",
+   "kucing mengendus lalu mengikuti bau kotak"
+  ],
+  "kamera": [
+   "dekat rendah hook kotak dan cakar",
+   "dekat kontak pita dan label",
+   "luas persimpangan dua kartu rute"
+  ],
+  "kemampuanMesin": [
+   "huruf balok dunia DAY 2/10, PIP, ALLEY, MARKET terbaca layar kecil",
+   "kuncir kendur sesudah pita pergi"
+  ]
+ },
+ "baris": [
+  {
+   "id": "l01",
+   "pengucap": "narator",
+   "teks": "Day two of ten. The cat knew the house.",
+   "informasiBaru": "Hari kedua dari sepuluh dan kucing sudah tahu rumah Arsy, taruhan naik sejak frame pertama",
+   "shot": "s010",
+   "tampak": "kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10",
+   "motion": "hook.kontak",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy membeku menatap cakar sambil menahan kotak"
+   }
+  },
+  {
+   "id": "l02",
+   "pengucap": "arsy",
+   "teks": "Pip? Your wing looks worse.",
+   "informasiBaru": "Sayap Pip memburuk semalam, balutan tidak bisa ditunda lagi",
+   "shot": "s030",
+   "tampak": "sayap Pip terkulai rendah disentuh jari Arsy di dalam kotak",
+   "motion": "sayap.kontak",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "alis Arsy turun, bahu menyusut"
+   }
+  },
+  {
+   "id": "l03",
+   "pengucap": "arsy",
+   "teks": "Hungry? Me too. Listen.",
+   "informasiBaru": "Pip lapar dan Arsy juga, bunyi perut jadi bukti bersama",
+   "shot": "s040",
+   "tampak": "tangan di perut Arsy, Pip menengadah membuka paruh meniru bunyi lapar",
+   "motion": "perut.kontak",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy kaget lalu tersenyum kecil"
+   }
+  },
+  {
+   "id": "l04",
+   "pengucap": "arsy",
+   "teks": "Try one crumb. Just one.",
+   "informasiBaru": "Arsy menawarkan satu remah sebagai ujian makan pertama Pip",
+   "shot": "s050",
+   "tampak": "remah dijepit jari Arsy di depan paruh Pip lalu Pip memalingkan kepala",
+   "motion": "remah.kontak",
+   "benda": "remah",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "remah",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "senyum Arsy padam, tangan berhenti"
+   }
+  },
+  {
+   "id": "l05",
+   "pengucap": "narator",
+   "teks": "Pip would not eat. Not one bite.",
+   "informasiBaru": "Penolakan Pip disahkan: masalah makan belum selesai",
+   "shot": "s060",
+   "tampak": "remah utuh tidak dimakan di bibir kotak, Pip menunduk, tangan Arsy mundur",
+   "motion": "tolak.kontak",
+   "benda": "remah",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "remah",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy menatap remah lalu ke pita kuncirnya"
+   }
+  },
+  {
+   "id": "l06",
+   "pengucap": "arsy",
+   "teks": "Okay. Wing first. Hold still.",
+   "informasiBaru": "Arsy memilih mengurus sayap dulu sebelum makanan",
+   "shot": "s080",
+   "tampak": "tangan Arsy menahan sayap Pip tetap diam, Pip berhenti bergetar",
+   "motion": "tahan.kontak",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy menahan napas, fokus lembut"
+   }
+  },
+  {
+   "id": "l07",
+   "pengucap": "arsy",
+   "teks": "My ribbon. Yours now, Pip.",
+   "informasiBaru": "Arsy membayar harga pertama: pita kuncirnya jadi milik Pip",
+   "shot": "s090",
+   "tampak": "pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur",
+   "motion": "balut.kontak",
+   "benda": "pita-koral",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pita-koral",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy sedih melepas lalu lega melihat simpul"
+   }
+  },
+  {
+   "id": "l08",
+   "pengucap": "arsy",
+   "teks": "There. Stronger already, right?",
+   "informasiBaru": "Balutan bekerja, Pip terasa lebih kuat",
+   "shot": "s100",
+   "tampak": "Pip mengepak kuat, pita koral bertahan di sayapnya",
+   "motion": "kuat.kontak",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy bangga menunjuk Pip"
+   }
+  },
+  {
+   "id": "l09",
+   "pengucap": "narator",
+   "teks": "The ribbon stayed.",
+   "informasiBaru": "Pita bertahan di sayap, pengorbanan Arsy tidak sia-sia",
+   "shot": "s110",
+   "tampak": "pita koral tetap melilit sayap Pip yang tenang",
+   "motion": "tenang.kontak",
+   "benda": "pip",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "pip",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy tersenyum mengesahkan"
+   }
+  },
+  {
+   "id": "l10",
+   "pengucap": "arsy",
+   "teks": "You need a name. Pip.",
+   "informasiBaru": "Pip resmi diberi nama oleh Arsy",
+   "shot": "s130",
+   "tampak": "pensil Arsy menulis di label yang masih terbalik di bibir kotak",
+   "motion": "label.kontak",
+   "benda": "label-pip",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "label-pip",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy bangga, Pip menengadah ke Arsy"
+   }
+  },
+  {
+   "id": "l11",
+   "pengucap": "arsy",
+   "teks": "Pip. See? That's you.",
+   "informasiBaru": "Nama Pip dibayar dengan label terbaca dan ciap jawaban",
+   "shot": "s130",
+   "tampak": "pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap",
+   "motion": "label.kontak",
+   "benda": "label-pip",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "label-pip",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy bangga, Pip menengadah ke Arsy"
+   }
+  },
+  {
+   "id": "l12",
+   "pengucap": "bimo",
+   "teks": "Grandma Sari's seeds. Only those.",
+   "informasiBaru": "Hanya biji Nenek Sari yang cocok, tujuan perjalanan berikutnya jelas",
+   "shot": "s150",
+   "tampak": "Bimo memegang paket biji kosong dan menunjuk kebun, Arsy memeluk kotak Pip",
+   "motion": "bimo.kontak",
+   "benda": "paket-biji",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "paket-biji",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy kaget lalu mengangguk"
+   }
+  },
+  {
+   "id": "l13",
+   "pengucap": "arsy",
+   "teks": "Then we go get them.",
+   "informasiBaru": "Arsy memutuskan berangkat mengambil biji itu sekarang",
+   "shot": "s160",
+   "tampak": "Arsy melangkah berangkat memeluk kotak Pip, satu sepatu terlihat",
+   "motion": "pergi.kontak",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy yakin, Bimo khawatir"
+   }
+  },
+  {
+   "id": "l14",
+   "pengucap": "narator",
+   "teks": "But the cat was already waiting.",
+   "informasiBaru": "Kucing ternyata sudah menunggu, yang Arsy belum tahu",
+   "shot": "s170",
+   "tampak": "kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras",
+   "motion": "tunggu.kontak",
+   "benda": "kucing-oranye",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kucing-oranye",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy belum sadar, terus berjalan"
+   }
+  },
+  {
+   "id": "l15",
+   "pengucap": "arsy",
+   "teks": "Alley is fast. Cats live there.",
+   "informasiBaru": "Harga rute gang: cepat tetapi wilayah kucing",
+   "shot": "s180",
+   "tampak": "papan ALLEY, gang sempit gelap, kucing oranye duduk menunggu di gang",
+   "motion": "gang.kontak",
+   "benda": "kucing-oranye",
+   "sketsa": {
+    "ukuran": "luas",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kucing-oranye",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy ragu, memeluk kotak lebih erat"
+   }
+  },
+  {
+   "id": "l16",
+   "pengucap": "arsy",
+   "teks": "Market is loud. Everyone watching.",
+   "informasiBaru": "Harga rute pasar: ramai dan semua orang menonton misi Arsy",
+   "shot": "s190",
+   "tampak": "papan MARKET, lapak pasar ramai warga menatap, Arsy melindungi kotak",
+   "motion": "pasar.kontak",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "sedang",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy cemas dilihat semua orang"
+   }
+  },
+  {
+   "id": "l17",
+   "pengucap": "arsy",
+   "teks": "You choose. Alley or market?",
+   "informasiBaru": "Pilihan rute diserahkan nyata ke penonton",
+   "shot": "s200",
+   "tampak": "Arsy menoleh ke gang lalu pasar dan bertanya memilih, Pip di kotak berpita",
+   "motion": "pilih.kontak",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "dekat",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy menyerahkan pilihan dengan cemas"
+   }
+  },
+  {
+   "id": "l18",
+   "pengucap": "narator",
+   "teks": "Which road keeps Pip safe?",
+   "informasiBaru": "Pertanyaan pilihan spesifik menutup episode: jalan mana yang menjaga Pip aman",
+   "shot": "s210",
+   "tampak": "dua papan rute ALLEY dan MARKET mengapit Arsy, kucing di gang, kerumunan pasar, Bukit Jam jauh",
+   "motion": "kartu.kontak",
+   "benda": "kotak-sepatu",
+   "sketsa": {
+    "ukuran": "luas",
+    "tokoh": [
+     {
+      "siapa": "Arsy",
+      "x": 0.42,
+      "hadap": "kanan",
+      "pose": "berdiri",
+      "muka": "senang"
+     }
+    ],
+    "benda": [
+     {
+      "nama": "kotak-sepatu",
+      "x": 0.55,
+      "y": 0.6
+     }
+    ]
+   },
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "emosi": "curiga",
+    "apa": "Arsy menunggu pilihan penonton"
+   }
+  }
+ ],
+ "shotTanpaUcapan": [
+  {
+   "shot": "s020",
+   "tampak": "tangan Arsy menahan kotak, cakar kucing mundur dari celah pintu",
+   "motion": "dengar.kontak",
+   "benda": "cakar-kucing",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Arsy lega lalu menunduk ke Pip"
+   }
+  },
+  {
+   "shot": "s070",
+   "tampak": "jari Arsy menyentuh pita koral di kuncirnya sendiri",
+   "motion": "keputusan.kontak",
+   "benda": "pita-koral",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "ragu berubah jadi tekad"
+   }
+  },
+  {
+   "shot": "s120",
+   "tampak": "Pip melompat di kotak dengan pita koral berkibar di sayap",
+   "motion": "lompat.kontak",
+   "benda": "pip",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Arsy tertawa, tangan menjaga bibir kotak"
+   }
+  },
+  {
+   "shot": "s140",
+   "tampak": "Arsy membawa kotak label PIP turun teras dengan satu sepatu",
+   "motion": "keluar.kontak",
+   "benda": "kotak-sepatu",
+   "reaksi": {
+    "siapa": "kuas-arsy",
+    "apa": "Arsy bertekad berangkat"
+   }
+  }
+ ],
+ "pakaiUlang": [],
+ "deklarasiSemantik": [
+  {
+   "id": "l01",
+   "teks": "Day two of ten. The cat knew the house.",
+   "pengucap": "narator",
+   "shot": "s010",
+   "shot_bukti": "s010",
+   "bukti_visual": "kotak bergetar, Pip menyembul, cakar kucing di celah pintu, kalender DAY 2/10",
+   "kata_kunci": [
+    "kotak",
+    "bergetar",
+    "menyembul"
+   ],
+   "penutur_terlihat": false
+  },
+  {
+   "id": "l02",
+   "teks": "Pip? Your wing looks worse.",
+   "pengucap": "arsy",
+   "shot": "s030",
+   "shot_bukti": "s030",
+   "bukti_visual": "sayap Pip terkulai rendah disentuh jari Arsy di dalam kotak",
+   "kata_kunci": [
+    "sayap",
+    "terkulai",
+    "rendah"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l03",
+   "teks": "Hungry? Me too. Listen.",
+   "pengucap": "arsy",
+   "shot": "s040",
+   "shot_bukti": "s040",
+   "bukti_visual": "tangan di perut Arsy, Pip menengadah membuka paruh meniru bunyi lapar",
+   "kata_kunci": [
+    "tangan",
+    "perut",
+    "Arsy"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l04",
+   "teks": "Try one crumb. Just one.",
+   "pengucap": "arsy",
+   "shot": "s050",
+   "shot_bukti": "s050",
+   "bukti_visual": "remah dijepit jari Arsy di depan paruh Pip lalu Pip memalingkan kepala",
+   "kata_kunci": [
+    "remah",
+    "dijepit",
+    "jari"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l05",
+   "teks": "Pip would not eat. Not one bite.",
+   "pengucap": "narator",
+   "shot": "s060",
+   "shot_bukti": "s060",
+   "bukti_visual": "remah utuh tidak dimakan di bibir kotak, Pip menunduk, tangan Arsy mundur",
+   "kata_kunci": [
+    "remah",
+    "utuh",
+    "tidak"
+   ],
+   "penutur_terlihat": false
+  },
+  {
+   "id": "l06",
+   "teks": "Okay. Wing first. Hold still.",
+   "pengucap": "arsy",
+   "shot": "s080",
+   "shot_bukti": "s080",
+   "bukti_visual": "tangan Arsy menahan sayap Pip tetap diam, Pip berhenti bergetar",
+   "kata_kunci": [
+    "tangan",
+    "Arsy",
+    "menahan"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l07",
+   "teks": "My ribbon. Yours now, Pip.",
+   "pengucap": "arsy",
+   "shot": "s090",
+   "shot_bukti": "s090",
+   "bukti_visual": "pita koral lepas dari kuncir Arsy lalu melilit sayap Pip, kuncir Arsy kendur",
+   "kata_kunci": [
+    "pita",
+    "koral",
+    "lepas"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l08",
+   "teks": "There. Stronger already, right?",
+   "pengucap": "arsy",
+   "shot": "s100",
+   "shot_bukti": "s100",
+   "bukti_visual": "Pip mengepak kuat, pita koral bertahan di sayapnya",
+   "kata_kunci": [
+    "mengepak",
+    "kuat",
+    "pita"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l09",
+   "teks": "The ribbon stayed.",
+   "pengucap": "narator",
+   "shot": "s110",
+   "shot_bukti": "s110",
+   "bukti_visual": "pita koral tetap melilit sayap Pip yang tenang",
+   "kata_kunci": [
+    "pita",
+    "koral",
+    "tetap"
+   ],
+   "penutur_terlihat": false
+  },
+  {
+   "id": "l10",
+   "teks": "You need a name. Pip.",
+   "pengucap": "arsy",
+   "shot": "s130",
+   "shot_bukti": "s130",
+   "bukti_visual": "pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap",
+   "kata_kunci": [
+    "pensil",
+    "menulis",
+    "label"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l11",
+   "teks": "Pip. See? That's you.",
+   "pengucap": "arsy",
+   "shot": "s130",
+   "shot_bukti": "s130",
+   "bukti_visual": "pensil menulis label, label dibalik bertulis PIP di kotak, Pip menciap",
+   "kata_kunci": [
+    "pensil",
+    "menulis",
+    "label"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l12",
+   "teks": "Grandma Sari's seeds. Only those.",
+   "pengucap": "bimo",
+   "shot": "s150",
+   "shot_bukti": "s150",
+   "bukti_visual": "Bimo memegang paket biji kosong dan menunjuk kebun, Arsy memeluk kotak Pip",
+   "kata_kunci": [
+    "Bimo",
+    "memegang",
+    "paket"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l13",
+   "teks": "Then we go get them.",
+   "pengucap": "arsy",
+   "shot": "s160",
+   "shot_bukti": "s160",
+   "bukti_visual": "Arsy melangkah berangkat memeluk kotak Pip, satu sepatu terlihat",
+   "kata_kunci": [
+    "Arsy",
+    "melangkah",
+    "berangkat"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l14",
+   "teks": "But the cat was already waiting.",
+   "pengucap": "narator",
+   "shot": "s170",
+   "shot_bukti": "s170",
+   "bukti_visual": "kucing oranye mengendus bau kotak lalu mengikuti Arsy dari bangku teras",
+   "kata_kunci": [
+    "kucing",
+    "oranye",
+    "mengendus"
+   ],
+   "penutur_terlihat": false
+  },
+  {
+   "id": "l15",
+   "teks": "Alley is fast. Cats live there.",
+   "pengucap": "arsy",
+   "shot": "s180",
+   "shot_bukti": "s180",
+   "bukti_visual": "papan ALLEY, gang sempit gelap, kucing oranye duduk menunggu di gang",
+   "kata_kunci": [
+    "papan",
+    "ALLEY",
+    "gang"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l16",
+   "teks": "Market is loud. Everyone watching.",
+   "pengucap": "arsy",
+   "shot": "s190",
+   "shot_bukti": "s190",
+   "bukti_visual": "papan MARKET, lapak pasar ramai warga menatap, Arsy melindungi kotak",
+   "kata_kunci": [
+    "papan",
+    "MARKET",
+    "lapak"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l17",
+   "teks": "You choose. Alley or market?",
+   "pengucap": "arsy",
+   "shot": "s200",
+   "shot_bukti": "s200",
+   "bukti_visual": "Arsy menoleh ke gang lalu pasar dan bertanya memilih, Pip di kotak berpita",
+   "kata_kunci": [
+    "Arsy",
+    "menoleh",
+    "gang"
+   ],
+   "penutur_terlihat": true
+  },
+  {
+   "id": "l18",
+   "teks": "Which road keeps Pip safe?",
+   "pengucap": "narator",
+   "shot": "s210",
+   "shot_bukti": "s210",
+   "bukti_visual": "dua papan rute ALLEY dan MARKET mengapit Arsy, kucing di gang, kerumunan pasar, Bukit Jam jauh",
+   "kata_kunci": [
+    "papan",
+    "rute",
+    "ALLEY"
+   ],
+   "penutur_terlihat": false
+  }
+ ],
+ "kontinuitas": {
+  "kotak-sepatu": "kotak sama dari kamar ke teras, label kosong lalu PIP sejak s130 dan tetap PIP",
+  "sepatu": "satu sepatu kiri dipakai Arsy semua shot, kaki kanan telanjang, sepatu kanan hilang sejak E1",
+  "pita-koral": "di kuncir Arsy s010-s080, dilepas s090, melilit sayap Pip s090-s210 tanpa pernah kembali",
+  "kuncir": "rapi berpita sampai s080, kendur beruntaian lepas sejak s090 sampai akhir",
+  "label-pip": "ditulis s130, terbaca PIP, tetap di kotak teras",
+  "kucing": "cakar di pintu kamar, menunggu bangku teras, mengendus bau kotak, duduk di mulut gang ALLEY"
+ },
+ "pilihanPenonton": {
+  "pertanyaan": "Which road keeps Pip safe?",
+  "kartu": [
+   {
+    "rute": "ALLEY",
+    "harga": "cepat tetapi wilayah kucing yang mengikuti bau kotak"
+   },
+   {
+    "rute": "MARKET",
+    "harga": "ramai dan semua orang melihat misi Arsy"
+   }
+  ],
+  "varianE3": {
+   "ALLEY": "E3 membuka di mulut gang: mata kucing di ujung gang, Arsy menyusuri gang sempit memeluk kotak label PIP, kucing memotong jalan di peti, Arsy lolos lewat celah pagar belakang kebun Nenek Sari; rute MARKET yang kalah berakibat maks 8 detik kartu NOT PICKED: warga pasar menoleh ke kotak kosong yang lewat. Keadaan akhir sama: Arsy tiba di kebun Nenek Sari, Pip berpita, kuncir kendur, satu sepatu.",
+   "MARKET": "E3 membuka di pasar: semua warga menatap kotak label PIP, Arsy menyeberangi lapak ramai sambil menutup kotak, Pip menciap dan kerumunan membuka jalan ke gerbang kebun Nenek Sari; rute ALLEY yang kalah berakibat maks 8 detik kartu NOT PICKED: kucing menunggu di gang kosong lalu mengejar bau kotak. Keadaan akhir sama: Arsy tiba di kebun Nenek Sari, Pip berpita, kuncir kendur, satu sepatu."
+  },
+  "nyata": "rute pemenang mengubah ruang, harga, dan kejadian pembuka E3; bukan pilihan palsu"
+ },
+ "notes": "Dua varian E3 ditulis di pilihanPenonton.varianE3. Kartu misi paket diganti utang-akibat antar-episode plus pilihan penonton nyata (AR-049)."
+}

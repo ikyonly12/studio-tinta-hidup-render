@@ -69,8 +69,8 @@ function setJalan(S) {
     bohlam(k, { p: [0.92, 2.12, -1.25], r: 0.07, tali: 0.14, w: KAYU, nyala: pal.lampu });
     tiang(k, { p: [-2.9, 0, -1.25], tinggi: 2.3, r: 0.035, w: KAYU });
     bohlam(k, { p: [-2.9, 2.14, -1.25], r: 0.07, tali: 0.14, w: KAYU, nyala: pal.lampu });
-    kabel(k, { dari: V(-2.4, 2.2, -2.4), ke: V(0.4, 2.4, -2.9), lendut: 0.25, r: 0.008, w: KAYU });
-    kabel(k, { dari: V(0.6, 2.4, -2.9), ke: V(2.7, 2.2, -2.5), lendut: 0.22, r: 0.008, w: KAYU });
+    kabel(k, { dari: [-2.4, 2.2, -2.4], ke: [0.4, 2.4, -2.9], lendut: 0.25, r: 0.008, w: KAYU });
+    kabel(k, { dari: [0.6, 2.4, -2.9], ke: [2.7, 2.2, -2.5], lendut: 0.22, r: 0.008, w: KAYU });
     potTinta(k, { p: [-1.9, 0, 1.15], s: 0.85, w: pal.koral, daun: pal.daun, benih: 4 });
     potTinta(k, { p: [2.4, 0, 1.3], s: 1.0, w: pal.toska, daun: pal.daun, benih: 6 });
     rumput(k, { dari: [-6, -1.5], ke: [6, -1.05], rapat: 26, s: 0.8, daun: pal.daun, benih: 21 });

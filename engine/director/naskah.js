@@ -16,6 +16,24 @@ export function teksLayar(baris, setelan, total = Infinity) {
   if (setelan?.mode === 'off') return [];
   return baris.flatMap((l, i) => { const P = frasa(l.text, 22, setelan?.maksKata ?? 99), B = P.map((p) => [...p].length + 2), n = B.reduce((a, b) => a + b, 0), akhir = Math.min(l.out, baris[i + 1]?.in ?? Infinity), pj = Math.max(akhir - l.in, 0); let s = 0;
     const o = P.map((text, q) => { const a = l.in + Math.round((pj * s) / n); s += B[q]; return { in: a, out: l.in + Math.round((pj * s) / n), text, baris: l.id, suara: l.diLuar ? 'narator' : 'tokoh' }; }).filter((x) => x.out > x.in);
+    // AR-051: cue maksKata tidak boleh berkedip <0,8 dtk (20 frame @24fps). Gabung cue pendek
+    // dengan tetangga bila jumlah kata tetap <= maksKata, lalu geser batas dari cue panjang
+    // dalam baris yang sama. Kata suara tidak berubah, hanya pengelompokan dan batas tampil.
+    if (setelan?.maksKata) { const MIN = 20, kataN = (x) => x.text.split(/\s+/).filter(Boolean).length;
+      for (let q = 0; q < o.length; q++) { if (o[q].out - o[q].in >= MIN) continue;
+        const j = [q - 1, q + 1].filter((k) => o[k] && kataN(o[q]) + kataN(o[k]) <= setelan.maksKata)
+          .sort((a, b) => (o[a].out - o[a].in) - (o[b].out - o[b].in))[0];
+        if (j === undefined) continue; const a = Math.min(q, j);
+        o.splice(a, 2, { ...o[a], out: o[a + 1].out, text: `${o[a].text} ${o[a + 1].text}` }); q = Math.max(-1, a - 1); }
+      const totalF = o.length ? o.at(-1).out - o[0].in : 0;
+      if (o.length > 1 && totalF >= MIN * o.length) { let d = o.map((x) => x.out - x.in);
+        for (let it = 0; it < 8; it++) { const kurang = d.map((v, q) => [MIN - v, q]).filter(([v]) => v > 0);
+          if (!kurang.length) break; let perlu = kurang.reduce((a, [v]) => a + v, 0);
+          const donor = d.map((v, q) => [v - MIN, q]).filter(([v]) => v > 0), sedia = donor.reduce((a, [v]) => a + v, 0);
+          if (!sedia) break; const ambil = Math.min(perlu, sedia);
+          for (const [v, q] of kurang) d[q] += Math.round((v / perlu) * ambil);
+          for (const [v, q] of donor) d[q] -= Math.round((v / sedia) * ambil); }
+        let t = o[0].in; o.forEach((x, q) => { x.in = t; t += q === o.length - 1 ? o.at(-1).out - t : d[q]; x.out = t; }); } }
     // Frasa berisi kata kejutan menunggu; sebelum itu layarnya kosong, bukan memperlihatkan jawabannya
     if (l.tahan) { const q = o.findIndex((x) => x.text.toLowerCase().includes(l.tahan.kata.toLowerCase())), m = q < 0 ? o.findIndex((x, i) => i && `${o[i - 1].text} ${x.text}`.toLowerCase().includes(l.tahan.kata.toLowerCase())) - 1 : q; for (let i = Math.max(0, m); i < o.length; i++) { const lama = o[i].out - o[i].in, a = Math.max(o[i].in, i > Math.max(0, m) ? o[i - 1].out : l.tahan.frame); if (a > o[i].in) { o[i].in = a; o[i].out = Math.min(total, a + Math.max(lama, 20)); } } }
     return o.filter((x) => x.out > x.in); }).sort((a, b) => a.in - b.in).map((x, i, A) => (A[i + 1] && A[i + 1].in < x.out ? { ...x, out: A[i + 1].in } : x)).filter((x) => x.out > x.in); }

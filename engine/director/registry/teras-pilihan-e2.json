@@ -1,0 +1,343 @@
+{
+ "id": "teras-pilihan-e2",
+ "keterangan": "Teras dan persimpangan pagi Day 2/10: Bimo menyebut biji Nenek Sari, kucing menunggu mengikuti bau kotak, Arsy menawarkan pilihan gang atau pasar.",
+ "untuk": "arsy-e2",
+ "stage": "scenes/teras-pilihan-e2/stage.js",
+ "varian": "scenes/teras-pilihan-e2/varian.js",
+ "gaya": [
+  "style-03"
+ ],
+ "rig": [
+  "kuas-arsy",
+  "kuas-bimo"
+ ],
+ "aset": [
+  "kuas-arsy",
+  "kotak-sepatu",
+  "kuncir-kendur",
+  "kuas-bimo",
+  "paket-biji",
+  "kucing-oranye"
+ ],
+ "posisi": {},
+ "profil": {
+  "kuas-arsy": {
+   "sebutan": "Arsy",
+   "gender": "perempuan",
+   "umur": "anak"
+  },
+  "kuas-bimo": {
+   "sebutan": "Bimo",
+   "gender": "laki-laki",
+   "umur": "anak"
+  }
+ },
+ "kamera": {
+  "keluar-luas": {
+   "pos": [
+    1.9,
+    1.65,
+    4.9
+   ],
+   "target": [
+    -0.7,
+    0.95,
+    -1
+   ],
+   "fov": 40,
+   "ciri": {
+    "gerak": 0.311,
+    "ukuran": "luas"
+   }
+  },
+  "bimo-sedang": {
+   "pos": [
+    -1.95,
+    1.3,
+    3.35
+   ],
+   "target": [
+    0.15,
+    0.85,
+    -0.35
+   ],
+   "fov": 36,
+   "ciri": {
+    "gerak": 0.275,
+    "ukuran": "sedang"
+   }
+  },
+  "pergi-dekat": {
+   "pos": [
+    1.85,
+    1.22,
+    3.65
+   ],
+   "target": [
+    -0.3,
+    0.8,
+    -0.1
+   ],
+   "fov": 35,
+   "ciri": {
+    "gerak": 0.228,
+    "ukuran": "dekat"
+   }
+  },
+  "tunggu-sedang": {
+   "pos": [
+    0.5,
+    0.88,
+    4.65
+   ],
+   "target": [
+    -0.75,
+    0.55,
+    -0.7
+   ],
+   "fov": 41,
+   "ciri": {
+    "gerak": 0.314,
+    "ukuran": "sedang"
+   }
+  },
+  "gang-luas": {
+   "pos": [
+    2.15,
+    1.8,
+    4.6
+   ],
+   "target": [
+    -0.85,
+    1,
+    -1.5
+   ],
+   "fov": 43,
+   "ciri": {
+    "gerak": 0.321,
+    "ukuran": "luas"
+   }
+  },
+  "pasar-sedang": {
+   "pos": [
+    -1.8,
+    1.45,
+    3.7
+   ],
+   "target": [
+    0.75,
+    0.95,
+    -1.15
+   ],
+   "fov": 37,
+   "ciri": {
+    "gerak": 0.335,
+    "ukuran": "sedang"
+   }
+  },
+  "pilih-dekat": {
+   "pos": [
+    0.55,
+    1.18,
+    3.05
+   ],
+   "target": [
+    0.05,
+    0.88,
+    -0.9
+   ],
+   "fov": 34,
+   "ciri": {
+    "gerak": 0.24,
+    "ukuran": "dekat"
+   }
+  },
+  "kartu-luas": {
+   "pos": [
+    -0.7,
+    1.52,
+    7.4
+   ],
+   "target": [
+    0.05,
+    1.05,
+    -1.4
+   ],
+   "fov": 44,
+   "ciri": {
+    "gerak": 1.355,
+    "ukuran": "luas"
+   }
+  }
+ },
+ "aksi": {
+  "keluar": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 1.58333,
+   "titik": {
+    "turun-teras": 0.9,
+    "kontak": 0.4
+   }
+  },
+  "bimo": {
+   "rig": "kuas-bimo",
+   "benda": "paket-biji",
+   "durasi": 3.5,
+   "titik": {
+    "paket-kosong": 1.5,
+    "tunjuk-kebun": 2.7,
+    "kontak": 1.5
+   }
+  },
+  "pergi": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 2.25,
+   "titik": {
+    "langkah-pergi": 0.8,
+    "kontak": 0.5
+   }
+  },
+  "tunggu": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 2.75,
+   "titik": {
+    "kucing-mencium": 1.1,
+    "mata-kucing": 1.9,
+    "kontak": 0.5
+   }
+  },
+  "gang": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 3.5,
+   "titik": {
+    "tunjuk-gang": 1.6,
+    "kucing-di-gang": 2.4,
+    "kontak": 1.6
+   }
+  },
+  "pasar": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 3.5,
+   "titik": {
+    "tutup-kotak": 1.7,
+    "pasar-ramai": 2.5,
+    "kontak": 1.7
+   }
+  },
+  "pilih": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 3.75,
+   "titik": {
+    "lihat-gang": 1.2,
+    "lihat-pasar": 2.3,
+    "tanya-penonton": 3.2,
+    "kontak": 3.2
+   }
+  },
+  "kartu": {
+   "rig": "kuas-arsy",
+   "benda": "kotak-sepatu",
+   "durasi": 6.25,
+   "titik": {
+    "kartu-rute": 1,
+    "kucing-menunggu": 3.4,
+    "kontak": 1
+   }
+  }
+ },
+ "tampilan": {
+  "keluar-luas": {
+   "set": "teras-pagi",
+   "camera": "keluar-luas",
+   "aksi": "keluar",
+   "aset": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kuncir-kendur"
+   ]
+  },
+  "bimo-sedang": {
+   "set": "teras-pagi",
+   "camera": "bimo-sedang",
+   "aksi": "bimo",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "kotak-sepatu",
+    "paket-biji",
+    "kuncir-kendur"
+   ]
+  },
+  "pergi-dekat": {
+   "set": "teras-pagi",
+   "camera": "pergi-dekat",
+   "aksi": "pergi",
+   "aset": [
+    "kuas-arsy",
+    "kuas-bimo",
+    "kotak-sepatu",
+    "kuncir-kendur"
+   ]
+  },
+  "tunggu-sedang": {
+   "set": "teras-pagi",
+   "camera": "tunggu-sedang",
+   "aksi": "tunggu",
+   "aset": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kucing-oranye",
+    "kuncir-kendur"
+   ]
+  },
+  "gang-luas": {
+   "set": "teras-pagi",
+   "camera": "gang-luas",
+   "aksi": "gang",
+   "aset": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kucing-oranye",
+    "kuncir-kendur"
+   ]
+  },
+  "pasar-sedang": {
+   "set": "teras-pagi",
+   "camera": "pasar-sedang",
+   "aksi": "pasar",
+   "aset": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kuncir-kendur"
+   ]
+  },
+  "pilih-dekat": {
+   "set": "teras-pagi",
+   "camera": "pilih-dekat",
+   "aksi": "pilih",
+   "aset": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kucing-oranye",
+    "kuncir-kendur"
+   ]
+  },
+  "kartu-luas": {
+   "set": "teras-pagi",
+   "camera": "kartu-luas",
+   "aksi": "kartu",
+   "aset": [
+    "kuas-arsy",
+    "kotak-sepatu",
+    "kucing-oranye",
+    "kuncir-kendur"
+   ]
+  }
+ }
+}
